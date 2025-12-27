@@ -15,7 +15,7 @@
 				""
 				"The Final Frontier. "
 				""
-				"The are the voyages of Steve."
+				"These are the voyages of Steve."
 				""
 				"His continuing mission..."
 			]
@@ -39,11 +39,11 @@
 		{
 			dependencies: ["374A0D8632EAE53B"]
 			description: [
-				"The moon is a vast an desolate place."
+				"The moon is a vast a desolate place."
 				""
 				"What did you expect?"
 				""
-				"Billions of years with no atmospheric or magnetospheric protection have left the surface scarred and cratered. But maybe all those asteroids have left traces behined? "
+				"Billions of years with no atmospheric or magnetospheric protection have left the surface scarred and cratered. But maybe all those asteroids have left traces behind? "
 				""
 				"In the dust?"
 			]
@@ -56,7 +56,7 @@
 			}]
 			shape: "rsquare"
 			size: 2.0d
-			subtitle: "thats one small block for steve. A giant leap for stevekind"
+			subtitle: "That's one small block for steve. One giant leap for stevekind"
 			tasks: [
 				{
 					id: "70A7A9AD547DB400"
@@ -379,7 +379,7 @@
 				"7EF43721AF9BF693"
 			]
 			description: [
-				"Ah so this is where the Zeiton comes in. Upon entering your new TARDIS, you'll notice it's a mess. If kept in this state, it'll act s your own pocket dimension, still pretty cool, but not that useful."
+				"Ah so this is where the Zeiton comes in. Upon entering your new TARDIS, you'll notice it's a mess. If kept in this state, it'll act as your own pocket dimension, still pretty cool, but not that useful."
 				""
 				"You will need to make a terraformer (see Astral Manipulator for recipe). "
 				""
@@ -397,7 +397,7 @@
 				item: "tardis_refined:terraformer"
 				type: "item"
 			}]
-			title: "Zeitron Terraforming"
+			title: "Zeiton Terraforming"
 			x: -4.5d
 			y: -10.0d
 		}
@@ -445,7 +445,7 @@
 				""
 				"You will now need to craft a console, which is done by building the console multiblock (see Astral Manipulator) in the central block of your newly terraformed TARDIS. "
 				""
-				"(Note: The TARDIS will still work wherever the console is placed, it just looks better if its where it is meant to be)"
+				"(Note: The TARDIS will still work wherever the console is placed, it just looks better if it's where it is meant to be)"
 			]
 			icon: {
 				Count: 1
@@ -524,7 +524,7 @@
 				""
 				"&lHow do I open the Eye?&r"
 				""
-				"The Eye of Harmony's container has to be initialised by crafting four Arton Pillars via the Astral Manipulator. The multiblocks are built on top of the Artron Pillar slots which can be found around the Chamber (2 on the upper level, and 2 on the lower level)."
+				"The Eye of Harmony's container has to be initialised by crafting four Artron Pillars via the Astral Manipulator. The multiblocks are built on top of the Artron Pillar slots which can be found around the Chamber (2 on the upper level, and 2 on the lower level)."
 				""
 				"Once the Eye's door has opened, the TARDIS will now be capable of in-taking power."
 				""
@@ -557,7 +557,7 @@
 				""
 				"You can begin fueling by toggling the fuel button on the TARDIS console. This will allow the TARDIS to take in fuel from the surrounding environment over a period of time."
 				""
-				"use AR Glasses to see what each console button does, they have their own curio slot so shouldn't take up any inventory space."
+				"Use AR Glasses to see what each console button does, they have their own curio slot so shouldn't take up any inventory space."
 			]
 			icon: "tardis_refined:glasses"
 			id: "33D540DE50AEE772"
@@ -587,7 +587,7 @@
 			description: [
 				"Look, if a picture is worth a thousand words, then a 10 minutes video is worth 36,000,000 (at 60fps). I would recommend watching a video about this. There are loads of great ones. "
 				""
-				"But, to sum it up, you can set the destination coordinates and dimension (with the appropriate upgrades) and then, when flight starts, the console will alert you to buttons that must be pressed to maintain flight. If you don't keep up with these 'quick time' events, then the flight can go wrong..."
+				"But, to sum it up, you can set the destination coordinates and dimension (with the appropriate upgrades) and then, when flight starts, the console will alert you to buttons that must be pressed to maintain flight. If you don't keep up with these 'quick time events', then the flight can go wrong..."
 				""
 				""
 				"A full list of controls is available to the left."
@@ -686,7 +686,7 @@
 			dependencies: ["23FEDA180CD79B1F"]
 			description: [
 				"Readings suggest the Red Plant is chock full of "
-				"Iron and Redstone, and perhaps a spinkling of other materials"
+				"Iron and Redstone, and perhaps a sprinkling of other materials."
 			]
 			icon: "ad_astra:mars_globe"
 			id: "7A101AF06A9ECE29"
@@ -709,7 +709,7 @@
 			description: [
 				"Giving your Tier 1 Rocket some extra cladding, a little more oompf, and some creature comforts will make your martian dream a reality."
 				""
-				"Once Again, remember to bring return fuel!!!"
+				"Once again, remember to bring return fuel!!!"
 			]
 			id: "739E46AEEEAC2BFC"
 			rewards: [{
@@ -761,9 +761,9 @@
 		{
 			dependencies: ["053E2FA559546B52"]
 			description: [
-				"yet another great question."
+				"Yet another great question."
 				""
-				"though, mars having clouds is EVER-SO-SLIGHTLY (with emphasis on the everso) more realistic than the Moon having clouds."
+				"Though, mars having clouds is EVER-SO-SLIGHTLY (with emphasis on the 'ever so') more realistic than the Moon having clouds."
 				""
 				"That's not to say it is at all realistic. But Mars does, at least, have some sort of atmosphere..."
 				""
@@ -925,7 +925,7 @@
 				""
 				"Being so close to the sun, the conditions on Mercury are perfect for the formation of Netherite."
 				""
-				"The acidic, sufurous conditions on Venus mean vast amounts of Sulfur, and Sulfuric Acid, can be extracted from its Sands. "
+				"The acidic, sulfurous conditions on Venus mean vast amounts of Sulfur, and Sulfuric Acid, can be extracted from its sands. "
 			]
 			id: "5B7D5B4672813A99"
 			rewards: [{
@@ -947,11 +947,11 @@
 			dependencies: ["5B7D5B4672813A99"]
 			dependency_requirement: "one_completed"
 			description: [
-				"I hope you kept that spare Steel Rocket Engine from Earlier. "
+				"I hope you kept that spare Steel Rocket Engine from earlier. "
 				""
 				"Did you lend it to a friend? "
 				""
-				"OOPS, gonna have to fight the Ignis Again I guess..."
+				"OOPS, gonna have to fight the Ignis again I guess..."
 				""
 				"The Ostrum Engine channels Pure Nether Star Energy into the already overpowered Rocket Engine to really get some insane power."
 				""
@@ -1042,7 +1042,7 @@
 				""
 				"This infinite supply of sulfuric acid will make your 5x ore duplication a whole lot easier! "
 				""
-				"Also, venus standstone can be crushed to venus sand. So there truly is an infinte supply."
+				"Also, venus sandstone can be crushed to venus sand. So there truly is an infinte supply."
 			]
 			id: "360A78A3458743E1"
 			rewards: [{
@@ -1190,7 +1190,7 @@
 			description: [
 				"You can finally go and claim your reward."
 				""
-				"Give this bad boy a redstone signal and it will break bedrock beneath it"
+				"Give this bad boy a redstone signal and it will break the bedrock beneath it."
 			]
 			id: "762D34FA4C43E1AD"
 			rewards: [{
@@ -1200,7 +1200,7 @@
 			}]
 			shape: "rsquare"
 			size: 2.0d
-			subtitle: "The peak of Technology"
+			subtitle: "The Peak of Technology"
 			tasks: [{
 				id: "70D9A2EFDD87BAE2"
 				item: "bedrock_breaker:bedrockbreaker"

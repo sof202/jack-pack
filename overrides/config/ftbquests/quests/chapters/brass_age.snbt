@@ -64,7 +64,7 @@
 		}
 		{
 			dependencies: ["1628F4A2DDA05A00"]
-			description: ["Setting up crushing wheels so that they spin in opposite directions. This provides a huge new tool in your arsenal. You can now extract ores from new rocks, such as Tuff. Or make use of huge veins, such as Crimsite, Orchrum and Galena. "]
+			description: ["Set up crushing wheels so that they spin in opposite directions. This provides a huge new tool in your arsenal. You can now extract ores from new rocks, such as Tuff. Or make use of huge veins, such as Crimsite, Orchrum and Galena. "]
 			id: "469E142EC3738B07"
 			rewards: [{
 				id: "1FBF29BB60931026"
@@ -129,7 +129,7 @@
 				""
 				"However, Utherium is only found in one place... very far down. In the Undergarden."
 				""
-				"To get there, make a portal in the shape of a nether portal, but made of stone bricks. And use a catalyst as you would flint and steel."
+				"To get there, make a portal in the shape of a nether portal, but made of stone bricks. And use a 'catalyst' as you would flint and steel."
 			]
 			icon: {
 				Count: 1
@@ -190,13 +190,14 @@
 				title: "Process Control"
 				type: "checkmark"
 			}]
+            title: "Electrical Engineering"
 			x: -3.0d
 			y: -3.5d
 		}
 		{
 			dependencies: ["5B0B893303C953D6"]
 			description: [
-				"Ok so these are some additions to your redstone arsenal. The redstone links introduce wireless redstone. Amazing. Be warned though you will need to communicate with other players to ensure you are not transmitting your redstone signals ove the same channels!"
+				"Ok so these are some additions to your redstone arsenal. The redstone links introduce wireless redstone. Amazing. Be warned though you will need to communicate with other players to ensure you are not transmitting your redstone signals over the same channels!"
 				""
 				"The analogue lever has 16 postions, corresponding to each of the redstone strengths. This is actually very useful if you want to explore the redstone capabilities of Create."
 				""
@@ -391,7 +392,7 @@
 		}
 		{
 			dependencies: ["1628F4A2DDA05A00"]
-			description: ["You have the option to enhance yourself technologically. Exoskeletons give you buffs such as haste and strength. While jetpacks allow you flight. They must be powered using fuel and water. You can make other types of Jetpacks and exoskeletons using andesite and copper, they all have different benefts and drawbacks. Go and explore these yourself."]
+			description: ["You have the option to enhance yourself technologically. Exoskeletons give you buffs such as haste and strength. While jetpacks allow flight. They must be powered using fuel and water. You can make other types of Jetpacks and exoskeletons using andesite and copper, they all have different benefts and drawbacks. Go and explore these yourself."]
 			icon: {
 				Count: 1
 				id: "create_sa:brass_exoskeleton_chestplate"
@@ -546,7 +547,7 @@
 			description: [
 				"Oh boy is this.... electricity? Generated all by yourself???? holy shit! This is like actual Tekkit! We're getting there!"
 				""
-				"The alternator lets you convert rotation (measured in stress units [SU]) in to generic forge energy (FE)"
+				"The alternator lets you convert rotation (measured in stress units [SU]) in to generic forge energy (FE). FE is the universal energy unit across all electrical machines (coming soon)."
 			]
 			id: "4C9FEF86149616BB"
 			rewards: [{
@@ -619,7 +620,7 @@
 			description: [
 				"Liquid Mana will become useful if you want to produce your own ink at scale. "
 				""
-				"Liquid mana may also have certain industrial uses..."
+				"Liquid Mana may also have certain industrial uses..."
 			]
 			id: "71827E0986AFC8FC"
 			rewards: [{
@@ -706,7 +707,7 @@
 		{
 			dependencies: ["4519D0732093AABB"]
 			description: [
-				"Auto-echanting with hyper experience lets you enchant 1 level higher than the quide in the blaze-burner. So if it's max level then you get max + 1 on any item (weapon or armour or other!)"
+				"Auto-echanting with hyper experience lets you enchant 1 level higher than the guide in the blaze-burner. So if it's max level then you get max + 1 on any item (weapon or armour or other!)"
 				""
 				"This potent, super-concentrated experience may have other uses... but you'll have to look to the tech tree for this innovation."
 			]
@@ -874,7 +875,7 @@
 		}
 		{
 			dependencies: ["53C3F83E714DD9D7"]
-			description: ["Steam Power is gonna get you those crazy stress units you need to power large factores (and beyond?). This quest will get you a Level 4 boiler. But they can go up to level 8. See the ponder for more info."]
+			description: ["Steam Power is gonna get you those crazy stress units you need to power large factories (and beyond?). This quest will get you a Level 4 boiler. But they can go up to level 8. See the ponder for more info."]
 			icon: "create:steam_engine"
 			id: "2A698F615D31F7B5"
 			rewards: [{
@@ -997,7 +998,7 @@
 				""
 				"You will need to have a hot air intake, which you can create using creosote (consult JEI). Once you have inserted your items, you will need to cover the top using another hatch and, like on the coke oven, pipe the flue gas away!"
 				""
-				"The blast furnace can be any height, the taller it is then the faster it will smelt"
+				"The blast furnace can be any height, the taller it is then the faster it will smelt."
 			]
 			icon: "tfmg:blast_furnace_output"
 			id: "2981E451B46F1395"
@@ -1110,7 +1111,7 @@
 				type: "xp_levels"
 				xp_levels: 10
 			}]
-			subtitle: "Antisemitic Crafting"
+			subtitle: "Antisemetic Crafting"
 			tasks: [{
 				id: "1075EB3E9DDC2555"
 				item: "create:precision_mechanism"
@@ -1128,7 +1129,7 @@
 				type: "xp_levels"
 				xp_levels: 5
 			}]
-			subtitle: "isnt this just glass?"
+			subtitle: "Isn't this just glass?"
 			tasks: [{
 				id: "6356563E244141C6"
 				item: "create:sturdy_sheet"
@@ -1147,7 +1148,7 @@
 				type: "xp_levels"
 				xp_levels: 10
 			}]
-			subtitle: "This is why you play modded mineraft"
+			subtitle: "This is why you play modded minecraft"
 			tasks: [{
 				id: "4929418FB64A7F90"
 				item: {
@@ -1170,7 +1171,7 @@
 				xp_levels: 1
 			}]
 			shape: "rsquare"
-			subtitle: "Waste product or co-product?"
+			subtitle: "Waste product or coproduct?"
 			tasks: [{
 				id: "51DFE04E7E58A267"
 				item: "tfmg:creosote_bucket"
@@ -1483,7 +1484,7 @@
 		}
 		{
 			dependencies: ["114D12D35CD9CAF0"]
-			description: ["The Ink you use to make you scroll dictates it's power"]
+			description: ["The Ink you use to make your scroll dictates its power"]
 			icon: "irons_spellbooks:common_ink"
 			id: "15754A9960AFD0CA"
 			rewards: [{
@@ -1658,7 +1659,7 @@
 		}
 		{
 			dependencies: ["406909422032F6BA"]
-			description: ["Taken from animals using a cauldron. Or, can be refined from Meat Soup made in the Tinker's smeltery, this way uses many less animals."]
+			description: ["Taken from animals using a cauldron. Or, can be refined from Meat Soup made in the Tinker's smeltery, this way uses way less animals."]
 			id: "69A6BE7B461B8014"
 			rewards: [{
 				id: "0820142735D298F0"
@@ -1716,7 +1717,7 @@
 				type: "xp_levels"
 				xp_levels: 5
 			}]
-			subtitle: "Eternal Erection "
+			subtitle: "Eternal Erection"
 			tasks: [{
 				id: "2EBDEC4B7EE307DD"
 				item: "irons_spellbooks:frozen_bone"
@@ -1745,7 +1746,7 @@
 		}
 		{
 			dependencies: ["406909422032F6BA"]
-			description: ["Taken from a charged creeper. Or can be filled from a Tesla Coil (See Pigeon Lover quest)"]
+			description: ["Taken from a charged creeper. Or can be filled from a Tesla Coil (See 'Pigeon Lover' quest)"]
 			id: "068087CECC200577"
 			rewards: [{
 				id: "58DE8B5BF1739EE9"
@@ -1837,7 +1838,7 @@
 				""
 				"I have highlighted some of the new potions you can make. But make no mistake, this is not ALL of them."
 				""
-				"I'll also throw in some potions of interest from other mods! Because why not, you gotta find out about them somehow"
+				"I'll also throw in some potions of interest from other mods! Because why not, you gotta find out about them somehow."
 			]
 			icon: "minecraft:dragon_breath"
 			id: "3DD0471FEE141627"
@@ -1847,7 +1848,7 @@
 				xp_levels: 1
 			}]
 			size: 2.0d
-			subtitle: "perhaps some transmutation?"
+			subtitle: "Perhaps some transmutation?"
 			tasks: [{
 				id: "64B5DC9527FE7E85"
 				title: "Alchemical Adventures"
@@ -1937,7 +1938,7 @@
 		}
 		{
 			dependencies: ["3DD0471FEE141627"]
-			description: ["see in lava... didnt need me to tell you that"]
+			description: ["See in lava... didn't need me to tell you that"]
 			id: "4089863E025BA728"
 			rewards: [{
 				id: "3CCB3502FDBABBE4"
@@ -1960,7 +1961,7 @@
 		}
 		{
 			dependencies: ["3DD0471FEE141627"]
-			description: ["can walk on ceilings"]
+			description: ["Can walk on ceilings"]
 			id: "62E1DF6BAD317B0F"
 			rewards: [{
 				id: "2563DCA25DC687B2"
@@ -2029,7 +2030,7 @@
 		}
 		{
 			dependencies: ["3DD0471FEE141627"]
-			description: ["resistence to wither... very powerful stuff. But you'll need to kill a creature of nightmare to make it..."]
+			description: ["Resistence to wither... very powerful stuff. But you'll need to kill a creature of nightmare to make it..."]
 			id: "3BFCE572AB773009"
 			rewards: [{
 				id: "7FD5B1FDDE9F51D3"
@@ -2085,7 +2086,7 @@
 		}
 		{
 			dependencies: ["53C3F83E714DD9D7"]
-			description: ["Deployers are an essential component of the Create arsenal. They essentially act like mechanical hands"]
+			description: ["Deployers are an essential component of the Create arsenal. They essentially act like mechanical hands, they can do basically any right click action for you and a few extra 'fun' things later."]
 			id: "422C1114816C99DE"
 			rewards: [{
 				id: "000F157AC34E3C88"
@@ -2135,7 +2136,7 @@
 				item: "moremekanismprocessing:dirty_dust_lapis"
 				type: "item"
 			}]
-			title: "La taking the Pis"
+			title: "La taking ze Pis"
 			x: 7.0d
 			y: -6.0d
 		}
@@ -2173,14 +2174,14 @@
 		}
 		{
 			dependencies: ["53C3F83E714DD9D7"]
-			description: ["Blaze Burners can be used to automate Farmer's Delight Recipes. Apply a cooking guide to a blaze burner to allow it to this."]
+			description: ["Blaze Burners can be used to automate Farmer's Delight Recipes. Apply a cooking guide to a blaze burner to allow it to make this."]
 			id: "64133A846CBBA9B6"
 			rewards: [{
 				id: "0AB3CA176A01A438"
 				type: "xp_levels"
 				xp_levels: 1
 			}]
-			subtitle: "Blazed Chef: Evey kitchen has one."
+			subtitle: "Blazed Chef: Every kitchen has one."
 			tasks: [{
 				id: "11CDD3DDF4CD6EE6"
 				item: {
