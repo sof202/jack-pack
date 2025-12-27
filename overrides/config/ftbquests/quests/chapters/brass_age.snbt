@@ -1,0 +1,2200 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "brass_age"
+	group: ""
+	icon: "create:brass_block"
+	id: "5AC7F209936542E9"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["275BC5DB5D795706"]
+			description: [
+				"Your first alloy! Well done."
+				""
+				"Now for some new Create Machines. The create quests will be a little bit more hands-off from here, by the nature of the mod its impossible to show you everything, it is massive. I would highly adivse you to explore it more in-depth yourself though."
+				""
+				"This new material may also unlock some more... arcane uses."
+			]
+			icon: "create:brass_ingot"
+			id: "70386FDBA3366754"
+			rewards: [{
+				id: "231EA837B560B3BD"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 2.5d
+			subtitle: "New Horizons"
+			tasks: [{
+				id: "7028CE479E2EB226"
+				title: "The Brass Age"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F4DFDF5BC46EE30"]
+			description: [
+				"The automatic crafters are powered by a cog. The cool thing here is, is that they're not just bound to a three-by-three grid. The possibilities are endless!"
+				""
+				"They allow automatic crafting of all shaped recipes. They also have their own unique recipes. Please see JEI for more info. To get the crafters working they all need to 'face into one another'. What does that mean? Good question, the ponder should tell you. "
+				""
+				"Also why 21 crafters? another good question. The next quest will have your answer."
+			]
+			id: "1628F4A2DDA05A00"
+			rewards: [{
+				id: "3E35BCBE276CC082"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 2.0d
+			subtitle: "For the lazy"
+			tasks: [{
+				count: 21L
+				id: "14F192FD91E93B59"
+				item: { Count: 27, id: "create:mechanical_crafter" }
+				type: "item"
+			}]
+			title: "Automated Crafting"
+			x: 3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1628F4A2DDA05A00"]
+			description: ["Setting up crushing wheels so that they spin in opposite directions. This provides a huge new tool in your arsenal. You can now extract ores from new rocks, such as Tuff. Or make use of huge veins, such as Crimsite, Orchrum and Galena. "]
+			id: "469E142EC3738B07"
+			rewards: [{
+				id: "1FBF29BB60931026"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Jump inside them"
+			tasks: [{
+				count: 2L
+				id: "4B2DDB60383BCF25"
+				item: { Count: 2, id: "create:crushing_wheel" }
+				type: "item"
+			}]
+			title: "Crushing Wheels"
+			x: 4.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5B0B893303C953D6"]
+			description: [
+				"Brass versions of earlier inventory-movers allow you to apply filters to them, only letting specific types (or specific LISTS of types) of items through. Or only letting through a set number at a time."
+				""
+				"Brass funnels are very useful for mixing recipes, for example, as you can have it only take out the completed item, rather than extracting the inputs by mistake"
+			]
+			icon: "create:brass_funnel"
+			id: "4A136F90F51A191F"
+			rewards: [{
+				id: "5B6FA5AD58CFCA52"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Different Water Fountains"
+			tasks: [
+				{
+					id: "37E547B768CC40EE"
+					item: "create:brass_funnel"
+					type: "item"
+				}
+				{
+					id: "56C2F27E53E88DAF"
+					item: "create:smart_chute"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0C4CF5181BA513C5"
+					item: { Count: 2, id: "create:brass_tunnel" }
+					type: "item"
+				}
+			]
+			title: "Segregation"
+			x: -3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["70386FDBA3366754"]
+			description: [
+				"You want to make your OWN Scrolls? To do that you'll need a scroll forge. "
+				"To make such a device, you'll need a crystal with the ability to focus this energy."
+				""
+				"Utherium is the answer."
+				""
+				"However, Utherium is only found in one place... very far down. In the Undergarden."
+				""
+				"To get there, make a portal in the shape of a nether portal, but made of stone bricks. And use a catalyst as you would flint and steel."
+			]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:archevoker_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "10DE2A564BCF4FE5"
+			rewards: [{
+				id: "35BE66F1B9DA4FF8"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "45A34BC930A1948C"
+				type: "checkmark"
+			}]
+			title: "Further Mystical Frontiers"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["70386FDBA3366754"]
+			icon: "create:flywheel"
+			id: "5F4DFDF5BC46EE30"
+			rewards: [{
+				id: "716CA4B529C9B42C"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			subtitle: "Progress is slow but steady"
+			tasks: [{
+				id: "7DC98D84EB0EF001"
+				title: "Slightly More Advanced Machines"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5F4DFDF5BC46EE30"]
+			description: ["One of the big innovations of the brass age is the ability to more tightly control your contraptions. This can be done through the integration of redstone into your machines."]
+			icon: "create:analog_lever"
+			id: "5B0B893303C953D6"
+			rewards: [{
+				id: "566C9ADACD3A67ED"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 2.0d
+			subtitle: "Yet MORE horrible flashbacks"
+			tasks: [{
+				id: "178A09F69DB7AE23"
+				title: "Process Control"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5B0B893303C953D6"]
+			description: [
+				"Ok so these are some additions to your redstone arsenal. The redstone links introduce wireless redstone. Amazing. Be warned though you will need to communicate with other players to ensure you are not transmitting your redstone signals ove the same channels!"
+				""
+				"The analogue lever has 16 postions, corresponding to each of the redstone strengths. This is actually very useful if you want to explore the redstone capabilities of Create."
+				""
+				"The pulsed repeater and toggled latch are just some redstone devices I got you to make to show you the potential. Others are out there, look into JEI for more."
+			]
+			icon: "create:redstone_link"
+			id: "5133C50DCFE1EECF"
+			rewards: [{
+				id: "60FE645AD1D57AB4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "SethBling's wet-fucking-dream"
+			tasks: [
+				{
+					id: "2382BDE73BD695F7"
+					item: "create:analog_lever"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "5FEDFF7BE55176E0"
+					item: { Count: 6, id: "create:redstone_link" }
+					type: "item"
+				}
+				{
+					id: "080D6C982CA84738"
+					item: "create:pulse_repeater"
+					type: "item"
+				}
+				{
+					id: "4BFB187923326A2D"
+					item: "create:powered_toggle_latch"
+					type: "item"
+				}
+			]
+			title: "Next Gen Redstone"
+			x: -4.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5B0B893303C953D6"]
+			description: ["Clutches take a redstone signal and either do or dont let rotation pass through them. I have you make a selection here. Clutches are VERY useful as they basically let you turn contraptions on and off at will. Or (as the case may be) under other circumstances, such as if a chest or tank is full, or anything really."]
+			id: "00B69B8A18911132"
+			rewards: [{
+				id: "528284BBF7F45989"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Manual machines"
+			tasks: [
+				{
+					id: "2B40A92FBFA70FA8"
+					item: "create:clutch"
+					type: "item"
+				}
+				{
+					id: "01FDF5D51BFAEC5A"
+					item: "create_connected:inverted_clutch"
+					type: "item"
+				}
+				{
+					id: "214B9A0AEDDF8C3E"
+					item: "create_connected:overstress_clutch"
+					type: "item"
+				}
+			]
+			title: "Coming in clutch"
+			x: -5.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5B0B893303C953D6"]
+			description: [
+				"A smart observer will give a redstone signal if it sees a specific type (or amount) of items in an inventory. "
+				""
+				"The threshold switch will give a redstone signal when an inventory is x% full, where x can be set by you."
+			]
+			icon: "create:content_observer"
+			id: "72E27D8DF517667D"
+			rewards: [{
+				id: "13A2614E29A9A3B7"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [
+				{
+					id: "3B8793E3B4EC12B9"
+					item: "create:content_observer"
+					type: "item"
+				}
+				{
+					id: "7167EBA12A25112B"
+					item: "create:stockpile_switch"
+					type: "item"
+				}
+			]
+			title: "Observe!"
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5CFA79C2D9AE476B"]
+			description: ["The scroll forge is used to make your OWN scrolls"]
+			id: "114D12D35CD9CAF0"
+			rewards: [{
+				id: "4746B8C8712982AF"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "770A4338F482B4E1"
+				item: "irons_spellbooks:scroll_forge"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["10DE2A564BCF4FE5"]
+			description: [
+				"The Gateway to the Undergarden."
+				""
+				"The undergarden may contain some OTHER materials with magical properties..."
+			]
+			icon: "undergarden:catalyst"
+			id: "602A5097241E6149"
+			rewards: [{
+				id: "06C345FB65214CD1"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 1.0d
+			tasks: [
+				{
+					id: "789565E6D3393321"
+					item: "undergarden:catalyst"
+					type: "item"
+				}
+				{
+					count: 14L
+					id: "5F7394F5A47C7D2E"
+					item: "minecraft:stone_bricks"
+					type: "item"
+				}
+			]
+			title: "The Undergarden"
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["10DE2A564BCF4FE5"]
+			description: [
+				"You can get electrum nuggets from crushing Tuff."
+				""
+				"OR "
+				""
+				"You can make electrum by alloying (either using Create or Tinker's) Gold and Silver."
+				"How do you get silver?? "
+				"By crushing Galena, of course."
+			]
+			id: "43E6183F151EFDB7"
+			rewards: [{
+				id: "0B7AFC03DA235646"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "The All-Rounder"
+			tasks: [{
+				id: "078E9510ABF895EB"
+				item: "irons_spellbooks:artificer_cane"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["602A5097241E6149"]
+			id: "5CFA79C2D9AE476B"
+			rewards: [{
+				id: "28C53DF992C82117"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "30B77EB0A7D6C5ED"
+				item: "undergarden:utherium_crystal"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1628F4A2DDA05A00"]
+			description: ["You have the option to enhance yourself technologically. Exoskeletons give you buffs such as haste and strength. While jetpacks allow you flight. They must be powered using fuel and water. You can make other types of Jetpacks and exoskeletons using andesite and copper, they all have different benefts and drawbacks. Go and explore these yourself."]
+			icon: {
+				Count: 1
+				id: "create_sa:brass_exoskeleton_chestplate"
+				tag: { }
+			}
+			id: "06C0E098F0F2D18B"
+			rewards: [{
+				id: "63963321500BDAA8"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Just need Cortana on your shoulder"
+			tasks: [
+				{
+					id: "3760CB2B534DB8D7"
+					item: {
+						Count: 1
+						id: "create_sa:brass_jetpack_chestplate"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "18797013BDDA04E2"
+					item: {
+						Count: 1
+						id: "create_sa:brass_exoskeleton_chestplate"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			title: "TransSteveism"
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["06C0E098F0F2D18B"]
+			description: ["A full netherite set here will grant you fire immunity. You can walk through lava"]
+			icon: {
+				Count: 1
+				id: "create:netherite_diving_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2043AA2FA9C972FA"
+			rewards: [{
+				id: "660C9939F96873DA"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "117"
+			tasks: [
+				{
+					id: "0827C04B0F499C46"
+					item: {
+						Count: 1
+						id: "create:netherite_backtank"
+						tag: {
+							Air: 900
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "23E7B83833A52DE2"
+					item: {
+						Count: 1
+						id: "create:netherite_diving_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "077C6BD31A2A7BE8"
+					item: {
+						Count: 1
+						id: "create:netherite_diving_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "00A2A9D642DB39B5"
+					item: {
+						Count: 1
+						id: "create_sa:netherite_jetpack_chestplate"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			title: "Master Chief"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1628F4A2DDA05A00"]
+			icon: {
+				Count: 1
+				id: "create_sa:portable_drill"
+				tag: { }
+			}
+			id: "3029845EA340C985"
+			rewards: [{
+				id: "586777C7FA34E353"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [
+				{
+					id: "14D95873B673428D"
+					item: {
+						Count: 1
+						id: "create_sa:portable_drill"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "7955292B29CB7025"
+					item: {
+						Count: 1
+						id: "create_sa:grapplin_whisk"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "42270F99B3FF9846"
+					item: {
+						Count: 1
+						id: "create_sa:slime_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Toys"
+			x: 5.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1628F4A2DDA05A00"]
+			description: [
+				"Oh boy is this.... electricity? Generated all by yourself???? holy shit! This is like actual Tekkit! We're getting there!"
+				""
+				"The alternator lets you convert rotation (measured in stress units [SU]) in to generic forge energy (FE)"
+			]
+			id: "4C9FEF86149616BB"
+			rewards: [{
+				id: "119B23E4179F44FA"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Ohm-y god"
+			tasks: [{
+				id: "3E1E36CEBA573A07"
+				item: "createaddition:alternator"
+				type: "item"
+			}]
+			title: "Dynamism"
+			x: 3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["5F4DFDF5BC46EE30"]
+			description: [
+				"Thought you'd escaped this, aye? You FOOL!"
+				""
+				"Go catch a live blaze. "
+				""
+				"Blaze burners are used in many Create recipes. You normally place a blaze burner under a mixer. You then need to feed it fuel (solid or liquid [See adjacent quest]) to get it up to temperature for a set period of time. Some fuels will superheat the blaze burner, which is required for some higher-tier recipes. See JEI for these fuels."
+			]
+			id: "53C3F83E714DD9D7"
+			rewards: [{
+				id: "24E846D21F2EDF2E"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			subtitle: "Blaze Slavery"
+			tasks: [{
+				id: "5EA9E2E07D1A5054"
+				item: "create:blaze_burner"
+				type: "item"
+			}]
+			title: "Time to catch a blaze"
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["53C3F83E714DD9D7"]
+			description: [
+				"Giving your blaze burner a straw will allow you to pipe any liquid fuel into it. "
+				""
+				"This could be lava, biofuel, seed oil, crude oil, blazing blood... anything."
+			]
+			id: "023E24DD4FAE2ADD"
+			rewards: [{
+				id: "09A472379E5513E5"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "sucky sucky time ;)"
+			tasks: [{
+				id: "0C7D337F5A0A284C"
+				item: "createaddition:straw"
+				type: "item"
+			}]
+			title: "Liquid Fuels"
+			x: -2.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["34384F46A61CF2B5"]
+			description: [
+				"Liquid Mana will become useful if you want to produce your own ink at scale. "
+				""
+				"Liquid mana may also have certain industrial uses..."
+			]
+			id: "71827E0986AFC8FC"
+			rewards: [{
+				id: "3404DBA0622EFFB7"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Where Science Meets Magic"
+			tasks: [{
+				id: "476A0AB54B3E04F2"
+				item: "create_wizardry:mana_bucket"
+				type: "item"
+			}]
+			title: "Industrial Wizardy"
+			x: -2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["10DE2A564BCF4FE5"]
+			description: [
+				"Standing on a disenchanter will remove your experience and let you store it in liquid form."
+				""
+				"Conveying experience nuggets (that you get from, say, crushing wheels) will also convert them into a liquid."
+			]
+			id: "002C6554F565251E"
+			rewards: [{
+				id: "6D763051D049281A"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			subtitle: "The classic XP vault"
+			tasks: [{
+				id: "29A220914BC48B21"
+				item: "create_enchantment_industry:disenchanter"
+				type: "item"
+			}]
+			title: "Industrial Echanting"
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["002C6554F565251E"]
+			description: [
+				"The printing press is actually a pretty amazing device. "
+				""
+				"Beyond just fermenting a christian reformation, you can copy written books by feeding the printer ink and conveying a book beneath it. "
+				""
+				"But much MUCH more importantly you can copy ENCHANTED books by feeding it liquid XP. "
+			]
+			id: "4529CE954448C273"
+			rewards: [{
+				id: "292F0553DF508F57"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Johannes Blockenberg"
+			tasks: [{
+				id: "17902F0A337414A6"
+				item: "create_enchantment_industry:printer"
+				type: "item"
+			}]
+			title: "Printing Press"
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["002C6554F565251E"]
+			description: ["Put an enchanted book into an enchanting guide and right click on a blaze burner, this is now an auto-enchanter. If an item compatible with the enchant is conveyed in, then it will auto enchant given liquid experience is provided."]
+			id: "4519D0732093AABB"
+			rewards: [{
+				id: "39E57A52DB7E6E85"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			subtitle: "Blaze's instruction book"
+			tasks: [{
+				id: "518658CCF2C80036"
+				item: "create_enchantment_industry:enchanting_guide"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["4519D0732093AABB"]
+			description: [
+				"Auto-echanting with hyper experience lets you enchant 1 level higher than the quide in the blaze-burner. So if it's max level then you get max + 1 on any item (weapon or armour or other!)"
+				""
+				"This potent, super-concentrated experience may have other uses... but you'll have to look to the tech tree for this innovation."
+			]
+			id: "79272FEB43DCEED0"
+			rewards: [{
+				id: "3A3F20BCE4AABE37"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "What Mark Zuckerburg wishes he could give you"
+			tasks: [{
+				id: "386E38041D8B6BEC"
+				item: "create_enchantment_industry:hyper_experience_bottle"
+				type: "item"
+			}]
+			title: "Concentrated Experience"
+			x: 2.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["4C9FEF86149616BB"]
+			description: ["The motor will let you reconvert FE into SU (with a roughly 20% loss in efficiency). The accumulator is a multiblock that lets you store electricity, with an FE capacity proportional with it's size."]
+			icon: "createaddition:electric_motor"
+			id: "29891946E55316BC"
+			rewards: [{
+				id: "09D332003737E481"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Watt was that?"
+			tasks: [
+				{
+					id: "70F5F3E4488B474B"
+					item: "createaddition:electric_motor"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5004AE9653FB4D42"
+					item: { Count: 8, id: "createaddition:modular_accumulator" }
+					type: "item"
+				}
+			]
+			title: "Antidynamism"
+			x: 3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["4C9FEF86149616BB"]
+			description: [
+				"You connect wires like in Fallout 4 if that means anything to you."
+				""
+				"If it doesn't then go and play fallout 4"
+			]
+			icon: "createaddition:copper_spool"
+			id: "77EF6F5CF30BBEBD"
+			rewards: [{
+				id: "23C6346AA68B7762"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Little Leccy"
+			tasks: [
+				{
+					count: 4L
+					id: "5709F1B7BDE5BCA6"
+					item: { Count: 4, id: "createaddition:connector" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4312159E15B095F3"
+					item: { Count: 2, id: "createaddition:copper_spool" }
+					type: "item"
+				}
+			]
+			title: "LV Grid"
+			x: 4.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["77EF6F5CF30BBEBD"]
+			description: ["These wires (and connectors) can transfer more FE per Tick"]
+			icon: "createaddition:gold_spool"
+			id: "6705963503F42D92"
+			rewards: [{
+				id: "4388287C69D2A438"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Big Leccy"
+			tasks: [
+				{
+					count: 2L
+					id: "6BAFA5C4A7902BA0"
+					item: { Count: 2, id: "createaddition:gold_spool" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7C02E6AD21FB7AD8"
+					item: { Count: 2, id: "createaddition:large_connector" }
+					type: "item"
+				}
+			]
+			title: "HV Grid"
+			x: 5.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["469E142EC3738B07"]
+			description: ["The cruching wheels open up many more avenues through which you can gather resources."]
+			id: "751CE1408A7DA9E2"
+			rewards: [{
+				id: "210CB950251F435E"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			subtitle: "a very clever title if I do say so myself"
+			tasks: [
+				{
+					id: "60B887107572FAAB"
+					item: "create:crimsite"
+					type: "item"
+				}
+				{
+					id: "739270133BF96C41"
+					item: "create:veridium"
+					type: "item"
+				}
+				{
+					id: "0CA81645D1ACF4F9"
+					item: "tfmg:galena"
+					type: "item"
+				}
+				{
+					id: "24748006797EC40F"
+					item: "minecraft:tuff"
+					type: "item"
+				}
+				{
+					id: "5E1A9E158218B60E"
+					item: "tfmg:sulfur"
+					type: "item"
+				}
+				{
+					id: "71CF503CC557725C"
+					item: "tfmg:lignite"
+					type: "item"
+				}
+				{
+					id: "0B91FC1F93770348"
+					item: "tfmg:bauxite"
+					type: "item"
+				}
+				{
+					id: "06337DB6918BB55A"
+					item: "twigs:rhyolite"
+					type: "item"
+				}
+			]
+			title: "MOre?"
+			x: 5.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["53C3F83E714DD9D7"]
+			description: ["Steam Power is gonna get you those crazy stress units you need to power large factores (and beyond?). This quest will get you a Level 4 boiler. But they can go up to level 8. See the ponder for more info."]
+			icon: "create:steam_engine"
+			id: "2A698F615D31F7B5"
+			rewards: [{
+				id: "4FDD5346EFC26C46"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "PV=nRT"
+			tasks: [
+				{
+					count: 4L
+					id: "2A1EE72781366AAF"
+					item: { Count: 4, id: "create:steam_engine" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "19FC92C924D55014"
+					item: { Count: 16, id: "create:fluid_tank" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0703CE5AFF434B5F"
+					item: { Count: 4, id: "create:blaze_burner" }
+					type: "item"
+				}
+			]
+			title: "Full Steam Ahead"
+			x: -1.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["2A698F615D31F7B5"]
+			description: ["This serves no purpose other than being fucking cool"]
+			id: "0D396864C53F28C1"
+			rewards: [{
+				id: "600E69746A3824CB"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Hymn Time"
+			tasks: [{
+				count: 3L
+				id: "27F3D20E82DFF437"
+				item: { Count: 3, id: "create:steam_whistle" }
+				type: "item"
+			}]
+			title: "Church Organ"
+			x: -2.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["53C3F83E714DD9D7"]
+			id: "6D916D621FD09BBD"
+			rewards: [{
+				id: "0014FEC77C546160"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			subtitle: "Sorta kinda steel"
+			tasks: [{
+				id: "1AA374EE52001E1F"
+				item: "tfmg:cast_iron_ingot"
+				type: "item"
+			}]
+			title: "The Iron Age"
+			x: 0.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["6D916D621FD09BBD"]
+			description: ["Remember to pipe away your flue gas (CO2) otherwise it wont work!!!!!!!"]
+			id: "6023E46C64DD5181"
+			rewards: [{
+				id: "4E0DB470E691D1EB"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			subtitle: "Pablo Escobar's Oven"
+			tasks: [{
+				count: 9L
+				id: "1E985B446DB16DD3"
+				item: { Count: 9, id: "tfmg:coke_oven" }
+				type: "item"
+			}]
+			title: "Coke Oven"
+			x: 0.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6023E46C64DD5181"]
+			description: ["Coke burns 16 items per use as opposed to coal's 8. so really all your coal should be coked if possible!"]
+			id: "1047611A0E1F377B"
+			rewards: [{
+				id: "7AEC41C176E1B07F"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			subtitle: "coked up coal *sniff*"
+			tasks: [{
+				id: "561EE58FE2C643E0"
+				item: "tfmg:coal_coke"
+				type: "item"
+			}]
+			title: "Better Coal"
+			x: 0.0d
+			y: -11.5d
+		}
+		{
+			dependencies: [
+				"1047611A0E1F377B"
+				"2FE5BDC2C05906F8"
+			]
+			description: [
+				"The blast furnace may be slightly tricky to get working. But with some time, patience, and youtube it should be possible!"
+				""
+				"You will need to have a hot air intake, which you can create using creosote (consult JEI). Once you have inserted your items, you will need to cover the top using another hatch and, like on the coke oven, pipe the flue gas away!"
+				""
+				"The blast furnace can be any height, the taller it is then the faster it will smelt"
+			]
+			icon: "tfmg:blast_furnace_output"
+			id: "2981E451B46F1395"
+			rewards: [{
+				id: "6446FADBCAEDF1C2"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			subtitle: "Hotter furnace"
+			tasks: [
+				{
+					count: 20L
+					id: "5B4CDC016E6F907B"
+					item: { Count: 20, id: "tfmg:fireproof_brick_reinforcement" }
+					type: "item"
+				}
+				{
+					id: "7AD5BBA91D995C3F"
+					item: "tfmg:blast_furnace_output"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7BEDF4D10C8CE93B"
+					item: { Count: 2, id: "tfmg:blast_furnace_hatch" }
+					type: "item"
+				}
+				{
+					count: 19L
+					id: "07DFC5327062DAA1"
+					item: { Count: 19, id: "tfmg:fireproof_bricks" }
+					type: "item"
+				}
+			]
+			title: "Blast Furnace"
+			x: 0.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["7F4FDE1DF1C073FD"]
+			description: [
+				"Steel. The wonder material, stronger than iron. When casting molten steel, use the Create:TFMG casting table to get TFMG steel or use the Tinker's Casting table to get Tinker's steel. I think the tinkers casting table is slightly more resource efficient based on how many millibuckets tinker's assumes is 1 ingot vs TFMG. "
+				""
+				"This is where we're starting to leave the realm of the Create mod to explore further technologies. However, I have barely scratched the surface of the vast number of things you can do with this wonderful mod."
+				""
+				"&l&oI've not even covered the trains!!&r &r"
+				""
+				"I highly recommend you look up some videos or at least the advancements tab to explore this mod further."
+				""
+				" "
+			]
+			icon: "mekanism:ingot_steel"
+			id: "0462055597F0E725"
+			rewards: [{
+				id: "05E6BBB9EF8F850E"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			subtitle: "Superman is made of this or something"
+			tasks: [{
+				id: "7F34BA6EC695FDE9"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:ingots/steel"
+					}
+				}
+				type: "item"
+			}]
+			title: "Onwards to the Steel Age!"
+			x: 0.0d
+			y: -17.0d
+		}
+		{
+			dependencies: ["2981E451B46F1395"]
+			description: ["Reinforcing the Blast Furnace will increase the output rate of molten steel"]
+			id: "5F0DD927E782DC8B"
+			rewards: [{
+				id: "1DA9CDED7550D7C0"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "MOAR STEEL"
+			tasks: [{
+				count: 40L
+				id: "0878F5A5FBA025ED"
+				item: { Count: 40, id: "tfmg:blast_furnace_reinforcement" }
+				type: "item"
+			}]
+			title: "Reinforced Blast Furnace"
+			x: -1.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["53C3F83E714DD9D7"]
+			description: [
+				"Sequential crafting is something pretty unique to the create mod. But it is very important to wrap your head around. Items will probably be put on belts and different operations performed on that item in series to produce a finshed product. Like a production line."
+				""
+				"Sometimes the same set of actions must be done multiple times, as in the case of making a precision mechanism. "
+				""
+				"Sequential crafting will be important to progress."
+			]
+			id: "2A020B268DC5DDC5"
+			rewards: [{
+				id: "2B145A67597A7340"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Antisemitic Crafting"
+			tasks: [{
+				id: "1075EB3E9DDC2555"
+				item: "create:precision_mechanism"
+				type: "item"
+			}]
+			title: "Henry FordCraft"
+			x: 1.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["2A020B268DC5DDC5"]
+			id: "68BDC5E10D3E355F"
+			rewards: [{
+				id: "5C12864F15D39BC5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "isnt this just glass?"
+			tasks: [{
+				id: "6356563E244141C6"
+				item: "create:sturdy_sheet"
+				type: "item"
+			}]
+			title: "Flat Obsidian"
+			x: 2.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["68BDC5E10D3E355F"]
+			description: ["Feed it tanks of lava, need I say more?"]
+			id: "5F88B7FB605C5708"
+			rewards: [{
+				id: "3C830A2B027B42D1"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "This is why you play modded mineraft"
+			tasks: [{
+				id: "4929418FB64A7F90"
+				item: {
+					Count: 1
+					id: "create_sa:flamethrower"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "I love the smell of Napalm at /time set 20"
+			x: 3.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["6023E46C64DD5181"]
+			id: "7785EA9FB2C06B8C"
+			rewards: [{
+				id: "47662050EDA37701"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			subtitle: "Waste product or co-product?"
+			tasks: [{
+				id: "51DFE04E7E58A267"
+				item: "tfmg:creosote_bucket"
+				type: "item"
+			}]
+			title: "Creosote"
+			x: 1.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["7785EA9FB2C06B8C"]
+			id: "13891E55B60590E5"
+			rewards: [{
+				id: "1D8AE8949B832826"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Look at that varnish!"
+			tasks: [{
+				id: "7240CF9F69D12977"
+				item: "tfmg:hardened_planks"
+				type: "item"
+			}]
+			title: "Hardened Wood"
+			x: 2.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["10DE2A564BCF4FE5"]
+			description: ["You will need a material with the magical proprties of the Aether to make yourself an Arcane Anvil"]
+			icon: "aether:aether_portal_frame"
+			id: "6504DFA374D6BF9B"
+			rewards: [{
+				id: "6B4690E91F46EB98"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "The OG Dimension Mod"
+			tasks: [
+				{
+					count: 14L
+					id: "1AA12F5977FCFCA5"
+					item: { Count: 14, id: "minecraft:glowstone" }
+					type: "item"
+				}
+				{
+					id: "48D12196C734D519"
+					item: "minecraft:water_bucket"
+					type: "item"
+				}
+			]
+			title: "The Aether"
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6504DFA374D6BF9B"]
+			id: "5491DE810F1C3189"
+			rewards: [{
+				id: "110CA20801BC2F60"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "103877C7C7FA18B1"
+				item: "aether:book_of_lore"
+				type: "item"
+			}]
+			title: "WAILA?"
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6504DFA374D6BF9B"]
+			description: [
+				"Food of the gods. "
+				""
+				"And perhaps a useful material?"
+			]
+			id: "3BF93BBBE6528CE3"
+			rewards: [{
+				id: "3FAF7718705EB9EE"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Custard shard"
+			tasks: [{
+				id: "292B7B44B2A85FE1"
+				item: "aether:ambrosium_shard"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3BF93BBBE6528CE3"]
+			description: [
+				"The Arcane anvil is very powerful."
+				""
+				"You can use it to upgrade scrolls you have. "
+				"Imbue weapons and armour with scroll magic."
+			]
+			id: "3D5A7854B087E84A"
+			rewards: [{
+				id: "413A24590EABB308"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "5625478036615D1B"
+				item: "irons_spellbooks:arcane_anvil"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1628F4A2DDA05A00"]
+			icon: {
+				Count: 1
+				id: "create:potato_cannon"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4EB7EC85F9C9964D"
+			rewards: [{
+				id: "6DEB2498D5CFBE66"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Weapon of the IRA"
+			tasks: [
+				{
+					id: "1DD30AE60D2B840A"
+					item: {
+						Count: 1
+						id: "create:potato_cannon"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "51E3168AA74E556C"
+					item: { Count: 10, id: "minecraft:potato" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2A020B268DC5DDC5"]
+			description: ["This is essential. It takes one speed in and then just lets you set the correct speed coming out. Saving you a ton of headaches and space, please just start using these for you own sake."]
+			icon: "create:rotation_speed_controller"
+			id: "482159A9C3102A89"
+			rewards: [{
+				id: "70EEAA40CA343298"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Fucking Finally"
+			tasks: [
+				{
+					id: "7D00430E13C72A02"
+					item: "create:rotation_speed_controller"
+					type: "item"
+				}
+				{
+					id: "3E07AA503105E19E"
+					item: "create:large_cogwheel"
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["7785EA9FB2C06B8C"]
+			description: [
+				"When running, air intakes, well, intake air..."
+				""
+				"They make 'air' a pipable fluid. Very useful for making hot air in a blast stove."
+				""
+				"Blast stoves make Hot Air, which is then pumped into a Blast Furnace to achieve the very high temperature required when making steel."
+				""
+				"Pump creosote into the bottom face of the bottom block, and pump air one of the side faces of the bottom block. Make sure to have another pump pumping OUT of the bottom block as well, to remove CO2. Then hot air can be pumped from the top of the stove."
+			]
+			id: "2FE5BDC2C05906F8"
+			rewards: [{
+				id: "67762E6B0B9199FB"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			subtitle: "I'm a huge fan of yours"
+			tasks: [
+				{
+					count: 4L
+					id: "7FE99F051D6A55E2"
+					item: { Count: 4, id: "tfmg:air_intake" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "0131BC87FBD80552"
+					item: { Count: 3, id: "tfmg:blast_stove" }
+					type: "item"
+				}
+			]
+			title: "Deep Breath"
+			x: 1.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["29891946E55316BC"]
+			description: ["Tesla Coils will charge items beneath them if you give them power. If you apply a redstone signal they will start electrocuting nearby mobs, making them very good for mob farms."]
+			id: "08077EC98D5D2E2B"
+			rewards: [{
+				id: "485B3C8AA7906D3B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "0854CAC88C9BF0AF"
+				item: "createaddition:tesla_coil"
+				type: "item"
+			}]
+			title: "Pigeon Lover"
+			x: 4.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["08077EC98D5D2E2B"]
+			id: "3669F5752E8E903C"
+			rewards: [{
+				id: "1E8CD8121BF559C9"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Realism 101"
+			tasks: [{
+				id: "6A5DA162286E1856"
+				item: "irons_spellbooks:lightning_bottle"
+				type: "item"
+			}]
+			title: "Captured Electricity"
+			x: 5.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["2981E451B46F1395"]
+			id: "7F4FDE1DF1C073FD"
+			rewards: [{
+				id: "6B6354E5078DF3D4"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 10L
+					id: "6A6491359A72B3DD"
+					item: "tfmg:limesand"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "53C3112196EBB32D"
+					item: { Count: 10, id: "tfmg:coal_coke_dust" }
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "76745AE26F5033DB"
+					item: { Count: 10, id: "create:crushed_raw_iron" }
+					type: "item"
+				}
+			]
+			title: "Steel Components"
+			x: 0.0d
+			y: -14.5d
+		}
+		{
+			dependencies: ["5B0B893303C953D6"]
+			id: "5878BBEC54397FF6"
+			rewards: [{
+				id: "0457A5E67D2A216B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [
+				{
+					id: "055E1551392FAD5F"
+					item: "create_connected:brass_gearbox"
+					type: "item"
+				}
+				{
+					id: "30F29B278FD37D2C"
+					item: "create_connected:vertical_brass_gearbox"
+					type: "item"
+				}
+			]
+			title: "Finicky blocks for finicky builds"
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["114D12D35CD9CAF0"]
+			description: ["The Ink you use to make you scroll dictates it's power"]
+			icon: "irons_spellbooks:common_ink"
+			id: "15754A9960AFD0CA"
+			rewards: [{
+				id: "18D24AE3D0E072FD"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "0F6E5FB709BA3D76"
+				title: "Inked Up"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["114D12D35CD9CAF0"]
+			description: ["The Items you use to create your scroll dictates its type"]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:scroll"
+				tag: {
+					ISB_Spells: {
+						data: [{
+							id: "irons_spellbooks:sonic_boom"
+							index: 0
+							level: 1
+							locked: 1b
+						}]
+						maxSpells: 1
+						mustEquip: 0b
+						spellWheel: 0b
+					}
+				}
+			}
+			id: "406909422032F6BA"
+			rewards: [{
+				id: "5282BC1F4655C1F6"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "2C7D49048570B63D"
+				title: "Flavour?"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["10DE2A564BCF4FE5"]
+			description: ["You can make your own arcane essence!"]
+			id: "34384F46A61CF2B5"
+			rewards: [{
+				id: "5C8DB690D3D20F7B"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "A little stronger than you'd think"
+			tasks: [{
+				id: "57716F0727FBD4F4"
+				item: "irons_spellbooks:arcane_essence"
+				type: "item"
+			}]
+			title: "Homebrew"
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["15754A9960AFD0CA"]
+			id: "28239AEDF2233B30"
+			rewards: [{
+				id: "1E15A38BEB5E66C4"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "43199177C68FC750"
+				item: "irons_spellbooks:common_ink"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["15754A9960AFD0CA"]
+			id: "3E5FFA1E21649A35"
+			rewards: [{
+				id: "60051BB43F481F9B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "61BA161C479FE352"
+				item: "irons_spellbooks:uncommon_ink"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["15754A9960AFD0CA"]
+			id: "00451005755F2D6C"
+			rewards: [{
+				id: "12F75D7E679D0CE3"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "6EF88ADAC33F65A5"
+				item: "irons_spellbooks:rare_ink"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["15754A9960AFD0CA"]
+			id: "1129871D1AF769E2"
+			rewards: [{
+				id: "731E7514007B840E"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "04C1F34F0A3F0537"
+				item: "irons_spellbooks:epic_ink"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["15754A9960AFD0CA"]
+			id: "5C652146BD9C052B"
+			rewards: [{
+				id: "044887581A6370C1"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "4A3ED59AA23BE1DC"
+				item: "irons_spellbooks:legendary_ink"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["43E6183F151EFDB7"]
+			description: ["The wayward compass will lead you to a catacomb"]
+			id: "629CE2B475F64B77"
+			rewards: [{
+				id: "0F0F866CFA414187"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "025C1F5EDF90F78F"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:wayward_compass"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "Bring Me That Horizon"
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["406909422032F6BA"]
+			description: ["Taken from animals using a cauldron. Or, can be refined from Meat Soup made in the Tinker's smeltery, this way uses many less animals."]
+			id: "69A6BE7B461B8014"
+			rewards: [{
+				id: "0820142735D298F0"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Bleh, Bleh Bleh"
+			tasks: [{
+				id: "32B93064D1A3C287"
+				item: "irons_spellbooks:blood_vial"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["406909422032F6BA"]
+			id: "57FA65975FB6F32A"
+			rewards: [{
+				id: "190DBCE16807A099"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Made from the Best Clams"
+			tasks: [{
+				id: "6B18D8B6C3381E66"
+				item: "irons_spellbooks:divine_pearl"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["406909422032F6BA"]
+			id: "094026480C1D3CE3"
+			rewards: [{
+				id: "4530683A9C38B6A0"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Used in Brewing AND Imbueing"
+			tasks: [{
+				id: "5877835ECAAD6C20"
+				item: "minecraft:blaze_rod"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["406909422032F6BA"]
+			id: "69476125F1A9E622"
+			rewards: [{
+				id: "7726B8F2B1DD501A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Eternal Erection "
+			tasks: [{
+				id: "2EBDEC4B7EE307DD"
+				item: "irons_spellbooks:frozen_bone"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["406909422032F6BA"]
+			description: ["Found in chests in the ancient city"]
+			id: "51A37A2A3A28FD72"
+			rewards: [{
+				id: "624E447A762022DD"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Echo Shard, Echo Shard, Echo Shard, Echo Shard"
+			tasks: [{
+				id: "4D2756F92BD5D905"
+				item: "minecraft:echo_shard"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["406909422032F6BA"]
+			description: ["Taken from a charged creeper. Or can be filled from a Tesla Coil (See Pigeon Lover quest)"]
+			id: "068087CECC200577"
+			rewards: [{
+				id: "58DE8B5BF1739EE9"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "A brilliant Idea"
+			tasks: [{
+				id: "1A56AF8C4AEDF34C"
+				item: "irons_spellbooks:lightning_bottle"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["406909422032F6BA"]
+			id: "6641AFDC5AD85BA3"
+			rewards: [{
+				id: "5C13E63D0DAD8791"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "*Villager Noise*"
+			tasks: [{
+				id: "0946390F778875FD"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["406909422032F6BA"]
+			id: "602E894E938E55D6"
+			rewards: [{
+				id: "23A6A2A8B40C30DA"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Ender                  Pearl"
+			tasks: [{
+				id: "3AA1AD42E16744AB"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["406909422032F6BA"]
+			id: "3C2F18FA45494FDC"
+			rewards: [{
+				id: "559BEC4ACE3D152D"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Finally, a use for this bloody thing"
+			tasks: [{
+				id: "249BCE6FCE36C8CB"
+				item: "minecraft:poisonous_potato"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["34384F46A61CF2B5"]
+			description: ["Can brew potions more resource efficiently. Also can craft higher-tier potions than possible with the brewing stand"]
+			id: "2061E8267C5AF55E"
+			rewards: [{
+				id: "639F0732C4D991EC"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Double, double toil and trouble"
+			tasks: [{
+				id: "1E80F3A829830637"
+				item: "irons_spellbooks:alchemist_cauldron"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2061E8267C5AF55E"]
+			description: [
+				"Vanilla brewing recipes can be automated using Create. But the new recipes available using this cauldron are too delicate to be automatable..."
+				""
+				"I have highlighted some of the new potions you can make. But make no mistake, this is not ALL of them."
+				""
+				"I'll also throw in some potions of interest from other mods! Because why not, you gotta find out about them somehow"
+			]
+			icon: "minecraft:dragon_breath"
+			id: "3DD0471FEE141627"
+			rewards: [{
+				id: "138DFA6ED835BE93"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 2.0d
+			subtitle: "perhaps some transmutation?"
+			tasks: [{
+				id: "64B5DC9527FE7E85"
+				title: "Alchemical Adventures"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["34384F46A61CF2B5"]
+			id: "13F5148C8CA9DC88"
+			tasks: [{
+				id: "42BDAF399F296DC6"
+				item: "irons_spellbooks:arcane_ingot"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3DD0471FEE141627"]
+			id: "4751BE32A6B8FA12"
+			rewards: [{
+				id: "289FE580FB560EE1"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "2EB84557D17660AF"
+				item: "irons_spellbooks:greater_oakskin_elixir"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3DD0471FEE141627"]
+			description: ["Instant Health III"]
+			id: "33AB728E08B41641"
+			rewards: [{
+				id: "4C22440E7DAD3B6A"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "31E51A81F389D278"
+				item: "irons_spellbooks:greater_healing_potion"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3DD0471FEE141627"]
+			description: ["TRUE invisibilty"]
+			id: "1A6CCCD5679F5167"
+			rewards: [{
+				id: "0038D8673F6AFAE2"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "75B043242FCD7AC9"
+				item: "irons_spellbooks:greater_invisibility_elixir"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3DD0471FEE141627"]
+			description: ["will automatically teleport when hit (up to four times)"]
+			hide_dependency_lines: false
+			id: "46DEB6F1337B5133"
+			rewards: [{
+				id: "345BE08DB5A737B0"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "25BF470793F1B4BE"
+				item: "irons_spellbooks:evasion_elixir"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3DD0471FEE141627"]
+			description: ["see in lava... didnt need me to tell you that"]
+			id: "4089863E025BA728"
+			rewards: [{
+				id: "3CCB3502FDBABBE4"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "0FC6F9B4D686C81B"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "alexsmobs:long_lava_vision"
+					}
+				}
+				type: "item"
+			}]
+			x: -8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3DD0471FEE141627"]
+			description: ["can walk on ceilings"]
+			id: "62E1DF6BAD317B0F"
+			rewards: [{
+				id: "2563DCA25DC687B2"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "7E75F33129B3A086"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "alexsmobs:long_clinging"
+					}
+				}
+				type: "item"
+			}]
+			x: -5.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3DD0471FEE141627"]
+			description: ["Grants immunity to poison damage"]
+			id: "4363ECC6AA87C102"
+			rewards: [{
+				id: "5C662DA90173C028"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "7464F6900504A330"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "alexsmobs:poison_resistance"
+					}
+				}
+				type: "item"
+			}]
+			x: -6.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["3DD0471FEE141627"]
+			description: ["Gain extra experience while this potion is active."]
+			id: "42D51DF812B24C28"
+			rewards: [{
+				id: "29045F3B6CFE5430"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "5480BEFFDEF34749"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "tconstruct:_experienced"
+					}
+				}
+				type: "item"
+			}]
+			x: -7.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3DD0471FEE141627"]
+			description: ["resistence to wither... very powerful stuff. But you'll need to kill a creature of nightmare to make it..."]
+			id: "3BFCE572AB773009"
+			rewards: [{
+				id: "7FD5B1FDDE9F51D3"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "06721DC931E25F99"
+				item: "born_in_chaos_v1:elixirof_wither_resistance"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["3DD0471FEE141627"]
+			id: "1E324869590ABD14"
+			rewards: [{
+				id: "64E010E64811F159"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "7F3A78379318514B"
+				item: "born_in_chaos_v1:potion_of_rampage"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3DD0471FEE141627"]
+			description: ["Instant Mana"]
+			id: "4E8FF872591A9C27"
+			rewards: [{
+				id: "27F7255C70958A6E"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "5541A2AFD5DCF262"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "irons_spellbooks:instant_mana_four"
+					}
+				}
+				type: "item"
+			}]
+			x: -4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["53C3F83E714DD9D7"]
+			description: ["Deployers are an essential component of the Create arsenal. They essentially act like mechanical hands"]
+			id: "422C1114816C99DE"
+			rewards: [{
+				id: "000F157AC34E3C88"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Take your stinking paws off me you damn, dirty APE!!"
+			tasks: [{
+				id: "2AD732D9E487430F"
+				item: "create:deployer"
+				type: "item"
+			}]
+			title: "Handy"
+			x: 1.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["482159A9C3102A89"]
+			description: ["Takes items from one place and deposits them in another. No need for belts or anything. Life Savers"]
+			id: "553181675F905031"
+			rewards: [{
+				id: "1951C46EAE1AE58F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "AutoWanker9000"
+			tasks: [{
+				id: "65D1699657F46870"
+				item: "create:mechanical_arm"
+				type: "item"
+			}]
+			title: "Amazon Factory"
+			x: 2.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["751CE1408A7DA9E2"]
+			description: ["You can get Lapis from Rhyolite"]
+			id: "6C7A04B251D35003"
+			rewards: [{
+				id: "3153408FDDA8C3FA"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "3D5DFE9C8A7A2777"
+				item: "moremekanismprocessing:dirty_dust_lapis"
+				type: "item"
+			}]
+			title: "La taking the Pis"
+			x: 7.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["70386FDBA3366754"]
+			hide_dependency_lines: true
+			id: "11DFD1569C94E4EF"
+			size: 0.5d
+			tasks: [{
+				id: "1F9CAF7FC21BB9D8"
+				title: "skip_to_tech_age.checkMark"
+				type: "checkmark"
+			}]
+			title: "skip_to_tech_age.quest"
+			x: -9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11DFD1569C94E4EF"]
+			description: [""]
+			id: "10A5C303910A158A"
+			rewards: [{
+				id: "3B0EB8AF2DD339AF"
+				item: "minecraft:coal"
+				type: "item"
+			}]
+			size: 8.0d
+			tasks: [{
+				id: "61AE922471909194"
+				title: "That's Cheating"
+				type: "checkmark"
+			}]
+			x: -18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["53C3F83E714DD9D7"]
+			description: ["Blaze Burners can be used to automate Farmer's Delight Recipes. Apply a cooking guide to a blaze burner to allow it to this."]
+			id: "64133A846CBBA9B6"
+			rewards: [{
+				id: "0AB3CA176A01A438"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Blazed Chef: Evey kitchen has one."
+			tasks: [{
+				id: "11CDD3DDF4CD6EE6"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: { }
+					}
+					id: "create_central_kitchen:cooking_guide"
+				}
+				type: "item"
+			}]
+			x: -1.5d
+			y: -5.0d
+		}
+	]
+	title: "The Brass Age"
+}

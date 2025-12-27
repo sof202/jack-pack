@@ -1,0 +1,2289 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "steel_age"
+	group: ""
+	icon: "tfmg:steel_block"
+	id: "507169F9DA74D2BB"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0462055597F0E725"]
+			dependency_requirement: "one_completed"
+			icon: "tfmg:steel_ingot"
+			id: "1967B54FDFB8B7C0"
+			shape: "rsquare"
+			size: 2.5d
+			tasks: [{
+				id: "27CCC685D18ABB45"
+				title: "The Steel Age"
+				type: "checkmark"
+			}]
+			title: "The Steel Age"
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1967B54FDFB8B7C0"]
+			description: [
+				"So Create: The Factory Must Grow (TFMG) is an amazing addon for the Create mod, which you're getting well into now, that bridges the gap between Create in the early game to the later game mods like Mekanism (and beyond). Which makes TFMG midgame I suppose?"
+				""
+				""
+				"&2&l&oWELCOME TO THE MIDGAME!!!&r&r&r"
+				""
+				"Anyway, for all that I love TFMG progression, it is a mod packed to the brim with useless crap. It tries to do everything and is a bit of a Jack of all trades master of none type deal. "
+				""
+				"In that way, I'm sure you've been taken down many JEI rabbit holes of TFMG crafting trees. You may have noticed, for example, TFMG has its own (much much much more convoluted) electricity generation system, which is actually slightly more efficient than the Create: Additions one I put in this quest tree in the previous age, but it's just &oso&r much more effort it ceases to be fun (in my opinion), however, if you're a masochist then please feel free to proverbially whip yourself with the TFMG voltage system (things will blow up if you feed them the wrong voltage). Although it is also a buggy mess so actually maybe don't."
+				""
+				"Anyway, all this is to say that this modpack utilises one of the progression pathways provided by TFMG (namely making Plastic, to progress to the Tech Age), but the machines you make along the way can also make a variety of other materials that won't be all that useful to progression. "
+				""
+				"Basically I'm just trying to say don't get overwhelmed by the enormous amount of crap this mod throws at you. Things that are useful I will highlight in the quest tree!"
+				""
+				"I said to myself I wouldn't do this, but this is a great video covering TFMG, which may be good to reference: "
+				""
+				"&1&nhttps://youtu.be/9_Hy6MyE0gA?si=aQYv3PC-EyqnpLpk&r &r"
+			]
+			icon: "tfmg:electricians_wrench"
+			id: "33F6226EB789F576"
+			rewards: [{
+				id: "1A9AEB4B557924A6"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			subtitle: "Bloat"
+			tasks: [{
+				id: "4420FF08C7EB7DFD"
+				title: "The Factory Must Grow"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"33F6226EB789F576"
+				"52DD12DBB8E691FE"
+			]
+			dependency_requirement: "one_completed"
+			description: [""]
+			id: "4A2147932E84FA03"
+			rewards: [{
+				id: "12A7E87E146CB71F"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "rsquare"
+			subtitle: "Automate this or you will suffer"
+			tasks: [{
+				id: "5A2BCE720CFB36E7"
+				item: "tfmg:steel_mechanism"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4A2147932E84FA03"]
+			id: "7316ED7BF146CDC6"
+			rewards: [{
+				id: "0D4FA14D0D7AEEF6"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "4x as Irish"
+			tasks: [{
+				id: "6BFBE5DA024CD57B"
+				item: {
+					Count: 1
+					id: "tfmg:quad_potato_cannon"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["677179FC764889AB"]
+			description: ["Your heavy oil fraction will need a bit more refining before it's useful to you. "]
+			id: "5281F41454A7B6E2"
+			rewards: [{
+				id: "7FACF19CFB3DD6A2"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "good for nothing?"
+			tasks: [{
+				id: "7824D651165C574A"
+				item: "tfmg:heavy_oil_bucket"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["677179FC764889AB"]
+			description: [
+				"These are your fuel fractions. These liquids are useful to you as they burn. Diesel and Gasoline can be pumped into Blaze Burners to superheat them (much less stressful than making blaze cakes all the time!)"
+				""
+				"They can all be pumped into &o&eengines&r&r"
+			]
+			id: "02ED12A438EF1D98"
+			rewards: [{
+				id: "7F428A1B7E801657"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "I am the god of HELLFIRE!"
+			tasks: [
+				{
+					id: "486A107ABD6A4107"
+					item: "tfmg:kerosene_bucket"
+					type: "item"
+				}
+				{
+					id: "308A9A6DEC6C190D"
+					item: "tfmg:diesel_bucket"
+					type: "item"
+				}
+				{
+					id: "4305C0CB523D2AD5"
+					item: "tfmg:lpg_bucket"
+					type: "item"
+				}
+				{
+					id: "349C1E386BC66AED"
+					item: "tfmg:gasoline_bucket"
+					type: "item"
+				}
+			]
+			title: "Fuel"
+			x: -1.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["677179FC764889AB"]
+			id: "2D21CACAECBC528B"
+			rewards: [{
+				id: "064976DB2A75FD54"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			subtitle: "Your path to a breakthrough?"
+			tasks: [{
+				id: "14CCF8A0D1330BBE"
+				item: "tfmg:naphtha_bucket"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -14.5d
+		}
+		{
+			dependencies: ["677179FC764889AB"]
+			description: ["Along with being a fuel, Gasoline can also be used to make napalm"]
+			id: "2F654FE55B656C8F"
+			rewards: [{
+				id: "3AA71120952265D8"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "09D394D210EF215A"
+				item: "tfmg:gasoline_bucket"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -14.5d
+		}
+		{
+			dependencies: ["495185BAA9688BE3"]
+			dependency_requirement: "one_completed"
+			description: [
+				"Pipe crude oil into the &6distillation controller&r and take products from each of the outputs. "
+				""
+				"Blaze burner heating is required. The steel tanks can be 1x1, 2x2, or 3x3, with larger sizes accomodating more heating which can increase distilling rate."
+				""
+				"{@pagebreak}"
+				"The minimum height tower has three outputs and makes &0Heavy oil&r, &6Diesel&r, and &eGasoline&r"
+				""
+				"Add two more outputs and you can make &7LPG&r and &9Kerosene&r"
+				""
+				"One more output lets you extract &4Naphtha&r"
+				""
+				"Outputs can be set to void excess fluid or stop refining when full to prevent wasting oil."
+			]
+			icon: "tfmg:steel_distillation_controller"
+			id: "677179FC764889AB"
+			rewards: [{
+				id: "691F8537D0E2C40F"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "rsquare"
+			subtitle: "Build a distillation tower. Also, did you know that home distilling is legal in New Zealand?"
+			tasks: [
+				{
+					id: "6C1F8E82BD1C2E8A"
+					item: "tfmg:steel_distillation_controller"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "794DEE5E58D4DC60"
+					item: { Count: 4, id: "tfmg:steel_distillation_output" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "78A137045A66436C"
+					item: { Count: 2, id: "tfmg:industrial_pipe" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "6DE67C73360B75E9"
+					item: "tfmg:steel_fluid_tank"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "5CC5CF58A6D6B7AC"
+					item: "tfmg:steel_distillation_output"
+					optional_task: true
+					title: "Upgrade 1"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "63763F6957F2DD8E"
+					item: "tfmg:industrial_pipe"
+					optional_task: true
+					title: "Upgrade 1"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "75D7F3FA18276DEB"
+					item: "tfmg:steel_fluid_tank"
+					optional_task: true
+					title: "Upgrade 1"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "22095F51B5F54CD2"
+					item: "tfmg:steel_distillation_output"
+					optional_task: true
+					title: "Upgrade 2"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "00A0F07DA5F729DA"
+					item: "tfmg:industrial_pipe"
+					optional_task: true
+					title: "Upgrade 2"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "25C99E2DE90BBEF9"
+					item: "tfmg:steel_fluid_tank"
+					optional_task: true
+					title: "Upgrade 2"
+					type: "item"
+				}
+			]
+			title: "Distillery"
+			x: -1.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["5281F41454A7B6E2"]
+			description: [
+				"Distilling heavy oil helps to squeeze more fuel out of your refinery, as well as provide a new product: &elubrication oil&r."
+				""
+				"The heavy oil distilling setups can have a different number of outputs."
+				""
+				"The minimum size of three outputs &eLubrication oil&r, &6Diesel&r, and half of the &0Heavy oil&r (so back in it goes...)"
+				""
+				"Adding an output gives you &9Kerosene&r"
+				""
+				"Adding another output gives you &4Naphtha&r"
+			]
+			icon: "tfmg:steel_distillation_controller"
+			id: "3CAA0B93CE0D600A"
+			rewards: [{
+				id: "41784458F35DE650"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "circle"
+			subtitle: "C'mon, babe, it's time for your 3pm distillation."
+			tasks: [{
+				id: "357E72187D53755B"
+				title: "Cool"
+				type: "checkmark"
+			}]
+			title: "More Distilling"
+			x: 2.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["3CAA0B93CE0D600A"]
+			description: ["ok NOW you can make guns."]
+			id: "46A96172077F9772"
+			rewards: [{
+				id: "3E1B179B34E0CFEC"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "the joke would be too esy"
+			tasks: [{
+				id: "4BF2D9D0529F1BE6"
+				item: "tfmg:lubrication_oil_bucket"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["46A96172077F9772"]
+			id: "32D4AD5940C185C3"
+			rewards: [{
+				id: "625B1DB9514F4AF9"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Right click on a tank of lubrication oil to fill the can. Applying this to engines gives a roughly 30% fuel saving."
+			tasks: [{
+				id: "6C5A14450C92DF97"
+				item: {
+					Count: 1
+					id: "tfmg:oil_can"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 5.5d
+			y: -13.0d
+		}
+		{
+			dependencies: [
+				"657C4F23D0837D80"
+				"0EB0A302142AB2F6"
+			]
+			dependency_requirement: "one_completed"
+			id: "495185BAA9688BE3"
+			rewards: [{
+				id: "74B48C6039E303F9"
+				type: "xp_levels"
+				xp_levels: 50
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			subtitle: "*In the distance you hear Helicopters... and Fortunate Son by CCR*"
+			tasks: [{
+				id: "3368C8AA9D66AE60"
+				item: "tfmg:crude_oil_bucket"
+				type: "item"
+			}]
+			title: "Black Gold"
+			x: -1.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["4A2147932E84FA03"]
+			description: [
+				"In this modpack, there are two ways to get to oil. "
+				""
+				"1) You can go out and look for oil in the world, this will require the use of a surface scanner to find the deposit (situated in bedrock), and then a pumpjack to bring that oil up to the surface. This may be tricky to pull off, but you can get a lot of oil this way!"
+				""
+				"2) You can use your arcane knowledge to make your OWN crude oil! This may be energetically expensive though..."
+				""
+				"It is your choice which path you follow..."
+			]
+			icon: {
+				Count: 1
+				id: "tfmg:oil_can"
+				tag: { }
+			}
+			id: "7EB0DA465CE9C628"
+			rewards: [{
+				id: "5667D2EA98755D4B"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			subtitle: "'Murica"
+			tasks: [{
+				id: "0041591669B7B86A"
+				title: "The American Way"
+				type: "checkmark"
+			}]
+			title: "The American Way?"
+			x: -1.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7EB0DA465CE9C628"]
+			description: [
+				"Place the &6surface scanner&r on top of the &6machine input&r and power it. "
+				""
+				"The 25 lights on the top represent the 25 chunks nearest to the scanner, with the middle light being the chunk it's in. They light up if at least one &6oil deposit&r is found in the corresponding chunk. "
+				""
+				"Unfortunately, it cannot give you any further guidance. Start digging!"
+				""
+				"~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+				""
+				"I'm not sure how well this works in this modpack. But feel free to keep going down this path if you wish. If you manage to pump naturally occuring oil, rather than making your own, it'll be a lot cheaper"
+			]
+			icon: "tfmg:surface_scanner"
+			id: "2390580FE814BD81"
+			shape: "circle"
+			subtitle: "Ping! Ping! Ping!"
+			tasks: [
+				{
+					id: "5A4234988635FEDB"
+					item: "tfmg:surface_scanner"
+					type: "item"
+				}
+				{
+					id: "4125172A556B0D1F"
+					item: "tfmg:machine_input"
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["2390580FE814BD81"]
+			icon: "tfmg:pumpjack_crank"
+			id: "0EB0A302142AB2F6"
+			rewards: [{
+				id: "304AED9B3907DAB4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			subtitle: "Pump it."
+			tasks: [
+				{
+					id: "3D267AA1F30D929E"
+					item: "tfmg:pumpjack_crank"
+					type: "item"
+				}
+				{
+					id: "2DF0E51421C1F48C"
+					item: "tfmg:pumpjack_base"
+					type: "item"
+				}
+				{
+					id: "6644AB277060A507"
+					item: "tfmg:machine_input"
+					type: "item"
+				}
+				{
+					count: 100L
+					id: "32B60F3CE32F0BB0"
+					item: "tfmg:industrial_pipe"
+					type: "item"
+				}
+				{
+					id: "122238D0A676879F"
+					item: "tfmg:pumpjack_hammer"
+					type: "item"
+				}
+			]
+			title: "Pumpjack Essentials"
+			x: 0.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["0EB0A302142AB2F6"]
+			icon: "tfmg:large_pumpjack_hammer_connector"
+			id: "1D8F19B5A2A1D53F"
+			optional: true
+			rewards: [{
+				id: "217BCE76C7EA6C92"
+				item: "tfmg:steel_block"
+				type: "item"
+			}]
+			shape: "circle"
+			subtitle: "Functionally equivalent but larger pumpjack blocks. Make sure to superglue it!"
+			tasks: [
+				{
+					id: "06898F7BB8F3FECB"
+					item: "tfmg:large_pumpjack_hammer_part"
+					type: "item"
+				}
+				{
+					id: "06B91DA77EC89782"
+					item: "tfmg:large_pumpjack_hammer_head"
+					type: "item"
+				}
+				{
+					id: "326D58761E184F43"
+					item: "tfmg:large_pumpjack_hammer_connector"
+					type: "item"
+				}
+				{
+					id: "47A4061428A31BAD"
+					item: {
+						Count: 1
+						id: "create:super_glue"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Alternative Pumpjack"
+			x: 1.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["0EB0A302142AB2F6"]
+			description: [
+				"These are just the minimum blocks you need to make a working pumpjack. "
+				""
+				"Just like any other create contraption, you can &asuperglue&r basically anything to a pumpjack, with the stipulation that the main arm is complete."
+			]
+			icon: "tfmg:pumpjack_hammer_connector"
+			id: "1E05885058530B7D"
+			optional: true
+			rewards: [{
+				id: "486DAC4648509930"
+				item: "tfmg:steel_block"
+				type: "item"
+			}]
+			shape: "circle"
+			subtitle: "A normal looking pumpjack. Make sure to superglue it!"
+			tasks: [
+				{
+					id: "5F51803446272C6D"
+					item: "tfmg:pumpjack_hammer_part"
+					type: "item"
+				}
+				{
+					id: "391127A10B627903"
+					item: "tfmg:pumpjack_hammer_head"
+					type: "item"
+				}
+				{
+					id: "42C150A188A2F9B2"
+					item: "tfmg:pumpjack_hammer_connector"
+					type: "item"
+				}
+				{
+					id: "5A4B5048FE1CFC0A"
+					item: {
+						Count: 1
+						id: "create:super_glue"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Pumpjack"
+			x: 2.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["7EB0DA465CE9C628"]
+			description: ["If you mix seed oil with hyper experience you might be able to trick it into thinking a really long time has passed... especially if you mix it with some pure energy!"]
+			id: "657C4F23D0837D80"
+			rewards: [{
+				id: "1C9B4D772E6959E6"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			subtitle: "Plant Based and Vegan Friendly "
+			tasks: [{
+				id: "5EE22D317D1DFF13"
+				item: "createaddition:seed_oil_bucket"
+				type: "item"
+			}]
+			title: "Proto Crude Oil"
+			x: -1.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["0EB0A302142AB2F6"]
+			description: ["An oil hammer will tell you how much oil is in a deposit!"]
+			id: "5D863745FBE29ACC"
+			rewards: [{
+				id: "118D7C0F1F9ED73F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "59DAF54D692A946D"
+				item: "tfmg:oil_hammer"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["2F654FE55B656C8F"]
+			id: "05E984F727B60023"
+			rewards: [{
+				id: "211CF87B3A10711D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Saigon.... shit"
+			tasks: [{
+				id: "7089C34BFACA47A1"
+				item: "tfmg:napalm_bomb"
+				type: "item"
+			}]
+			title: "Napalm Bomb"
+			x: -3.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["784228C2304DAD3C"]
+			icon: {
+				Count: 1
+				id: "tfmg:engine_cylinder"
+				tag: {
+					FuelNames: {
+						lpg: "LPG"
+					}
+					Fuels: {
+						lpg: "forge:lpg"
+					}
+				}
+			}
+			id: "02AF65B536422EAF"
+			rewards: [{
+				id: "7866D146CE203E51"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "gear"
+			size: 1.0d
+			subtitle: "Gasoline cylinder + Brass pipe"
+			tasks: [
+				{
+					id: "76AA9714F906D5DD"
+					item: {
+						Count: 1
+						id: "tfmg:engine_cylinder"
+						tag: {
+							FuelNames: {
+								lpg: "LPG"
+							}
+							Fuels: {
+								lpg: "forge:lpg"
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0BD7221CF919E989"
+					item: "tfmg:brass_pipe"
+					type: "item"
+				}
+			]
+			title: "LPG Cylinder"
+			x: -5.0d
+			y: -26.0d
+		}
+		{
+			dependencies: ["1A72CD82CDA96C3D"]
+			id: "1C1D43D2DF09E7FF"
+			rewards: [{
+				id: "46180E6B70F4EB3B"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Takes fuel from adjacent tanks without pumps."
+			tasks: [{
+				id: "6A8ACCC5B0F7C912"
+				item: "tfmg:industrial_pipe"
+				type: "item"
+			}]
+			title: "Draw Fuel Automatically"
+			x: -4.0d
+			y: -23.5d
+		}
+		{
+			dependencies: ["47F2B5FE5F90F49F"]
+			icon: {
+				Count: 1
+				id: "tfmg:engine_cylinder"
+				tag: {
+					FuelNames: {
+						gasoline: "Gasoline"
+						kerosene: "Kerosene"
+						naphtha: "Naphtha"
+					}
+					Fuels: {
+						gasoline: "forge:gasoline"
+						kerosene: "forge:kerosene"
+						naphtha: "forge:naphtha"
+					}
+				}
+			}
+			id: "784228C2304DAD3C"
+			rewards: [{
+				id: "009A5CDF452E6C1A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "gear"
+			size: 1.0d
+			subtitle: "Diesel cylinder + Spark plug"
+			tasks: [
+				{
+					id: "18D9023B1C7D23AE"
+					item: {
+						Count: 1
+						id: "tfmg:engine_cylinder"
+						tag: {
+							FuelNames: {
+								gasoline: "Gasoline"
+								kerosene: "Kerosene"
+								naphtha: "Naphtha"
+							}
+							Fuels: {
+								gasoline: "forge:gasoline"
+								kerosene: "forge:kerosene"
+								naphtha: "forge:naphtha"
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6A64A6BA9B15F7B4"
+					item: "tfmg:spark_plug"
+					type: "item"
+				}
+			]
+			title: "Gasoline, Naptha, Kerosene Cylinder"
+			x: -5.0d
+			y: -25.0d
+		}
+		{
+			dependencies: ["1A72CD82CDA96C3D"]
+			id: "2B22775F49643C99"
+			rewards: [{
+				id: "10E99985CB5DD92D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Increases engine SU and fuel consumption."
+			tasks: [{
+				id: "271DA6D47788FFE4"
+				item: "tfmg:turbo"
+				type: "item"
+			}]
+			title: "Turbocharge your Engine"
+			x: -3.0d
+			y: -23.0d
+		}
+		{
+			dependencies: [
+				"6AFF0DACB9239075"
+				"38F7D6C5B76A6733"
+			]
+			dependency_requirement: "one_completed"
+			description: ["Right click these items onto the engine. Keep in mind only one upgrade can be applied to each engine block."]
+			id: "1A72CD82CDA96C3D"
+			shape: "circle"
+			size: 1.0d
+			subtitle: "VTEC engaged."
+			tasks: [{
+				id: "17795DE36B4FC98A"
+				title: "Engine upgrades"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: -22.0d
+		}
+		{
+			dependencies: ["774B9FB972ACD1B0"]
+			id: "47F2B5FE5F90F49F"
+			rewards: [{
+				id: "0BFAE79CF6E9B14C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "4982E70F084A6566"
+				item: {
+					Count: 1
+					id: "tfmg:diesel_engine_cylinder"
+					tag: {
+						FuelNames: {
+							diesel: "Diesel"
+						}
+						Fuels: {
+							diesel: "forge:diesel"
+						}
+					}
+				}
+				type: "item"
+			}]
+			title: "Diesel Cylinder"
+			x: -5.0d
+			y: -24.0d
+		}
+		{
+			dependencies: ["774B9FB972ACD1B0"]
+			id: "23CB7BB3C6E8AD30"
+			rewards: [{
+				id: "5B81A7224D3DF66A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "gear"
+			size: 1.0d
+			subtitle: "Even a caveman with a hand crank can make this."
+			tasks: [{
+				id: "126781D2D21394ED"
+				item: {
+					Count: 1
+					id: "tfmg:simple_engine_cylinder"
+					tag: {
+						FuelNames: {
+							creosote: "Creosote"
+							furnace_gas: "Furnace Gas"
+						}
+						Fuels: {
+							creosote: "forge:creosote"
+							furnace_gas: "forge:furnace_gas"
+						}
+					}
+				}
+				type: "item"
+			}]
+			title: "Creosote, Furnace Gas Cylinder"
+			x: -6.0d
+			y: -23.5d
+		}
+		{
+			dependencies: ["38F7D6C5B76A6733"]
+			dependency_requirement: "one_completed"
+			description: ["Once all parts are added, the engine will ask for as many pistons as necessary to fill out the config you chose."]
+			id: "774B9FB972ACD1B0"
+			rewards: [{
+				id: "50904D4FE47C99E3"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "The engine base will prompt you to right click each of these items onto it."
+			tasks: [
+				{
+					id: "186948CDC9270FE6"
+					item: "tfmg:crankshaft"
+					type: "item"
+				}
+				{
+					id: "22D9B0BF7544FA25"
+					item: "tfmg:steel_cogwheel"
+					type: "item"
+				}
+				{
+					id: "62DDD15B00C03FF5"
+					item: "tfmg:large_steel_cogwheel"
+					type: "item"
+				}
+				{
+					id: "7C8D4DE173E081C7"
+					item: "create:belt_connector"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6674FFB340B1736F"
+					item: { Count: 2, id: "tfmg:steel_pipe" }
+					type: "item"
+				}
+				{
+					id: "4460245DFD388FCC"
+					item: "tfmg:steel_mechanism"
+					type: "item"
+				}
+			]
+			title: "Engine Parts"
+			x: -5.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["38F7D6C5B76A6733"]
+			id: "0E1743D6E3729E6A"
+			rewards: [{
+				id: "3DEA3DF2693BF7FC"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "You want to get rotational power out of your engine, right?"
+			tasks: [{
+				id: "7AA8E05D4F2E4669"
+				item: "create:shaft"
+				type: "item"
+			}]
+			title: "Output Shaft"
+			x: -6.0d
+			y: -22.0d
+		}
+		{
+			dependencies: ["38F7D6C5B76A6733"]
+			dependency_requirement: "one_completed"
+			description: [
+				"Change between different piston arrangements by right clicking with a &6schematic.&r Each one has its pros and cons in terms of SU production and fuel consumption."
+				""
+				"&lNOTE: The Radial Engine has been removed from the pack, as using a schematic on a radial engine causes a world-breaking bug.&r"
+			]
+			icon: "create:empty_schematic"
+			id: "45250A119F4802EC"
+			rewards: [{
+				id: "76A0DEC7223E30D1"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Ah yes the alphabet: I, V, W, U, BOXER"
+			tasks: [{
+				id: "78A8809692BC4817"
+				item: "create:empty_schematic"
+				type: "item"
+			}]
+			title: "Engine Configurations"
+			x: -6.5d
+			y: -21.0d
+		}
+		{
+			dependencies: ["6AFF0DACB9239075"]
+			id: "2458735D1811D82C"
+			rewards: [{
+				id: "0DFC9BDD55AA39D8"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Each block of turbine engine requires 4 of these."
+			tasks: [{
+				count: 4L
+				id: "4BBE1D6E908D00E5"
+				item: {
+					Count: 1
+					id: "tfmg:turbine_blade"
+					tag: {
+						FuelNames: {
+							kerosene: "Kerosene"
+						}
+						Fuels: {
+							kerosene: "forge:kerosene"
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: -1.5d
+			y: -21.0d
+		}
+		{
+			dependencies: ["6AFF0DACB9239075"]
+			id: "53328997DC184B7C"
+			rewards: [{
+				id: "0D4F81EF3C506A13"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "The engine base will prompt you to right click each of these items onto it."
+			tasks: [
+				{
+					id: "75A0CEE720EF05CD"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					id: "7D1C2879A5168918"
+					item: "tfmg:steel_cogwheel"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "49C1A7217839CFCE"
+					item: { Count: 2, id: "tfmg:steel_pipe" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4BF8125F3A422A51"
+					item: { Count: 2, id: "tfmg:steel_mechanism" }
+					type: "item"
+				}
+			]
+			title: "Turbine Parts"
+			x: -2.0d
+			y: -22.0d
+		}
+		{
+			dependencies: ["2917301F1A8AE8A8"]
+			id: "6AFF0DACB9239075"
+			rewards: [{
+				id: "43D77CF1275FBF0A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Can be extended too."
+			tasks: [{
+				id: "4F660A28A0D8CBA6"
+				item: "tfmg:turbine_engine"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -21.0d
+		}
+		{
+			dependencies: ["2917301F1A8AE8A8"]
+			id: "38F7D6C5B76A6733"
+			rewards: [{
+				id: "3C7D940CA669914F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Can be extended to make a larger engine."
+			tasks: [{
+				id: "24ABC65AFF57042C"
+				item: "tfmg:regular_engine"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -21.0d
+		}
+		{
+			dependencies: ["25686CCAEA8420A9"]
+			description: [
+				"Modular Engines can be made in many different ways, and can be tweaked to suit a ragne of needs."
+				""
+				""
+				"Some fuel stats, exact numbers depends on piston arrangement."
+				""
+				"From least to most RPM and SU produced:"
+				"5. Furnace gas"
+				"4. Creosote, Kerosene"
+				"3. Diesel"
+				"2. Naphtha, Gasoline"
+				"1. LPG"
+				"{@pagebreak}"
+				"From most to least fuel consumption:"
+				"6. Furnace gas"
+				"5. Creosote"
+				"4. Naphtha"
+				"3. Diesel, LPG"
+				"2. Kerosene"
+				"1. Gasoline"
+			]
+			id: "2917301F1A8AE8A8"
+			rewards: [{
+				id: "24AED066285A98F7"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Highly customizable."
+			tasks: [{
+				id: "51D4029D5AAC1771"
+				type: "checkmark"
+			}]
+			title: "Modular Engines"
+			x: -4.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["25686CCAEA8420A9"]
+			description: [
+				"Requires air to be fed in from an air intake."
+				""
+				"Requires CO2 to be piped out"
+			]
+			id: "5713427D96B1CFC2"
+			rewards: [{
+				id: "6854DE3C62FF5A37"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Will run on Furnace Gas, Kerosene, Naptha, and Diesel."
+			tasks: [{
+				id: "7B1AE15FC424CD09"
+				item: "tfmg:simple_large_engine"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -19.5d
+		}
+		{
+			dependencies: ["25686CCAEA8420A9"]
+			description: [
+				"Requires air to be fed in from an air intake."
+				""
+				"Requires CO2 to be piped out"
+			]
+			id: "483BB9005E58EAE5"
+			rewards: [{
+				id: "3B994CA390B04B57"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Same as the simple large engine but makes some more power."
+			tasks: [{
+				id: "1BAFFDBF6DAEF19C"
+				item: "tfmg:large_engine"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -19.5d
+		}
+		{
+			dependencies: ["4A2147932E84FA03"]
+			description: ["You'll need lubrication oil first... so go refine some oil"]
+			icon: "tamg:pistol"
+			id: "5FE50BC8D034AD37"
+			rewards: [{
+				id: "5EEBE5F3946DE2BB"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "You Talkin' to ME?"
+			tasks: [
+				{
+					id: "71882CD395AB6048"
+					item: "tamg:pistol"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "150074BC600BCEB5"
+					item: { Count: 32, id: "tamg:small_bullet" }
+					type: "item"
+				}
+			]
+			title: "I Told You There'd Be Guns"
+			x: -2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5FE50BC8D034AD37"]
+			icon: "tamg:revolver"
+			id: "6B12FE7B57BE9E16"
+			rewards: [{
+				id: "2753393001436225"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "1/6"
+			tasks: [
+				{
+					id: "09A14058B7C849EA"
+					item: "tamg:revolver"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "61DE16C699E0EC43"
+					item: { Count: 6, id: "tamg:heavy_bullet" }
+					type: "item"
+				}
+			]
+			title: "Russian Roulette"
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5FE50BC8D034AD37"]
+			icon: "tamg:assault_rifle"
+			id: "528103E2BC26A728"
+			rewards: [{
+				id: "082DE7F0071E20AA"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "Rush B"
+			tasks: [
+				{
+					id: "4C07E6A848034E07"
+					item: "tamg:assault_rifle"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "0E80666BB208F7AA"
+					item: { Count: 32, id: "tamg:medium_bullet" }
+					type: "item"
+				}
+				{
+					id: "17428CA71A9FA0C1"
+					item: {
+						Count: 1
+						id: "tamg:advanced_armor_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "03EE23241CEF87BC"
+					item: {
+						Count: 1
+						id: "tamg:advanced_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "038142CC180EC25E"
+					item: {
+						Count: 1
+						id: "tamg:advanced_armor_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "603BA4663FEAF551"
+					item: {
+						Count: 1
+						id: "tamg:advanced_armor_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Counter Terrorist"
+			x: -4.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5FE50BC8D034AD37"]
+			icon: "tamg:shotgun"
+			id: "18D275883A31F922"
+			rewards: [{
+				id: "48E813069B8CBAA3"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "No luck catchin' them swans, then?"
+			tasks: [
+				{
+					id: "147402EF59D33B3E"
+					item: {
+						Count: 1
+						id: "tamg:shotgun"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "0ECDD829B02C2839"
+					item: { Count: 10, id: "tamg:shotgun_slug" }
+					type: "item"
+				}
+			]
+			title: "Farmer's Friend"
+			x: -3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6B12FE7B57BE9E16"]
+			icon: "tamg:sniper_rifle"
+			id: "387D3EEF4AD8D6B9"
+			rewards: [{
+				id: "772F9F2520C52A59"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "2015 csgo was my scene"
+			tasks: [
+				{
+					id: "0C53250A6428530D"
+					item: "tamg:sniper_rifle"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "2CBB2017F1697B17"
+					item: { Count: 10, id: "tamg:heavy_bullet" }
+					type: "item"
+				}
+			]
+			title: "KennyS"
+			x: -4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"2D21CACAECBC528B"
+				"5281F41454A7B6E2"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"There is a lot you can do with chemical vats. But some of the recipes are bugged. So I'm only focusing on one or two. "
+				""
+				"From Naphtha you can make Plastic!"
+				""
+				"From Heavy Oil (and Sulfur), you can make Rubber!"
+			]
+			icon: "tfmg:mixer_blade"
+			id: "2A2287478A55242B"
+			rewards: [{
+				id: "27157071CB1FFA2F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			subtitle: "Yet more horrifying flashbacks"
+			tasks: [
+				{
+					count: 8L
+					id: "3D08E47AFA7BE768"
+					item: { Count: 8, id: "tfmg:steel_chemical_vat" }
+					type: "item"
+				}
+				{
+					id: "3192DDDEA57CAAAE"
+					item: "tfmg:industrial_mixer"
+					type: "item"
+				}
+				{
+					id: "228A172AF5ED0149"
+					item: "tfmg:mixer_blade"
+					type: "item"
+				}
+			]
+			title: "Chemistry"
+			x: 1.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["2A2287478A55242B"]
+			description: ["A big reward for making plastic"]
+			id: "3CB32B1F472A1083"
+			rewards: [{
+				id: "583F4AEE539DA9B6"
+				type: "xp_levels"
+				xp_levels: 30
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			subtitle: "Advanced Tech is in sight!"
+			tasks: [{
+				id: "573CDD508D7EC007"
+				item: "tfmg:plastic_sheet"
+				type: "item"
+			}]
+			title: "Wonder Material"
+			x: 4.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["2A2287478A55242B"]
+			description: ["You can now make the advanced machines (See Wright Brother Quest)"]
+			id: "13B57B485ED063FE"
+			rewards: [{
+				id: "2BC729AAAB402CAA"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "326B7B874268E51F"
+				item: "tfmg:rubber_sheet"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["13B57B485ED063FE"]
+			id: "0E539B6D9C8BBCAF"
+			rewards: [{
+				id: "6C295F146237B101"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "3269149743B64DF3"
+				item: "tfmg:synthetic_leather"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -14.5d
+		}
+		{
+			dependencies: ["13B57B485ED063FE"]
+			dependency_requirement: "one_completed"
+			id: "67B736CE7FDE7DA5"
+			rewards: [{
+				id: "64F6164524896618"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "5678ED9269C81EC6"
+				item: "tfmg:synthetic_string"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["02ED12A438EF1D98"]
+			icon: "tfmg:regular_engine"
+			id: "25686CCAEA8420A9"
+			rewards: [{
+				id: "6D73B756FFAB9A84"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "76894D0C2FAF03AB"
+				title: "Engines!"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["2F654FE55B656C8F"]
+			description: ["Ok so the napalm potato is used by the ADVANCED potato cannon. But you'll need to do a little bit of chemistry to get there"]
+			id: "6AE2AE41D6D9FD06"
+			rewards: [{
+				id: "7AEF7B427C82D41A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "What if the Irish went to war with Vietnam?"
+			tasks: [{
+				id: "6CA31B13393A293F"
+				item: "tfmg:napalm_potato"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -14.5d
+		}
+		{
+			dependencies: ["33F6226EB789F576"]
+			description: [
+				"I have added a way to make aluminium  via tinkers. Bauxite dust can be smelted down to make molten aluminium. This bypasses the need to use the chemical vat to make TFMG Aluminium.. which is a bit bugged."
+				""
+				"When you get to the TECH AGE, you will be able to make aluminium using Mekanism as well"
+				""
+				"When you get to the SPACE AGE, you will be able to get massive supply of aluminium from the moon (spoilers)"
+			]
+			id: "6031EF6FDD6548FA"
+			rewards: [{
+				id: "76855C9733C162F4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Jack's Tinkering"
+			tasks: [{
+				id: "7B4F75EFF4651C16"
+				item: "moremekanismprocessing:aluminum_ingot"
+				type: "item"
+			}]
+			title: "A quick note on Alumin(i)um"
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3CB32B1F472A1083"]
+			dependency_requirement: "one_completed"
+			description: [
+				"The key to advanced technology is held in these little boards. What secrets do they hold??"
+				""
+				"You will need to craft each component of the circuit board, and then assemble them all using sequenced assembly."
+				""
+				"Though this recipe is tedious, the vast potential these devices hold will make it worth it. "
+				"Besides, with advanced technology, an easier way to mass produce these will eventually be found."
+			]
+			id: "763E7E3ED1881CC1"
+			rewards: [{
+				id: "3F17A2864C91BFBA"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "rsquare"
+			subtitle: "Bit gay, that"
+			tasks: [{
+				id: "0C270EA7295DEFE5"
+				item: "tfmg:circuit_board"
+				type: "item"
+			}]
+			title: "Turing Machines"
+			x: 4.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["763E7E3ED1881CC1"]
+			description: ["Shoots Napalm Potatoes"]
+			id: "43C6046C2EC41285"
+			rewards: [{
+				id: "313C522763BABC4D"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "I Love the smell of napalm in the TOP O' DA MORNIN'"
+			tasks: [{
+				id: "6978F9EE8F7F2AD5"
+				item: {
+					Count: 1
+					id: "tfmg:advanced_potato_cannon"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Modern Warfare"
+			x: 2.5d
+			y: -20.0d
+		}
+		{
+			dependencies: ["763E7E3ED1881CC1"]
+			description: [
+				"Classic Modded Minecraft Tech awaits you! Long have you toiled, long have you yearned. PLAIN WHITE CUBES ARE AT HAND. (except in mekanism they're mostly grey... I do apologise)."
+				""
+				"With new machines, materials that once took an age to produce will soon be done with the wave of a hand..."
+			]
+			id: "33C6D912A057C323"
+			rewards: [{
+				id: "6622A1B52EAF6987"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				id: "218C8422A8638226"
+				item: "mekanism:steel_casing"
+				type: "item"
+			}]
+			title: "Onward to the Tech Age!"
+			x: 4.0d
+			y: -23.0d
+		}
+		{
+			dependencies: ["6031EF6FDD6548FA"]
+			description: ["what could go wrong"]
+			id: "486027D2136EA92E"
+			rewards: [{
+				id: "05D0F6FC288B2E61"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "07D4640C23A21302"
+				item: "tfmg:thermite_grenade"
+				type: "item"
+			}]
+			title: "Pipe Bomb"
+			x: 1.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"33F6226EB789F576"
+				"11DFD1569C94E4EF"
+			]
+			description: ["ok but would you actually like to skip to the tech age now...."]
+			hide_dependency_lines: true
+			id: "4025D44FBD8B405C"
+			size: 0.3d
+			tasks: [{
+				id: "7387C4E1A6D8981C"
+				title: "A 2nd chance"
+				type: "checkmark"
+			}]
+			x: -2.85d
+			y: 0.44999999999999996d
+		}
+		{
+			dependencies: ["4025D44FBD8B405C"]
+			dependency_requirement: "one_completed"
+			description: ["A quiter I see. too hard for you? too many blocks for your brain to remember?"]
+			id: "6A3B5D01F2E0814C"
+			tasks: [{
+				id: "6DDF48399D4B7473"
+				title: "oh you would, would you?"
+				type: "checkmark"
+			}]
+			x: -18.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6A3B5D01F2E0814C"]
+			description: ["My tiny brain cannot compute the vast complexities in this game. I have failed."]
+			id: "5BD74173DF805A24"
+			tasks: [{
+				id: "4507D91D0CAEC2F3"
+				title: "yes, too many blocks"
+				type: "checkmark"
+			}]
+			title: "Yes, there are too many blocks"
+			x: -19.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6A3B5D01F2E0814C"]
+			description: [
+				"My being here is merely an exercise in morbid curiosity. Which, as a human, I naturally have. "
+				"I would never want to turn my back on Jack's hard work"
+			]
+			id: "3685AC1B90BA8490"
+			shape: "rsquare"
+			tasks: [{
+				id: "1A26A62AEC8FB67C"
+				title: "no, I like the number of blocks"
+				type: "checkmark"
+			}]
+			title: "No, I like the number of blocks"
+			x: -17.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3685AC1B90BA8490"]
+			description: [
+				"There's a good lad, you just keep playing now. Here's even a parting gift for your troubles. "
+				""
+				""
+			]
+			id: "52DD12DBB8E691FE"
+			rewards: [
+				{
+					id: "3D8E391FCE4A6127"
+					item: "supplementaries:globe"
+					type: "item"
+				}
+				{
+					id: "03A4DEC7EE19F14B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				id: "02EBD7D0DD8E75FE"
+				title: "No "
+				type: "checkmark"
+			}]
+			title: "No hard feelings"
+			x: -5.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5BD74173DF805A24"]
+			description: ["Months this took me, months"]
+			id: "5BDC9218E48AA73B"
+			tasks: [{
+				id: "7AB9AA31B4BD26D4"
+				title: "You are a failure"
+				type: "checkmark"
+			}]
+			title: "I can't beleive this"
+			x: -20.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5BDC9218E48AA73B"]
+			description: [""]
+			id: "7547FF0E3C80FCA2"
+			tasks: [{
+				id: "1CF3B6DE968549AF"
+				title: "YOU ARE A FAILURE"
+				type: "checkmark"
+			}]
+			x: -21.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7547FF0E3C80FCA2"]
+			description: [
+				"Hasn't morbid curiosity taken you far? eh? "
+				"You've been a good sport, take this gift and turn around"
+			]
+			id: "49307BD9F14A6B7B"
+			rewards: [{
+				id: "5D585988C8DC81E5"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0BB3BAB043FC689D"
+				title: "Your Last Chance"
+				type: "checkmark"
+			}]
+			x: -22.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["49307BD9F14A6B7B"]
+			id: "164F137812503C11"
+			tasks: [{
+				id: "072C93A9B5A84934"
+				title: "no more quests beyond here"
+				type: "checkmark"
+			}]
+			x: -22.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["164F137812503C11"]
+			icon: "minecraft:experience_bottle"
+			id: "41DC6A559A562818"
+			tasks: [
+				{
+					id: "61906523B94C625C"
+					title: "ok ill do it for 50 xp"
+					type: "checkmark"
+				}
+				{
+					id: "6C8643542D0EDDE1"
+					points: false
+					type: "xp"
+					value: 50L
+				}
+			]
+			title: "Fine. give me 50 levels"
+			x: -22.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["41DC6A559A562818"]
+			id: "436B7C43C9BB2A39"
+			tasks: [{
+				id: "28163EECFABA4C36"
+				points: false
+				type: "xp"
+				value: 50L
+			}]
+			title: "another 50"
+			x: -22.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["639AD67953231257"]
+			description: ["Go forward to acutally go the Tech Age"]
+			id: "02968F1A1A982D96"
+			subtitle: "fine"
+			tasks: [{
+				id: "5D12CD635B80F708"
+				title: "you really want this, huh?"
+				type: "checkmark"
+			}]
+			x: -22.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["02968F1A1A982D96"]
+			description: [
+				""
+				""
+				""
+				"{image:irons_spellbooks:textures/mob_effect/heartstop.png width:100 height:100 align:center}"
+				""
+				"You hold before you Circuit Boards. "
+				"What are they? "
+				""
+				"It doesn't matter. They were made, somehow."
+				""
+				"it should be fairly easy to make more, with advanced enough equiptment..."
+				""
+				"If you run out you may acutally have to play the modpack "
+				"{image:ftbquests:block/barrier width:100 height:100 align:center}"
+			]
+			id: "3D12C9FA25AE5653"
+			rewards: [{
+				count: 64
+				id: "06C04BAB1D9ABDEA"
+				item: "tfmg:circuit_board"
+				type: "item"
+			}]
+			subtitle: "You go fourth into a world you know not how it was created. Magic glowing slabs are as real as grass. Your earliest memory is playing fortnite. A memory of a digital space, a level of reality your great great grandparents could never conceive"
+			tasks: [{
+				id: "140113F6B9048797"
+				title: "Gen Alpha"
+				type: "checkmark"
+			}]
+			x: -22.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["436B7C43C9BB2A39"]
+			id: "639AD67953231257"
+			tasks: [{
+				id: "510D7C8B6ABD921B"
+				points: false
+				type: "xp"
+				value: 75L
+			}]
+			title: "Now give me 75"
+			x: -22.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["4A2147932E84FA03"]
+			description: [
+				"An engine lightwieght enough to be used in the air."
+				""
+				""
+				"&l&o&n&bI wonder what this leads to?&r&r&r&r"
+			]
+			id: "20A5EC53A655A296"
+			rewards: [{
+				id: "17F2E3AAF6D3854F"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "6E77262A9719DF21"
+				item: "immersive_aircraft:engine"
+				type: "item"
+			}]
+			title: "Wright Brother"
+			x: 2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["20A5EC53A655A296"]
+			description: [
+				"Take to the skies in your own Biplane!"
+				""
+				"No longer do you need to toil away &owalking&r, yuck!"
+				""
+				"Once constructed, the onboard boiler takes any furnace fuel as input. "
+				"Also, longer burning furnace fuels also power your plane for longer."
+			]
+			id: "3C5679132BC7CEF3"
+			rewards: [{
+				id: "0831F9C25A9B4079"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "Shovel the Air under the wing"
+			tasks: [{
+				id: "59023644E12705FB"
+				item: "immersive_aircraft:biplane"
+				type: "item"
+			}]
+			title: "Lift-by-Scoop"
+			x: 2.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["20A5EC53A655A296"]
+			description: [
+				"Take to the skies in your very own blimp!"
+				""
+				"Once constructed, the onboard boiler takes any furnace fuel as input. "
+				"Also, longer burning furnace fuels also power your plane for longer."
+			]
+			id: "43B8F2AF772BB6C9"
+			rewards: [{
+				id: "46A819B4CEEF0F33"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Buoyancy Aid"
+			tasks: [{
+				id: "27573B7AC73327F3"
+				item: "immersive_aircraft:airship"
+				type: "item"
+			}]
+			title: "Lift-by-Archimedes"
+			x: 3.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["43B8F2AF772BB6C9"]
+			description: [""]
+			id: "703EC4EC03E55935"
+			rewards: [{
+				id: "7E007CFCA7155043"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Mule Blimp"
+			tasks: [{
+				id: "3D8911A65C73386F"
+				item: "immersive_aircraft:cargo_airship"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["43B8F2AF772BB6C9"]
+			id: "6C070207F33763DD"
+			rewards: [{
+				id: "03FB520400CB466A"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "Avengers but a bit worse"
+			tasks: [{
+				id: "05A6578DB4F49C4C"
+				item: "immersive_aircraft:warship"
+				type: "item"
+			}]
+			title: "Helicarrier"
+			x: 5.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["20A5EC53A655A296"]
+			description: [
+				"Once you have built either a plane, blimp, or advacned machine; you will notice they have modification slots in their inventory. You can add the following items here to modify their performance."
+				""
+				"Mouse over them to see their effects."
+			]
+			icon: "immersive_aircraft:industrial_gears"
+			id: "4C8F0E99720B7B82"
+			rewards: [{
+				id: "4DC9F8A29C1F413F"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "4D695382A928DCA8"
+				title: "Machine Upgrades"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3C5679132BC7CEF3"]
+			description: [
+				"A teeny little floating platform. "
+				""
+				"Very useful for building!"
+			]
+			id: "28EA3733E7944AF2"
+			rewards: [{
+				id: "7623CECAB3845AEC"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Rather than air moves to scoop; Scoop moves to air"
+			tasks: [{
+				id: "61A7C00B800B01A4"
+				item: "immersive_aircraft:quadrocopter"
+				type: "item"
+			}]
+			title: "Also Lift-By-Scoop"
+			x: 3.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["4C8F0E99720B7B82"]
+			id: "1F7AD7B311D100A9"
+			rewards: [{
+				id: "721804CA70D993C2"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "307C6D3FFBEC7447"
+				item: "immersive_aircraft:eco_engine"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4C8F0E99720B7B82"]
+			id: "0F931ACB37045D7A"
+			rewards: [{
+				id: "5686BF6BDEE10CB2"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "6A776BBD364B78E4"
+				item: "immersive_aircraft:nether_engine"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4C8F0E99720B7B82"]
+			description: ["These upgrades let you tweak your power (speed) vs fuel economy."]
+			icon: "immersive_aircraft:steel_boiler"
+			id: "5C873CD2BBB4132E"
+			rewards: [{
+				id: "47C5B461E4C8AB5E"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [
+				{
+					id: "552F8FDD2F5FDA58"
+					item: "immersive_aircraft:enhanced_propeller"
+					type: "item"
+				}
+				{
+					id: "6EB7C276F553E88C"
+					item: "immersive_aircraft:steel_boiler"
+					type: "item"
+				}
+				{
+					id: "1A4D9EBB1A16E22F"
+					item: "immersive_aircraft:industrial_gears"
+					type: "item"
+				}
+				{
+					id: "2302831D27C91534"
+					item: "immersive_aircraft:sturdy_pipes"
+					type: "item"
+				}
+				{
+					id: "1D2B0EDB8417BEE2"
+					item: "immersive_aircraft:improved_landing_gear"
+					type: "item"
+				}
+			]
+			title: "Engine Upgrades"
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4C8F0E99720B7B82"]
+			description: [
+				"Adding gyroscopes to an upgrade slot gives you a HUD!"
+				""
+				"They both contain mostly the same information, just a difference in aesthetics."
+				""
+				"The electronic Gyroscope gives a more minimalist HUD, which is easier to read."
+				""
+				"The Advanced Gyroscope gives a steampunk HUD, which looks cool, but (I found) it can make your frames drop. YMMV"
+			]
+			id: "726E68B0C9E39ADA"
+			rewards: [{
+				id: "0EA0625276506AF2"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "RAS Syndrome"
+			tasks: [
+				{
+					id: "5B64536A1769AB71"
+					item: "immersive_aircraft:gyroscope_dials"
+					type: "item"
+				}
+				{
+					id: "53682BB2A98D4EFA"
+					item: "immersive_aircraft:gyroscope_hud"
+					type: "item"
+				}
+			]
+			title: "HUD Display"
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["13B57B485ED063FE"]
+			description: ["A different path to belts"]
+			id: "46AD59E0583A8E21"
+			rewards: [{
+				id: "358A4011526FCE41"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "0814D36A08438E65"
+				item: "create:belt_connector"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -16.5d
+		}
+		{
+			dependencies: ["4C8F0E99720B7B82"]
+			icon: "immersive_aircraft:heavy_crossbow"
+			id: "078A908008BD4D5F"
+			rewards: [{
+				id: "0E8D10D5029635C1"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "Red Baron"
+			tasks: [
+				{
+					id: "22F5E58D86B7CF58"
+					item: "immersive_aircraft:rotary_cannon"
+					type: "item"
+				}
+				{
+					id: "51DC44F4EF9A8B1B"
+					item: "immersive_aircraft:heavy_crossbow"
+					type: "item"
+				}
+				{
+					id: "5A0857B36134E71F"
+					item: "immersive_aircraft:telescope"
+					type: "item"
+				}
+				{
+					id: "5606D80816DC4110"
+					item: "immersive_aircraft:bomb_bay"
+					type: "item"
+				}
+			]
+			title: "Aircraft Weapons"
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["20A5EC53A655A296"]
+			description: ["You can go vroom in the sky, but what about vroom through water? or stone?"]
+			id: "325CBEBB0810AA06"
+			rewards: [{
+				id: "4D3797A279D41319"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "0BBF491D996891A8"
+				title: "Advanced Machines"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["325CBEBB0810AA06"]
+			id: "7F82F1E01A0E3189"
+			rewards: [{
+				id: "27EBD4511E5EE9FF"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "9 Stevepower"
+			tasks: [{
+				id: "2586B2FDC25B6E8B"
+				item: "immersive_machinery:tunnel_digger"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["325CBEBB0810AA06"]
+			description: [
+				"The conduit can be crafted using a Heart of the Sea."
+				""
+				"This is a apparently a vanilla mechanic I'm too boomer to be aware of."
+			]
+			id: "27D9E00579FEE8C0"
+			rewards: [{
+				id: "564D4691E89A7A90"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "Seamoth"
+			tasks: [{
+				id: "47FA0F11D98F73BA"
+				item: "immersive_machinery:copperfin"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["763E7E3ED1881CC1"]
+			id: "3B5F12243364E9B8"
+			rewards: [{
+				id: "478EEA924BE54579"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Make your own Matrix if you can't escape this one"
+			tasks: [{
+				id: "673C9F7D0E3CFBCC"
+				item: "computercraft:computer_normal"
+				type: "item"
+			}]
+			title: "Code within Code"
+			x: 5.5d
+			y: -20.0d
+		}
+		{
+			dependencies: ["3B5F12243364E9B8"]
+			description: [
+				"You get pocket computers by crushing up a larger computer, where each chunk becomes its own computer. Becasue why not. "
+				""
+				"My modpack, my rules."
+			]
+			id: "2C3691E738A95553"
+			rewards: [{
+				id: "1C9F0A49F21FD706"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Chunks of computer"
+			tasks: [{
+				id: "0C896A313F12E371"
+				item: "computercraft:pocket_computer_normal"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -20.0d
+		}
+	]
+	title: "The Steel Age"
+}

@@ -1,0 +1,350 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "welcome"
+	group: ""
+	hide_quest_until_deps_complete: true
+	icon: "minecraft:bookshelf"
+	id: "37C3981EEEC552B0"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&lI (not so) humbly welcome you to the JackPack!&r "
+				""
+				"This pack is made up of what I consider to be some of the best Minecraft Mods ever made, carefully balanced with a few minor recipe tweaks to gate progression, emphasising the JOURNEY. This is a pack designed to be played as quickly or as slowly as one likes, with content for all different play styles!  "
+			]
+			icon: "ftbquests:book"
+			id: "02FC6DD8DC3F552D"
+			rewards: [{
+				id: "63F30C2E497449EC"
+				item: "ftbquests:book"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 2.5d
+			subtitle: "JackPacks a Punch"
+			tasks: [{
+				id: "657EF373D5BE6353"
+				title: "hello"
+				type: "checkmark"
+			}]
+			title: "Welcome to the JackPack"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["02FC6DD8DC3F552D"]
+			description: [
+				"I'm going to assume you have never played a modpack before, or you have amnesia, or possibly both. "
+				""
+				"So I'm gonna give you a few things to read."
+				""
+				"Get cozy in either a hole or a dirt hovel or something. This is still Minecraft afterall..."
+				""
+				"Also I seriously recommend getting some shelter before dark, you DO NOT want to be out at night yet. "
+				""
+				""
+				"&4&oOn the third night... it appears&r&r"
+			]
+			icon: "minecraft:coarse_dirt"
+			id: "230D07E3F3369C1A"
+			rewards: [{
+				id: "7CC5028C1F735A31"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			subtitle: "The Dirt Hovel"
+			tasks: [{
+				id: "5BD0BA9493F73EA2"
+				type: "checkmark"
+			}]
+			title: "Survive the Night"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["230D07E3F3369C1A"]
+			description: [
+				"&n&o&lWelcome to modpack school! &r&r&r"
+				""
+				"Here I will highlight how to navigate the pack, which includes: "
+				"How to progress through the quests. "
+				"How to navigate recipes."
+				"What new/altered mechanics there are."
+			]
+			icon: "minecraft:bookshelf"
+			id: "613FA5679409B868"
+			rewards: [{
+				id: "5FC698C4C5DD6A6A"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			subtitle: "Is this meant to be fun?"
+			tasks: [{
+				id: "484E77B41329DF31"
+				title: "Modpack School"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["613FA5679409B868"]
+			description: [
+				"The quests are pretty self-explanatory. Up until this point you have been completing them with a checkmark. However, most quests from now on will require you to also have an item to prove you have completed the task. I hope you have a stick on you..."
+				""
+				"The quests are meant to act as a rough guide to your progression in the pack, without holding your hand too much. It will also point out useful items added by mods, so you don't miss too much."
+				""
+				"Completing the quests will grant a little bit of XP, but nothing else. I'm not a fan of granting items. It's immersion breaking! Anyway, you can claim your prize by clicking on it when the quest has been completed."
+				""
+				"The Quest tree is broken up into discreet &lAges&r. Where each age consits of more advanced Technology. "
+				""
+				"Quests that will lead you to the next Age will be in &lsquare boxes&r, whereas other quests will be in circles. "
+				""
+				"In the top left-hand corner of the inventory screen you can find your FTB-Teams tab. If multiple players join the same team, they will share a quest tree. So, if someone wants to explore the tech-side, and another do more questing and magic, you can use this functionlity."
+				""
+				"&lTOP TIP:&r"
+				"Another resource to guide your progression can be the advancments menu of the specific mod you are concentrating on (found where vanilla advancments are). This can be very useful for exploration mods that add dungeons or to dive deeper into mods the questline only touches on. As this questline acts as a progression it may at times be similar to the advancment pages."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:carrot_on_a_stick"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "14A0D4D7657BDBBF"
+			rewards: [{
+				id: "2DB65C70ED0F5171"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			subtitle: "Do as you're told"
+			tasks: [
+				{
+					id: "2F8F225A481BC2C0"
+					title: "Quests"
+					type: "checkmark"
+				}
+				{
+					id: "6CF9F97C61589564"
+					item: "minecraft:stick"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["613FA5679409B868"]
+			description: [
+				"Ok, if this is literally your first time playing modded minecraft then you probably shit yourself when you looked in your inventory (by pressing 'e') and saw a shit-ton of items on the right hand side of your screen."
+				""
+				"This grid is added by Just Enough Items (JEI) and is the bedrock (ha) of all modded minecraft. Just Enough Items is a fork of Roughly Enough Items which is a fork of Not Enough Items which is a fork of Too Many Items. I wish I was Joking."
+				""
+				"This huge grid is just a catalogue of all the items and blocks found in the modpack. If you mouse over a block and press 'r', the recipe(s) for that item will pop up. Above the recipe, you will see tabs of the different machines it can be made in (if it can be made via multiple machines). Likewise, if you mouse over a block and press 'u' it will show you all the recipes in which that block features. "
+				""
+				"You can search for a specifc block or item in the search box at the bottom of the grid. "
+				""
+				""
+				""
+				"&lTOP TIP&r"
+				"If you press 'u' over a block that can produce other things (crafting table, smithing table, furnace are vanilla examples) it will show you all the recipes that machine is capable of. "
+				"&n&lI cannot overstate how useful this is.&r&r"
+				""
+				"&lTOP TIP 2&r"
+				"If you press 'a' when mousing over an item in the catalogue, it will bookmark it and that item will appear on the left of the screen."
+			]
+			icon: "minecraft:spyglass"
+			id: "1D6E3CF8D2788663"
+			rewards: [{
+				id: "4CE31A52C65D707D"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			subtitle: "Just maybe like almost too many enough items"
+			tasks: [{
+				id: "34754DA64D19A2A7"
+				title: "GUI"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["1D6E3CF8D2788663"]
+			description: [
+				"If you look in the top left corner of your inventory screen, then you can find another way to access this quest book wthout having to have one in your inventory. This is handy incase you lose the questbook. Though, you can look up how make a new one now..."
+				""
+				"The next GUI Update is from a mod called WAILA (What Am I Looking At). This adds a very usefull blue/black box at the top of your screen that, well, tells you what you're looking at. It often contains really useful information such as the required mining level of an ore, what mod a block is from, or the health of a mob you are looking at."
+				""
+				"You should also have a 'curios' button on the top left of your &lplayer character in the inventory screen&r. These can store items you're carrying on your person, such as backpacks, toolboxes and stuff."
+			]
+			icon: "supplementaries:hourglass"
+			id: "7CFA54B326D12B46"
+			rewards: [{
+				id: "71333D0975A5E668"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			subtitle: "WAILA and Curios"
+			tasks: [{
+				id: "1093E408000CFEFE"
+				title: "GUI 2"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["613FA5679409B868"]
+			description: [
+				"The world you are entering in to is a little different to your vanilla minecraft world."
+				"I will highlight the key differences for you here."
+				""
+				"First of all, &lnew Biomes added by Terralith&r. Though it doesn't add any new blocks, just plays around with preexisting ones, this avoids 'block bloat'. "
+				""
+				"There are now &lseasons added by Serene Seasons&r. This will make it so that some crops grow better in different seasons. What crops goes with what season can be seen when looking at the crop (See the quest 'GUI 2'). This can be mitigated by using better, more fertile, soil (will be highlighted when relevant)."
+				""
+				"New animals and &lmobs added by Alex's Mobs&r (and a few others). Most of these mobs can be found in the animal dictionary (which you should probably make at some point)"
+				""
+				"I have added the mod &lSpice of Life: Apple Pie&r. This mod gives you buffs for eating a diverse array of large, complicated meals. This encourages you to invest time into the new cooking systems without punishing you for &lnot &r doing so. The food diary shows you your food score, I'll give you a copy here but don't worry too much about tracking it. It is calcualted using some exponentials blah blah blah but basically bigger meals = better. To get max effects you will need to look into modded meals."
+			]
+			icon: "supplementaries:globe"
+			id: "5D76C41E04F66DC0"
+			rewards: [{
+				id: "4DA7E3795F46D022"
+				item: "solapplepie:food_book"
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			subtitle: "I could use some Soma right now"
+			tasks: [{
+				id: "6DA375CF7618F7CC"
+				title: "Hello World"
+				type: "checkmark"
+			}]
+			title: "Brave New World"
+			x: 2.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["5D76C41E04F66DC0"]
+			description: [
+				"There is also a Gravestone Mod! If you die, a gravestone will be placed at the death coordinates and you inventory saved within. This is a good intermediate between losing all your stuff when you die and having Keep Inventory on. "
+				""
+				"I added this as I have made the base game slightly harder. The night time may have a few new, unknown, more challenging beasts... Do not fear though! Exploring new technologies and magic will allow you to beat these foes with ease! "
+			]
+			icon: "gravestone:gravestone"
+			id: "25E1F0C57B83C7B9"
+			rewards: [{
+				id: "4E37BC1252B8CF10"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			subtitle: "Not as good as Life on Mars"
+			tasks: [{
+				id: "0A450F120128D1DE"
+				title: "Ashes to Ashes"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -10.5d
+		}
+		{
+			dependencies: [
+				"25E1F0C57B83C7B9"
+				"7CFA54B326D12B46"
+				"14A0D4D7657BDBBF"
+			]
+			description: ["Here we go, I hope you enjoy :)"]
+			icon: "minecraft:grass_block"
+			id: "1317AA770C21A034"
+			rewards: [{
+				id: "76C77B1387F77EB5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			size: 2.5d
+			subtitle: "The Beginning"
+			tasks: [{
+				id: "5F1790F7B0BD93B0"
+				title: "Onwards to Humble Beginnings!"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["613FA5679409B868"]
+			description: [
+				"&lDistant Horizons&r"
+				"The Distant Horizons Mod adds LOD to Minecraft."
+				"Distant chunks are rendered in lower detail to greatly increase the percieved render distance. This will come at a minimal performance hit. However, this can be turned off by navigating to the DH config menu, located to the left of the FOV slider in the options menu."
+				""
+				""
+				"&lShaders&r"
+				"This modpack comes with a Complimentary Shaders preinstalled, but off by default. I highly recommend you use this shader as it is compatible with Distant Horizons. Feel free to use your own if you wish. "
+				""
+				"To activate shaders, navigate to Video Settings in the Options Menu, and find 'Shaders' in the left-hand column. Clicking here will bring you to the shader menu, where you can activate the shader and play around with its extensive settings, teaking it to how you'd like. Shaders are more taxing on your GPU though, so, if you're running this on a potato (like me), stay clear. "
+				""
+				"&lResource Packs&r"
+				"There are a few resource packs I've enabled by default. Most are pretty subtle, such as connected textures ( makes glass panes look like one big pane etc), or textures that make blocks blend into one another (this will make sense when you see it), or changes the font you're reading now. These can all be disabled in the recource pack list if you wish."
+			]
+			icon: "create:goggles"
+			id: "38F743EB452DF8EF"
+			rewards: [{
+				id: "6F59B87140CA01A8"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "3A772485E32A3B6B"
+				title: "Graphical Settings "
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["38F743EB452DF8EF"]
+			description: [
+				"Hold Z to Crawl and fit in a 1 block tunnel."
+				""
+				"Press L to view Achievements Pannel."
+			]
+			icon: "alexsmobs:falconry_glove"
+			id: "30C95B070AADEBF0"
+			rewards: [{
+				id: "5C56A92E4E7B658F"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "0AF3420B3DFC9C59"
+				title: "Extra Controls"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: -5.5d
+		}
+	]
+	title: "School"
+}

@@ -1,0 +1,2689 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "humble_beginnings"
+	group: ""
+	hide_quest_until_deps_complete: true
+	icon: "minecraft:grass_block"
+	id: "6248D740DFE4F0BB"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["303815F5587E8089"]
+			description: [
+				"Craft a knife! "
+				""
+				"The easiest one to craft will be a flint knife (See JEI for recipe), but it has a fairly low durability. "
+				""
+				"I'd recommend getting an iron one soon. "
+				""
+				"With the knife you can cut grass to get both seeds and straw, useful for rope! It also ensures you get secondary drops from animals if the killing blow comes from a knife (very useful)."
+			]
+			icon: {
+				Count: 1
+				id: "farmersdelight:flint_knife"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5D590F33953FAE19"
+			rewards: [{
+				id: "1486E0DC5EF7DE77"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 1.0d
+			subtitle: "I'll fuckin' shank ya Nan"
+			tasks: [{
+				id: "783DB4608B473DE8"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "farmersdelight:tools/knives"
+					}
+				}
+				type: "item"
+			}]
+			title: "Nottingham Local"
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["72DE6009BA4C2AB0"]
+			description: [
+				"Rope is like reverse scaffolding, place it underneath a block and keep placing it to extend the rope downwards. Very useful for caving!"
+				""
+				"There are two versions of rope added by different mods, but they work identically. The Farmer's Delight Rope requires a knife to get straw [see the quest Nottingham Local], but is easier to make more of when you get that."
+			]
+			id: "6EEDF3CB0DA7B0AD"
+			rewards: [{
+				id: "5A0D7FCA79DE2442"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 1.0d
+			subtitle: "Brooks was here"
+			tasks: [{
+				id: "4351B51CC2441DE4"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:rope"
+					}
+				}
+				type: "item"
+			}]
+			title: "Rope"
+			x: -8.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1317AA770C21A034"]
+			description: [
+				"Okay, now its finally time to address that massive ball of bedrock in the room."
+				""
+				"The ultimate aim of this pack is to research advanced technologies, with a little magic, that will allow you to break bedrock, unlocking the secret inside of the ball."
+				""
+				"To do that however... will require a bit of a journey. You will need to explore, fight, discover technology and magic to achieve this goal. "
+				""
+				"Or Don't! It's up to you. I've played round with the mods such that cool stuff will be unlcoked in each age. Meaning you don't have to go to the very end to get anything worth it."
+				""
+				"Just have fun - I even added guns."
+				""
+				"Good luck."
+			]
+			icon: "minecraft:grass_block"
+			id: "5101BA1AD1D184B6"
+			rewards: [{
+				id: "415FE2127FE9952A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			size: 2.5d
+			subtitle: "The adventure Begins"
+			tasks: [{
+				id: "3B1BCC0948F02162"
+				title: "The Beginning"
+				type: "checkmark"
+			}]
+			title: "Humble Beginnings"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["303815F5587E8089"]
+			description: [
+				"The cutting board can be used with your knife to make your food go much further. Press 'u' on the cutting board with your mouse hovered over it to see all its recipes."
+				""
+				"If used with a knife it makes your food go much further"
+				""
+				"If used with an axe it can strip logs (useful for later) with bark as an co-product."
+			]
+			id: "5D65736CD9A9E7CA"
+			rewards: [{
+				id: "325F120C6AADA44E"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 1.0d
+			subtitle: "chop chop"
+			tasks: [{
+				id: "4DCC027BBD5AD0F8"
+				item: "farmersdelight:cutting_board"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5D590F33953FAE19"]
+			description: ["You can make hyper efficient farms, where the seasons effect the crops less, if you use rich soil instead of normal soil. You can make this by producing organic compost (See JEI)."]
+			id: "77E34CC77494547E"
+			rewards: [{
+				id: "3BA279AD458CB1B2"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 1.0d
+			subtitle: "MOAR WHEAT"
+			tasks: [{
+				id: "69F15EE9FA538BAE"
+				item: "farmersdelight:rich_soil"
+				type: "item"
+			}]
+			title: "Farms on Roids"
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["303815F5587E8089"]
+			description: ["The Calender from Serene Seasons will be vital in your farming exploits as it will indicate what crops are harvestable when."]
+			id: "3BE05E85EE7CC0B0"
+			rewards: [{
+				id: "3F88EAA58286AA72"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 1.0d
+			subtitle: "Fuck Julian"
+			tasks: [{
+				id: "2EDA2C5A06C24564"
+				item: "sereneseasons:calendar"
+				type: "item"
+			}]
+			title: "Gregorian Fun"
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1E5750CC2EECCA87"]
+			description: [
+				"This atlas is the early-game answer to the world map. You may get a more advanced one later who knows..."
+				""
+				"Obtain an atlas by naming a book 'Antique Atlas' using an anvil. You can set markers on the map and can use it to navigate around. "
+				""
+				"Right click when holding the atlas in your hand to open it in fullscreen and pan around the map. However, don't look at the ground while doing this as you will just place the atlas down instead. "
+			]
+			id: "677D965B23DFC4BD"
+			rewards: [{
+				id: "4733F5BC389EECAE"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 1.0d
+			subtitle: "Cartographer"
+			tasks: [{
+				id: "531F771C73BA3089"
+				item: {
+					Count: 1
+					id: "minecraft:book"
+					tag: {
+						display: {
+							Lore: [
+								"{\"italic\":false,\"color\":\"gray\",\"translate\":\"item.antique_atlas.atlas.lore\"}"
+								"{\"italic\":false,\"color\":\"gray\",\"translate\":\"item.antique_atlas.atlas.hint\",\"with\":[{\"translate\":\"item.antique_atlas.atlas\"}]}"
+							]
+							Name: "{\"italic\":false,\"translate\":\"item.antique_atlas.atlas\"}"
+						}
+					}
+				}
+				type: "item"
+			}]
+			title: "Antique Atlas"
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1E5750CC2EECCA87"]
+			description: ["Okay so this MAY be slightly cheesy, but I think its utility is enough to be useful but not really gamebreaking. This compass will let you find any biome you want. Very handy!"]
+			id: "64ECECB1B495A40C"
+			rewards: [{
+				id: "6A35F1CE40C2E0B7"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 1.0d
+			subtitle: "Like Jack Sparrow's Compass, if he was destined to end up on a Mooshroom Island"
+			tasks: [{
+				id: "155FDCC116C9B28B"
+				item: {
+					Count: 1
+					id: "naturescompass:naturescompass"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1E5750CC2EECCA87"]
+			description: ["If you like sleeping without a bedframe; these sleeping bags let you pass the night without setting your spawn point."]
+			icon: "comforts:sleeping_bag_red"
+			id: "6FCB9F2DC8D3EA8C"
+			rewards: [{
+				id: "2456E51395BB5D5D"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 1.0d
+			subtitle: "Oh that's right, I'm masterbating"
+			tasks: [{
+				id: "4A1234F7755E35AF"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "comforts:sleeping_bags"
+					}
+				}
+				type: "item"
+			}]
+			title: "Sleeping bag"
+			x: -4.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["72DE6009BA4C2AB0"]
+			description: [
+				"When this enchantment is on your mining tool you can toggle it on and off with a keybind. What is that keybind? good question. Go find out in your keybind settings. "
+				""
+				"(I'm not lazy, I am coaching you to be a better modded minecraft player)"
+				""
+				"Vein mining will allow you to mine an entire ore vein in one go. "
+			]
+			id: "009695F76971BD16"
+			rewards: [{
+				id: "7386CE95540C9A3E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 1.0d
+			subtitle: "A Lazy Man's Enchant"
+			tasks: [{
+				id: "180816015F4AA850"
+				item: {
+					Count: 1
+					id: "minecraft:enchanted_book"
+					tag: {
+						StoredEnchantments: [{
+							id: "veinmining:vein_mining"
+							lvl: 1s
+						}]
+					}
+				}
+				type: "item"
+			}]
+			title: "Vein Mining!"
+			x: -9.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5101BA1AD1D184B6"]
+			description: [
+				"Farmer's Delight is a cooking mod that lets you make more intricate meals, and much larger and more complex meals, allowing you to take advantage of the buffs this can give youe courtesy of the Spice of Life mod."
+				""
+				"There are also a few new crops for you to find, such as tomatoes, onions, and cabbages."
+				""
+				"This mod is a staple of modern modded minecraft and has its own ecosystem of addons and integrations, some of which have been added to this pack."
+			]
+			icon: "farmersdelight:cooking_pot"
+			id: "303815F5587E8089"
+			rewards: [{
+				id: "04E6E81C0F9A9F47"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 2.0d
+			subtitle: "Farmer's Delight"
+			tasks: [{
+				id: "279892B396A2F1ED"
+				title: "Farmer's Delight"
+				type: "checkmark"
+			}]
+			title: "Food!"
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5D65736CD9A9E7CA"]
+			description: [
+				"These are the basic essentials to setting up a working kitchen. "
+				""
+				"The most important component is the cooking pot (I've never much used the skillet, which is optional here) as it unlocks a whole host of recipes for very nourishing food. "
+				""
+				"This is placed on the stove (or any heat source)."
+			]
+			id: "15F1B8661C088399"
+			rewards: [{
+				id: "0B055C6A4B2C3606"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 1.0d
+			subtitle: "I once has a dream where little cook fell in a soup he was making, and big cook ate him."
+			tasks: [
+				{
+					id: "79EEBA4C8551F670"
+					item: "farmersdelight:cooking_pot"
+					type: "item"
+				}
+				{
+					id: "028A184DD4FFA867"
+					item: "farmersdelight:stove"
+					type: "item"
+				}
+				{
+					id: "543EDB4948C15C05"
+					item: {
+						Count: 1
+						id: "farmersdelight:skillet"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Big Cook, Little Cook"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["15F1B8661C088399"]
+			description: ["Cabinets are very cozy for your kitchen, so you should make one."]
+			id: "5DE0853097C851A4"
+			rewards: [{
+				id: "445A100B9457D54D"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 1.0d
+			subtitle: "SimsCraft"
+			tasks: [{
+				id: "6D43166FA6B77F36"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "farmersdelight:cabinets"
+					}
+				}
+				type: "item"
+			}]
+			title: "SO COZY"
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["15F1B8661C088399"]
+			description: [
+				"Some of the most norishing food you can eat are feasts, which are placed down and eaten in sections like cake. "
+				""
+				"Make one and share it with your friends. If you're charitable enough you could even make a youtube career out of monetising your charity."
+			]
+			id: "076D454178CA837F"
+			rewards: [{
+				id: "77ADB76A054C8B4B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 1.0d
+			subtitle: "It's a shit title ik"
+			tasks: [{
+				id: "37B15338B0DBE0AD"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "farmersdelight:feasts"
+					}
+				}
+				type: "item"
+			}]
+			title: "Mr Feast"
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1E5750CC2EECCA87"]
+			description: ["Backpacks from the Sophisticated Backpacks mod can be upgraded in a variety of ways, with many unique features and combos possible!"]
+			id: "5A68488ABAD9E912"
+			rewards: [{
+				id: "014C45C989941F4C"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 1.0d
+			subtitle: "Pack up your troubles in your old kitbag and repress your trauma"
+			tasks: [{
+				id: "4F149CC925A76F2B"
+				item: "sophisticatedbackpacks:backpack"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5A68488ABAD9E912"]
+			description: ["This is the upgrade base for your backpack upgrades. Go ham. Use JEI to look at all your options."]
+			id: "48F8929F46D2A20E"
+			rewards: [{
+				id: "3642599616D590CF"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 1.0d
+			subtitle: "Realism can take a backeat here, in this world of cubes"
+			tasks: [{
+				id: "0087FC6975869BF2"
+				item: "sophisticatedbackpacks:upgrade_base"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5101BA1AD1D184B6"]
+			description: ["I have highlighted some useful items to pick up for your exploration expeditions. Manifest destiny!"]
+			icon: "minecraft:spyglass"
+			id: "26DD5AFD4A1AD202"
+			rewards: [{
+				id: "2008A6B5F8E465DE"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 2.0d
+			subtitle: "and colonise. Let's ethnically cleanse the testificates"
+			tasks: [{
+				id: "6E0DA0044732DD7C"
+				title: "Exploration!"
+				type: "checkmark"
+			}]
+			title: "Explore!"
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["26DD5AFD4A1AD202"]
+			description: ["These are a selection of items from different small mods that will help you with your travels across the overworld (and beyond???)"]
+			icon: "supplementaries:globe"
+			id: "1E5750CC2EECCA87"
+			rewards: [{
+				id: "3973E8BDA3C6326A"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 2.0d
+			subtitle: "Just pretent you're a basketball player"
+			tasks: [{
+				id: "6CA33C6E6066F759"
+				title: "globetrotter"
+				type: "checkmark"
+			}]
+			title: "Globetrotter"
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["72DE6009BA4C2AB0"]
+			description: [
+				"I cannot overstate how useful cave chalk is for mining. Try it out and you'll be an instant convert."
+				""
+				"Also comes in different colours."
+			]
+			id: "21095B3CBD6B8780"
+			rewards: [{
+				id: "518792620679F1B6"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 1.0d
+			subtitle: "Pretend it's that really nice japanese stuff"
+			tasks: [{
+				id: "0979E565A9D0C03A"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:chalks"
+					}
+				}
+				type: "item"
+			}]
+			title: "Chalk"
+			x: -7.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["26DD5AFD4A1AD202"]
+			description: ["Caving is cool, there are lots of new underground biomes and mobs (good and bad) to discover! Oh yeah and ores to, like, mine I guess?"]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "72DE6009BA4C2AB0"
+			rewards: [{
+				id: "25905B8F4A8D4898"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 2.0d
+			subtitle: "There are fouler things than Orcs in the deep places of the world..."
+			tasks: [{
+				id: "06922E83B7D4793C"
+				title: "Spelunking"
+				type: "checkmark"
+			}]
+			x: -7.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5101BA1AD1D184B6"]
+			description: [
+				"While vanilla tools are cool (and feel free to keep using them). Tinker's Construct tools are better, mostly because they're modular (and also repairable). Read Materials and You to find out how to make them."
+				""
+				"Almost every material in the game has unique properties they can impart onto a tool you make. Some material attributes pair better with some tool parts than others. It's up to you to mix-and-match. The possibilities are endless!"
+			]
+			id: "3EB4D006D92340B2"
+			rewards: [{
+				id: "45582ABBFB8ED988"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 2.0d
+			subtitle: "It's TinkerTime Baby"
+			tasks: [{
+				id: "0D720C07FC7559D4"
+				item: "tconstruct:materials_and_you"
+				type: "item"
+			}]
+			title: "Tools!"
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3EB4D006D92340B2"]
+			description: ["Using this setup you can make tools up to copper level. Though copper has less durability than iron it does have the attribute 'dwavern' which increases your mining speed proportionally with depth. If this is news to you, then you didn't read materials and you!! You've let me down, your friends down, but most importantly you let Markus Persson down."]
+			icon: "tconstruct:pattern"
+			id: "4F8E7CC65541937E"
+			rewards: [{
+				id: "22ADC2C21AC48D96"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 1.0d
+			subtitle: "Bronze Age Tinkering"
+			tasks: [
+				{
+					id: "3F52BE19F04F4391"
+					item: "tconstruct:crafting_station"
+					type: "item"
+				}
+				{
+					id: "2B2B08CB117A1760"
+					item: "tconstruct:tinker_station"
+					type: "item"
+				}
+				{
+					id: "5E9C7FD97C2972AE"
+					item: "tconstruct:part_builder"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "7A25F70C90434643"
+					item: { Count: 10, id: "tconstruct:pattern" }
+					type: "item"
+				}
+			]
+			title: "Novice Tinkerer"
+			x: 2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4F8E7CC65541937E"]
+			description: ["Before getting to the Big Dick Smelter you need to make the Trump-Sized-Dick Smelter. This 'Melter' will allow you to melt down a few ingots at a time and make the 'Smeltery Controller', which is the key to making the Big Smelter multiblock."]
+			id: "34B2D9957EDE9CAA"
+			rewards: [{
+				id: "7EBB9A9B37804513"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 1.0d
+			subtitle: "Smelting for Pussies"
+			tasks: [{
+				id: "45BAF7778D24BE78"
+				item: "tconstruct:puny_smelting"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["34B2D9957EDE9CAA"]
+			description: ["Melt some shit"]
+			icon: "tconstruct:seared_melter"
+			id: "032013707E2BC01A"
+			rewards: [{
+				id: "3B0713B5EFE00094"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 1.0d
+			subtitle: "Little Melter"
+			tasks: [
+				{
+					id: "2C354951342F697C"
+					item: "tconstruct:seared_melter"
+					type: "item"
+				}
+				{
+					id: "69A672A910651F60"
+					item: "tconstruct:seared_heater"
+					type: "item"
+				}
+				{
+					id: "30D86188935F4967"
+					item: "tconstruct:seared_table"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "166F57C6AB965140"
+					item: { Count: 6, id: "tconstruct:blank_sand_cast" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6C2D59007992F8C9"
+					item: { Count: 2, id: "tconstruct:seared_faucet" }
+					type: "item"
+				}
+				{
+					id: "431ECFD08C85410C"
+					item: "tconstruct:seared_basin"
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["3E24537CACAEA21B"]
+			description: [
+				"I would also advise, when making part molds, to stop using sand. Use gold!"
+				""
+				"The first alloy I would advise making in here would be BRASS."
+			]
+			icon: "tconstruct:smeltery_controller"
+			id: "1262823AAD49A77E"
+			rewards: [{
+				id: "788D163D8930325D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 1.0d
+			subtitle: "i got nothing"
+			tasks: [
+				{
+					id: "052C14DF080AC3CC"
+					item: "tconstruct:smeltery_controller"
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "38FFB6C870101D15"
+					item: { Count: 20, id: "tconstruct:seared_bricks" }
+					type: "item"
+				}
+			]
+			title: "Big Dick Smelter"
+			x: 2.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["28472495EF60D96F"]
+			description: [
+				"Okay boys and girls. Welcome to create. This is probably the heart and soul of this pack. This is a technology mod that uses rotation as its energy medium. Put this water wheel in some water and watch it spin."
+				""
+				"Isn't that cool?"
+				""
+				"One of THE MOST IMPORTANT features in create is the ponder screen. Almost all create blocks have them, and it tells you how to use them. Hold down 'w' with your cursor over the block and it will tell you what it can do. Don't forget that many ponders have multiple scenes, so you may need to click 'Next Scene' if you feel like the ponder isn't giving you enough information."
+				""
+				"Gone are the days of white cubes (until you unlock them ;) ), with create you can make your own multiblock structures to do and automate whatever you want. The options are truly limitless. "
+			]
+			id: "3DFB9F22DC6D3AC7"
+			rewards: [{
+				id: "4B9A0809034BFD57"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			subtitle: "Did you know, if you put subtitles on he explains what he's doing?"
+			tasks: [{
+				id: "7EF10BC5FB826FE8"
+				item: "create:water_wheel"
+				type: "item"
+			}]
+			title: "Primitive Technology"
+			x: -2.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["3DFB9F22DC6D3AC7"]
+			description: [
+				"Create Machines use up stress energy that is provided to them (literally think of this as energy units as in any other mod)."
+				""
+				"However, they can also run at different speeds depending on how fast the rotation supplied to them is. One way of changing the rotation speeds is by using cogs to change gear. Give it a go!"
+				""
+				"Connect small cogs and big cogs together to change gear."
+				""
+				"The faster an item runs the more stress it will consume. Shafts and cogs are a great way of transporting your rotational energy around."
+			]
+			icon: "create:large_cogwheel"
+			id: "45C33C6C0F79AE48"
+			rewards: [{
+				id: "04EE497754101F49"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "TONIGHT! James plays Minecraft, Richard Plays Minecraft, and I try to avoid inheritance tax!"
+			tasks: [
+				{
+					count: 10L
+					id: "26FA1CF869295B6F"
+					item: { Count: 10, id: "create:shaft" }
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "2D563763C38110C4"
+					item: { Count: 10, id: "create:cogwheel" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "28C06173CC303E44"
+					item: { Count: 5, id: "create:large_cogwheel" }
+					type: "item"
+				}
+			]
+			title: "Top Gear"
+			x: -2.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3DFB9F22DC6D3AC7"]
+			description: [
+				"You can make Andesite Casing by right-clicking a piece of stripped wood with an andesite alloy."
+				""
+				"Andesite casings let you make many of the early-game mechanical components."
+			]
+			icon: "create:andesite_casing"
+			id: "36A7BAE907AD42CB"
+			rewards: [{
+				id: "1BA974E26B62A2AB"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "659BB3A60F567FD6"
+					item: "create:andesite_casing"
+					type: "item"
+				}
+				{
+					id: "55200A65609C7A0B"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["032013707E2BC01A"]
+			description: ["Here is the smelter you know and love. The key difference with this smelter is that you can smelt a much larger amount at once (scalable with the size of the multiblock), and you can alloy different metals! (This functionality may become VERY useful for your modded expliots...)."]
+			id: "3E24537CACAEA21B"
+			rewards: [{
+				id: "19C7E2AB9A697C6A"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 1.0d
+			subtitle: "Big Dick Smelting Time. (Which, in a different context, sounds horrific)"
+			tasks: [{
+				id: "5A313C72E5801438"
+				item: "tconstruct:mighty_smelting"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["2FA1B7900B61C8DD"]
+			description: [
+				"Here are a few things that will make your time as an Engineer much much easier! "
+				""
+				"The goggles will let you see the stress produced and used by various machines. The wrench will let you pick up and move objects without having to break them everytime."
+			]
+			icon: "create:wrench"
+			id: "5838CC9B7EF5D248"
+			rewards: [{
+				id: "40785EA0E0021E73"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "idk maybe a football joke?"
+			tasks: [
+				{
+					id: "7CFD4242CBF4D678"
+					item: "create:goggles"
+					type: "item"
+				}
+				{
+					id: "3740132C1D9BCBE2"
+					item: "create:brown_toolbox"
+					type: "item"
+				}
+				{
+					id: "36BA33B9379D9DDC"
+					item: "create:wrench"
+					type: "item"
+				}
+			]
+			title: "Engineer's Arsenal"
+			x: -4.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["5838CC9B7EF5D248"]
+			description: ["Speedometers and Stressometers let you see, well, Guess. "]
+			icon: "create:stressometer"
+			id: "77EA29D05F6A421A"
+			rewards: [{
+				id: "0563A9F11C1C0A92"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Goes up to 11"
+			tasks: [
+				{
+					id: "1008F1F6FFA5F84D"
+					item: "create:speedometer"
+					type: "item"
+				}
+				{
+					id: "26076ACE7691B73E"
+					item: "create:stressometer"
+					type: "item"
+				}
+			]
+			title: "Primitive Telemetry"
+			x: -6.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["36A7BAE907AD42CB"]
+			description: [
+				"Here are some basic Mechanical Devices for you. "
+				""
+				"The Press will turn ingots placed beneath it on a depot into sheets."
+				""
+				"The Mixer will automatically perform shapeless crafting recipes, along with many of its own recipes, in a basin. "
+				""
+				"The Encased fan has multiple uses. When powered it can blow items as a form of locomotion. More importantly, though, is that it can be used to bulk-process items put infront of it. What action it performs depends on what is occupying the block directly infront of it."
+				""
+				"You can input items manually, or automatically using funnels (See the next quest)."
+				""
+				"Again, I remind you to use the Ponder Feature 'w', and to use JEI to explore all their potential recipes by using 'u' on the block."
+			]
+			icon: "create:mechanical_press"
+			id: "2FA1B7900B61C8DD"
+			rewards: [{
+				id: "5DA3732B3CFB8F10"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "have a little play... go on"
+			tasks: [
+				{
+					id: "3BF249E68D362160"
+					item: "create:mechanical_press"
+					type: "item"
+				}
+				{
+					id: "684AC854C3034978"
+					item: "create:mechanical_mixer"
+					type: "item"
+				}
+				{
+					id: "20A9CA6EF5B75C58"
+					item: "create:encased_fan"
+					type: "item"
+				}
+				{
+					id: "4FB90705E15C4034"
+					item: "create:basin"
+					type: "item"
+				}
+				{
+					id: "7265086A93397F59"
+					item: "create:depot"
+					type: "item"
+				}
+				{
+					id: "5F521C3EA1B4AF46"
+					item: "create:millstone"
+					type: "item"
+				}
+			]
+			title: "Beginner's Automation"
+			x: -3.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["45C33C6C0F79AE48"]
+			description: [
+				"It occurs to me that this quest will probably be tedious to complete. But fuck it. Well done for completing it. "
+				""
+				"Here we see more ways of transporting rotation around. Gear boxes are very useful. Item belts are good because they can be used to both transport rotation but also to carry items, like a factory! "
+				""
+				"I hope by now you can see that all of these blocks in create are cheap, but have very limited functionality, so you can create a lot of them and make your own multiblocks. You should be building dedicted factories!"
+			]
+			icon: "create:belt_connector"
+			id: "67456C3548A1F2E1"
+			rewards: [{
+				id: "4CED03F70DB4A8EA"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "its 3am and these quest names are the best I have"
+			tasks: [
+				{
+					count: 5L
+					id: "78160F4F36740ED8"
+					item: "create:belt_connector"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "103C9BA02D593A91"
+					item: { Count: 5, id: "create:gearbox" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "04B4729892870074"
+					item: { Count: 5, id: "create:vertical_gearbox" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "1BF75517C632D44B"
+					item: { Count: 5, id: "create:encased_chain_drive" }
+					type: "item"
+				}
+			]
+			title: "Livin La Vida Locomotion"
+			x: -2.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["2FA1B7900B61C8DD"]
+			description: ["More ways of storing and moving items. The vault is very useful!"]
+			icon: "create:item_vault"
+			id: "44E3B94831F14014"
+			rewards: [{
+				id: "3EEFDF884A0D877D"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "connective tissue"
+			tasks: [
+				{
+					count: 4L
+					id: "7692C10DD112D6D6"
+					item: "create:andesite_funnel"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "05BB0F8021E5E9CF"
+					item: "create:item_vault"
+					type: "item"
+				}
+				{
+					id: "0A2471A58C4CBF5A"
+					item: "create:chute"
+					type: "item"
+				}
+			]
+			title: "Factory Fodder"
+			x: -3.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["36A7BAE907AD42CB"]
+			description: ["You can use the skies to power your create machines if you so wish!"]
+			icon: "create:white_sail"
+			id: "605C0BF9EB7617AA"
+			rewards: [{
+				id: "542A6B4235965FD9"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Seagull-Killing Machines"
+			tasks: [
+				{
+					id: "494D7D3547FE5D43"
+					item: "create:windmill_bearing"
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "32F20906AAFC9E25"
+					item: { Count: 20, id: "create:white_sail" }
+					type: "item"
+				}
+			]
+			title: "Windmills"
+			x: -4.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["2FA1B7900B61C8DD"]
+			description: [
+				"This quest is a quick aside to illustrate a point."
+				""
+				"You'll often find that making items via Create pathways (even vanilla items) is:"
+				""
+				"A) Automatable (this has been covered)"
+				""
+				"but also"
+				""
+				"B) Much more resource efficient. "
+				""
+				"As an example, Bread! Here, you make flour by putting wheat in a mill, then make dough by either combining it with a bucket of water in a crafting table, or by mixing the flour with water using a mechanical mixer. Then smelt the dough."
+				"You have a chance of getting more than one flour per wheat, so it actually averages out at more than one bread-per-wheat (BPW). "
+				""
+				"Vanilla minecraft only offers us a measily 0.33 BPW, but with Create we're rocking up to 1.5 BPW!"
+				"That's a 4.55 times increase in our BPW efficiency!"
+				""
+				"This same logic also holds true for more important blocks that you'll need a lot more (Such as andesite alloy), where small efficiency gains create huge savings over time."
+			]
+			id: "7986DC37A6596677"
+			rewards: [{
+				id: "06585902C1BF2B30"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Just like real life!"
+			tasks: [{
+				id: "3B706A1BE664CB79"
+				item: "create:dough"
+				type: "item"
+			}]
+			title: "Realistic Bread"
+			x: -5.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["3DFB9F22DC6D3AC7"]
+			description: [
+				"You can make copper casing by right-clicking stripped wood with a copper ingot."
+				""
+				"Copper casings let you make many of the components dealing with fluids."
+			]
+			icon: "create:copper_casing"
+			id: "2536409F6E5B5D76"
+			rewards: [{
+				id: "3EC38CB63A250351"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0EFE772C29105DB8"
+					item: "create:copper_casing"
+					type: "item"
+				}
+				{
+					id: "27A341CF703BE93A"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["2536409F6E5B5D76"]
+			description: [
+				"Ok boys and girls. These are some items that let you move and store fludis!"
+				""
+				"The mechanical pump is powered by a cog (that is moving), the direction of the cog doesnt matter, but the pump direction is set using the wrench (see Engineer's Arsenal)."
+				"These pumps can connect to pipes and tanks that can store the fluid. "
+			]
+			icon: "create:fluid_pipe"
+			id: "0BFAA9C708DBA8EA"
+			rewards: [{
+				id: "19C12245CA184B87"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			size: 1.0d
+			subtitle: "oh god oh god oh god the flashbacks"
+			tasks: [
+				{
+					count: 10L
+					id: "2EA2C9A0803B74F2"
+					item: "create:fluid_pipe"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1DAE733AB8B794F1"
+					item: "create:fluid_tank"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0B584DC74C164F11"
+					item: { Count: 2, id: "create:mechanical_pump" }
+					type: "item"
+				}
+			]
+			title: "Fluid Dynamics"
+			x: -0.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["0BFAA9C708DBA8EA"]
+			description: [
+				"The drain lets you extract fluid from items (like buckets), whereas the spout lets you transfer fluids onto items (like buckets). Interestingly, the spout also works on a Tinker's casting table to make parts, so you can use Create fluid handling to recplace the Tinker's Construct one."
+				""
+				"The hose pully is an extendable/retractable hose that can suck up or deposit fluids. (Think a water/lava lake)."
+				""
+				"SIDE NOTE: Any pool >10,000 blocks is considered infinte."
+			]
+			icon: "create:spout"
+			id: "6F1644210E9E901D"
+			rewards: [{
+				id: "7E2CEC402DDCB69E"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Moist"
+			tasks: [
+				{
+					id: "32CFC5D41D8D105C"
+					item: "create:item_drain"
+					type: "item"
+				}
+				{
+					id: "2AEE555642EFFA6A"
+					item: "create:spout"
+					type: "item"
+				}
+				{
+					id: "3909646773E716B9"
+					item: "create:hose_pulley"
+					type: "item"
+				}
+			]
+			title: "More Fluid Stuff"
+			x: 1.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["0BFAA9C708DBA8EA"]
+			description: [
+				"The smart fluid pipe will only allow fluids of one type to pass through. "
+				"The Valve allows for control of fluid through a pipe."
+				""
+				"NOTE: You need brass to complete this quest. Please come back later"
+			]
+			icon: "create:copper_valve_handle"
+			id: "0BA55200631B308C"
+			rewards: [{
+				id: "2476DC1029766E7F"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "No more incontinent factories"
+			tasks: [
+				{
+					id: "4B1A66E4816E8199"
+					item: "create:fluid_valve"
+					type: "item"
+				}
+				{
+					id: "63E2B9BA5B54493B"
+					item: "create:copper_valve_handle"
+					type: "item"
+				}
+				{
+					id: "1C65DD75C5713836"
+					item: "create:smart_fluid_pipe"
+					type: "item"
+				}
+			]
+			title: "Fluid Control"
+			x: 0.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["1262823AAD49A77E"]
+			id: "0A1CE45FD20165E8"
+			rewards: [{
+				id: "3E14C485E79BC939"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Knowledge is Power"
+			tasks: [{
+				id: "16A32D2827E9B07A"
+				item: "tconstruct:encyclopedia"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -11.5d
+		}
+		{
+			dependencies: [
+				"44E3B94831F14014"
+				"67456C3548A1F2E1"
+				"0BFAA9C708DBA8EA"
+			]
+			description: [
+				"You can now start alloying metals to create brass! This is the gateway material that will allow you to unlock the next rosta of useful technologies. "
+				""
+				"However, alloying in create requires you to make a blaze burner. You will need to go to the nether to and capture a blaze in it. "
+				""
+				"Although, if you're not quite ready for that yet (pussy), a different (and actually slightly more efficient) way to make brass is by using the &lSMELTERY&r from Tinker's Construct. Please complete the Tinker's questline if you wish to go down this route. Otherwise go mine some obsidian."
+			]
+			icon: "create:brass_ingot"
+			id: "275BC5DB5D795706"
+			rewards: [{
+				id: "235779DFE99F9544"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			subtitle: "Brass, brass, brass, gotta step on the brass"
+			tasks: [{
+				id: "2DDD3602A61F7951"
+				item: "create:brass_ingot"
+				type: "item"
+			}]
+			title: "Onwards to the Brass Age!"
+			x: -2.0d
+			y: -14.5d
+		}
+		{
+			dependencies: ["1262823AAD49A77E"]
+			description: [
+				"Using the Tinker's Anvil, which is made using any alloy, you can make some proper tools. Like a Broad Axe, that chops down a tree all in one go! "
+				"Or a Hammer, that mines in a 3x3."
+			]
+			id: "6618ED2795D41282"
+			rewards: [{
+				id: "5CEE4B5568BF8D73"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "You're a tool"
+			tasks: [{
+				id: "481BA6FA0FD21F26"
+				item: {
+					Count: 1
+					id: "tconstruct:tinkers_anvil"
+					tag: {
+						texture: "create:brass_block"
+					}
+				}
+				type: "item"
+			}]
+			title: "It's Tool Time "
+			x: 2.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["1262823AAD49A77E"]
+			id: "257A17CA33E7A4F0"
+			rewards: [{
+				id: "3455B25DC777B867"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "136D0B662F3548C6"
+				item: "tconstruct:tinkers_gadgetry"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["1E5750CC2EECCA87"]
+			description: [
+				"This dictionary will provide insight into many of the new creatures found in your world. I would highly recommend you make one. It will tell you the weaknesses of many difficult mobs, or how certain mobs can be tamed!"
+				""
+				"This is mod has a suprising amount of content in it, as each mob will have some use, and can be used to give some pretty big buffs."
+			]
+			id: "533BAFCD2D1A8B9A"
+			rewards: [{
+				id: "31D1884E72BA8347"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "David Blockenborough"
+			tasks: [{
+				id: "45B441B6331C88AD"
+				item: "alexsmobs:animal_dictionary"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0BFAA9C708DBA8EA"]
+			description: ["If you encounter a flooded cave, equip yourself with these for underwater breathing!"]
+			icon: {
+				Count: 1
+				id: "create:copper_diving_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4DDF2D4017470031"
+			rewards: [{
+				id: "13D7C38DBA5C7F81"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "99% mortality rate"
+			tasks: [
+				{
+					id: "11E29BAC338AED8E"
+					item: {
+						Count: 1
+						id: "create:copper_backtank"
+						tag: {
+							Air: 900
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "47032E5FF39900FF"
+					item: {
+						Count: 1
+						id: "create:copper_diving_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "482ECD3141440FD9"
+					item: {
+						Count: 1
+						id: "create:copper_diving_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Cave Diving"
+			x: 0.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["43CA6536831DC783"]
+			description: [
+				"This guide holds powerful knowledge, written down by the ancient mage Iron. It will need something strong to bind the pages."
+				""
+				"Ironwood is the answer!"
+			]
+			id: "22E6C746DECE3F21"
+			rewards: [{
+				id: "5B7BED3395F51E9C"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 1.0d
+			subtitle: "Accio Bum"
+			tasks: [{
+				id: "6D00C12FFC04C64A"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "irons_spellbooks:iss_guide_book"
+					}
+				}
+				type: "item"
+			}]
+			title: "Mystical Insights"
+			x: -12.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7F834C75C8D0814F"]
+			description: [
+				"On your travels, you may (or may not have yet) find magic scolls scattered around that allow you to cast spells. These are a one-time-use. However, if you want to reuse these spells, and boost your mana to cast them, then you will need to start your journey into spellcraft."
+				""
+				"Ironwood, made from the living roots of the Twilight Forest, is the perfect material to construct an inscription table. This table will allow you to combine scrolls into books, and reuse them. Starting you on your quest to become a true mage!"
+			]
+			icon: "irons_spellbooks:inscription_table"
+			id: "43CA6536831DC783"
+			rewards: [{
+				id: "6ED7635FDC3B354E"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 2.0d
+			subtitle: "Please ensure an ergonomic environment"
+			tasks: [
+				{
+					id: "49B29389FAD06848"
+					item: "irons_spellbooks:inscription_table"
+					type: "item"
+				}
+				{
+					id: "5D21F89222C6B5D4"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:scroll"
+						tag: {
+							ISB_Spells: {
+								data: [{
+									id: "irons_spellbooks:firecracker"
+									index: 0
+									level: 1
+									locked: 1b
+								}]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 0b
+							}
+						}
+					}
+					match_nbt: false
+					title: "Any Scroll"
+					type: "item"
+				}
+			]
+			title: "Work Desk"
+			x: -12.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["43CA6536831DC783"]
+			description: [
+				"This is the beginner's journal, that will allow you to hold on to a few spells."
+				""
+				"Put it in an inscription table and put scrolls in it to use them multiple times. "
+				""
+				"Equip the spellbook by putting it in the spelltome trinket slot."
+				""
+				"Cast spells with V."
+				""
+				"Select spells by holding R to open your spell wheel."
+			]
+			id: "22C05FACF41F19CE"
+			rewards: [{
+				id: "7DC2DEB2F2B56E3F"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Imagine being the kid in the carriage after Harry on the Hogwarts train, like, he bought ALL the sweets. What a twat."
+			tasks: [{
+				id: "2509B1286A44C152"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:copper_spell_book"
+					tag: {
+						ISB_Spells: {
+							data: [ ]
+							maxSpells: 5
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				type: "item"
+			}]
+			title: "1st Year Workbook"
+			x: -13.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["43CA6536831DC783"]
+			description: ["When held in either hand, staffs provide boosts to spell power and mana regen. They just make you a little bit more powerful. More staffs will become available to you in the Brass Age."]
+			id: "1F778F66606442F8"
+			rewards: [{
+				id: "3A7003EF563108F0"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "You wouldn't part an old man from his walking stick?"
+			tasks: [{
+				id: "0EC0DAB55FDEE4A3"
+				item: "irons_spellbooks:graybeard_staff"
+				type: "item"
+			}]
+			x: -14.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["22C05FACF41F19CE"]
+			id: "1DBFBAB2E7730876"
+			rewards: [{
+				id: "35E845B54C9A36DC"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Where 3 children sneak into the opposite gender's bathroom and one becomes a furry. JK was ahead of her time, very proud of her."
+			tasks: [{
+				id: "17C036849B86C836"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:iron_spell_book"
+					tag: {
+						ISB_Spells: {
+							data: [ ]
+							maxSpells: 6
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				type: "item"
+			}]
+			title: "2nd Year Workbook"
+			x: -15.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["43CA6536831DC783"]
+			description: ["Wizard Clothes have buffs such as giving you more maximum Mana. Letting you cast more (and more complex) spells!"]
+			icon: {
+				Count: 1
+				id: "irons_spellbooks:wandering_magician_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "60728EB6B8874480"
+			rewards: [{
+				id: "0D987430FE3B5A22"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "If the above pun makes you suicidal I understand"
+			tasks: [
+				{
+					id: "56F0888FD41B72DF"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:wandering_magician_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5F7A49A8D48AD2CF"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:wandering_magician_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "49A2CD71B9A4831F"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:wandering_magician_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "57CB480EAC53CAF0"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:wandering_magician_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Warlockin' Good"
+			x: -13.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["70C515AF69B14169"]
+			dependency_requirement: "one_completed"
+			description: [
+				""
+				""
+				"Liveroot is found in the root systems of the mega-trees of the twilight forest. "
+				""
+				"I urge you to go there. To start both your journey in exploring this magical realm, but also to start your journey into the art of spellcraft."
+				""
+				"There is a way to make your own liveroot. But you'll need some Rich Soil I think (see the quest Farms on Roids)"
+			]
+			id: "7F834C75C8D0814F"
+			rewards: [{
+				id: "284ECE5FFE80CEBD"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 2.0d
+			subtitle: "I am LiveGroot"
+			tasks: [{
+				id: "76309F161C2464F0"
+				item: "twilightforest:liveroot"
+				type: "item"
+			}]
+			title: "Mystical Materials"
+			x: -9.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["60728EB6B8874480"]
+			description: [
+				"Arcane Cloth can be used to make more advanced wizard robes. There are sets of robes (armour) that correspond to each of the magic schools (refer to your wizard guidebook) and will proivde buffs to each spell cast of that type. "
+				""
+				"You can go for a full fire outfit, and get massive boost to fire spells, or mix and match to get a little boost to all types. Up to you."
+			]
+			id: "4428F3670B06B35E"
+			rewards: [{
+				id: "2914FF4CC54012C2"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "219DED1F228A7496"
+				item: "irons_spellbooks:magic_cloth"
+				type: "item"
+			}]
+			title: "Wizard Drip"
+			x: -15.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1DBFBAB2E7730876"]
+			id: "2BEE2578AD232A82"
+			rewards: [{
+				id: "227465BD3C4CC2A3"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "If Sirius was innocent then why did he do literally everything in his power to make himself look like a complete psychopath?"
+			tasks: [{
+				id: "723222539929B9CB"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:gold_spell_book"
+					tag: {
+						ISB_Spells: {
+							data: [ ]
+							maxSpells: 8
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				type: "item"
+			}]
+			title: "3rd Year Workbook"
+			x: -16.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2BEE2578AD232A82"]
+			description: ["Higher tier books can be found in the Brass Age"]
+			id: "3C5885FB051D9E5A"
+			rewards: [{
+				id: "5B3FC68D0BDCE22E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "The film where Harry successfully eliminates his sexual competition"
+			tasks: [{
+				id: "477C92F676D0275C"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:diamond_spell_book"
+					tag: {
+						ISB_Spells: {
+							data: [ ]
+							maxSpells: 10
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+				}
+				type: "item"
+			}]
+			title: "4th Year workbook"
+			x: -18.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5101BA1AD1D184B6"]
+			description: [
+				"Throw a diamond into a 2x2 pool of water, surrounded by flowers, to enter the magical realm of the twilight forest. Who knows what awaits you..."
+				""
+				"You may find more than just a new dimension. The magical materials here hold many secrets..."
+				""
+				"This way lies your path to MAGIC"
+			]
+			icon: "twilightforest:twilight_portal_miniature_structure"
+			id: "70C515AF69B14169"
+			rewards: [{
+				id: "7DB54AA4D536B8D4"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "circle"
+			size: 2.0d
+			subtitle: "Oh a quest to get diamonds... how original"
+			tasks: [{
+				id: "542A4C6C24E5577A"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			title: "The Twilight Zone"
+			x: -7.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["70C515AF69B14169"]
+			description: [
+				"The first twilight boss. Look for it in it's maze. Naga scales have some uses! I would recommend making some armour."
+				""
+				"Different parts of the Twilight Forest are locked off to you until you kill the right bosses. So they must be done in order. "
+			]
+			icon: "twilightforest:naga_trophy"
+			id: "139A01E293D20E65"
+			rewards: [{
+				id: "4BD710F460E3B466"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 2.0d
+			subtitle: "Why did have to be snakes..."
+			tasks: [
+				{
+					id: "2B79D1D6F33C9968"
+					item: "twilightforest:naga_trophy"
+					type: "item"
+				}
+				{
+					id: "5A183E07B26179E4"
+					item: "twilightforest:naga_scale"
+					type: "item"
+				}
+			]
+			title: "Defeat the Naga"
+			x: -9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["139A01E293D20E65"]
+			description: ["The Lich King can be found at the top of his Great Tower. When you vanquish him, there is a chance he will drop one of a few staffs that have some fun powers. You can also destroy the trophy to try and get more."]
+			icon: "twilightforest:lich_trophy"
+			id: "431076962D586B77"
+			rewards: [{
+				id: "21871AC3F82301D8"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 2.0d
+			subtitle: "Just a lonely Wizard"
+			tasks: [
+				{
+					id: "6A9FD77CC75CDAA0"
+					item: "twilightforest:lich_trophy"
+					type: "item"
+				}
+				{
+					id: "08C89C87C9E12E9E"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			title: "Defeat the Lich"
+			x: -11.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["431076962D586B77"]
+			description: ["Finding the Minoshroom will be almost as labyrinthine as navigating this quest tree. The labyrinth entrance can be found in the Twilight Swamp."]
+			id: "3EDC0E2ECD357BB6"
+			rewards: [{
+				id: "29D4ED3B2B682349"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 1.0d
+			subtitle: "Psilocybe Theseus"
+			tasks: [{
+				id: "3C643BA1E7091D20"
+				item: "twilightforest:minoshroom_trophy"
+				type: "item"
+			}]
+			title: "Defeat the Minoshroom"
+			x: -13.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["70C515AF69B14169"]
+			description: [
+				"You need to eat even here! "
+				"Here is a handy guide to get your culinary skills up to par with the locals"
+			]
+			id: "4CAA477602CC365F"
+			rewards: [{
+				id: "272A4A6E2D453B95"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Perpetual Supper Time"
+			tasks: [{
+				id: "6DF8247C023F7018"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "twilightdelight:twilight_guide"
+					}
+				}
+				type: "item"
+			}]
+			title: "Evening Meal"
+			x: -10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["431076962D586B77"]
+			description: ["Upon defeating the Lich King, the Forever-Blizzard of the Snowy Foest will finally end. Now the Yeti-Cave can be explored and the Yeti defeated."]
+			id: "099F9C04AEF16CE4"
+			rewards: [{
+				id: "15D9636F554E809E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 1.0d
+			subtitle: "I bet he has a podcast in the Yetosphere"
+			tasks: [{
+				id: "1A2E6CE139BF6F31"
+				item: "twilightforest:alpha_yeti_trophy"
+				type: "item"
+			}]
+			title: "Defeat the Alpha Yeti"
+			x: -13.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["431076962D586B77"]
+			description: ["Defeating the Lich King means you can now go into the dark forest unblinded, and defeat the Phantom Knight. "]
+			id: "3E4A629D6E9369DB"
+			rewards: [{
+				id: "368B082410195BFC"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 1.0d
+			subtitle: "I'll be honest I've never gotten this far in the mod. I'll be trying my best alongside you"
+			tasks: [{
+				id: "3EA1B7A1F918F717"
+				item: "twilightforest:knight_phantom_trophy"
+				type: "item"
+			}]
+			title: "Defeat the Knight Phantom"
+			x: -11.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["3E4A629D6E9369DB"]
+			description: ["Upon defeating the Phantom Knight, you can now find the Dark Tower at the center of the dark forest, and inside find the Ur-Ghast. "]
+			id: "702B01DB5A3DEE57"
+			rewards: [{
+				id: "25E8DE80A64FEAC9"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "Insert-Hentai-Joke-Here"
+			tasks: [{
+				id: "3749E529110C979C"
+				item: "twilightforest:ur_ghast_trophy"
+				type: "item"
+			}]
+			title: "Defeat the Ur-Ghast"
+			x: -12.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["3EDC0E2ECD357BB6"]
+			description: [
+				"If you consume the Meef Stroganoff dropped by the Minoshroom then you will be able to enter the Fire Swamp, where the Hydra lives, without catching fire."
+				""
+				"The blood of the Hydra is highly prized!"
+			]
+			id: "04E43C0F6EC1B3D1"
+			rewards: [{
+				id: "6FB63A2CC64EB880"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "A Truly Herculean Task"
+			tasks: [{
+				id: "06383AB216E1F459"
+				item: "twilightforest:hydra_trophy"
+				type: "item"
+			}]
+			title: "Defeat the Hydra"
+			x: -14.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["099F9C04AEF16CE4"]
+			description: ["Defeating the Alpha Yeti will stop the ice storm from raging atop the Glacier. Now the snow queen can be found and defeated inside the Aurora Palace."]
+			id: "391BA813EA23436F"
+			rewards: [{
+				id: "262B7EEA9A27E1BA"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "I'm pretty sure there is some Adventure Time reference I can make here. Or is Regualr Show? I dont know the difference"
+			tasks: [{
+				id: "67F5AD09A17FA2FB"
+				item: "twilightforest:snow_queen_trophy"
+				type: "item"
+			}]
+			x: -14.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["2FA1B7900B61C8DD"]
+			description: [
+				"Contraptions are entities that you make out of blocks by sticking them together using superglue. I cannot overstate how powerful this system is, so many farms can be made this way. You can even make a working tunnel bore...."
+				""
+				"I would look up some tutorials on some fun contraptions you can make."
+			]
+			icon: {
+				Count: 1
+				id: "create:super_glue"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "153A2EA06105E2C9"
+			rewards: [{
+				id: "37743FBFF17EA2AF"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [
+				{
+					id: "4AC20F9A3B757715"
+					item: "create:mechanical_harvester"
+					type: "item"
+				}
+				{
+					id: "4491D552B73F7368"
+					item: "create:mechanical_drill"
+					type: "item"
+				}
+				{
+					id: "4098D28E1CFE2FC5"
+					item: {
+						Count: 1
+						id: "create:super_glue"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Contraptions"
+			x: -4.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["5101BA1AD1D184B6"]
+			description: [
+				"There are new dangers in this strange new world."
+				""
+				"This is a more dangerous world than you are used to, but that's only because you will not be used to the new foes that you will come up against. "
+				""
+				"Take the right precautions, learn their behaviours, and these new mobs will be no more difficult then the slowest zombie!"
+				""
+				"&o&4You Must Beware the Spirit of the Nightmare Stalker&r&r"
+			]
+			icon: "born_in_chaos_v1:shattered_skull"
+			id: "06910E7728D6C0D1"
+			rewards: [{
+				id: "654433F2F1225D63"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 2.0d
+			subtitle: "Boo!"
+			tasks: [{
+				id: "0A35E1EB5755BB2A"
+				title: "What's that going bump in the night??"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["06910E7728D6C0D1"]
+			description: [
+				"The Born in Chaos mod has added a large variety of new mobs (and mob varients) to the game. Lesser ones will not be covered and I leave you to discover. "
+				""
+				"But ones that pose slightly bigger theats will be covered here."
+				""
+				"There is no in-game guide for this mod, so I've done a rudimentary job here. The quests beyond this point will just be a barebones overview of the mobs you can find. Useful for a quick reference if you come across one in the wild!"
+			]
+			icon: {
+				Count: 1
+				id: "born_in_chaos_v1:dark_metal_armor_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3A11FF614B2C0C6C"
+			rewards: [{
+				id: "22C267512AC1B807"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "5D1325C871C4C413"
+				title: "Born in Chaos"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3A11FF614B2C0C6C"]
+			icon: "born_in_chaos_v1:ethereal_spirit"
+			id: "2E5457D38E45EAAF"
+			rewards: [{
+				id: "57601E8003C960F2"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "121EE0D088693AF7"
+				title: "Spirits"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3A11FF614B2C0C6C"]
+			icon: "minecraft:rotten_flesh"
+			id: "65022AFB57BAB1CC"
+			rewards: [{
+				id: "30CA8CE01580A3A8"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "56EFD313176E4914"
+				title: "Undead"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["65022AFB57BAB1CC"]
+			description: [
+				"The Swarmer Zombie can summon Corpse Flies if you attack it."
+				""
+				"Upon death, it will explode into a swarm of Corpse Flies, Maggots, and Gad Flies."
+			]
+			icon: "born_in_chaos_v1:corpse_maggot"
+			id: "2EF5DD92BC20D2CE"
+			rewards: [{
+				id: "44E8E189D5D46181"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Right 5 Alive"
+			tasks: [{
+				id: "1A53E945147934CC"
+				title: "the Swarmer Zombie"
+				type: "checkmark"
+			}]
+			title: "The Swarmer Zombie"
+			x: 6.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["65022AFB57BAB1CC"]
+			description: [
+				"The Zombie Bruiser is a powerful zombie, with lots of health. It is slower than your average mob, but wehen it hits you will give a stun effect."
+				""
+				"This effect will prevent you from moving and reduce your melee damage."
+			]
+			icon: {
+				Count: 1
+				id: "born_in_chaos_v1:shell_mace"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5EEA1C7550A84840"
+			rewards: [{
+				id: "72E988E9E3098E3D"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Bouncer to the Undead Club"
+			tasks: [{
+				id: "1A1CACEFAC3ECCAA"
+				title: "The Zombie Bruiser"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["65022AFB57BAB1CC"]
+			description: [
+				"The skeleton thrasher is a very powerful skeleton."
+				""
+				"It can block melee attacks. It get past this, set it on fire or attack it with an axe."
+				""
+				"Its attacks do a lot of damage and can stun you."
+			]
+			icon: "cataclysm:koboleton_bone"
+			id: "74EDBB05EE61A022"
+			rewards: [{
+				id: "1134A11E37CEAC13"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "099DCE1CE64CC899"
+				title: "skeleton thrasher"
+				type: "checkmark"
+			}]
+			title: "Skeleton Thrasher"
+			x: 7.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["65022AFB57BAB1CC"]
+			description: [
+				"The bonescaller can do ranged magic attacks using its staff."
+				""
+				"It can also summon baby skeletons to aid it in its fight."
+				"You can stop it doing this by setting it on fire"
+				"(or using a potion of magical depletion on it)"
+			]
+			icon: {
+				Count: 1
+				id: "born_in_chaos_v1:staff_of_magic_arrows"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "246D0F1ECEC6E96C"
+			rewards: [{
+				id: "5676224304330A65"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "229C3222E58A8312"
+				title: "The Bonescaller"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["65022AFB57BAB1CC"]
+			description: [
+				"This is a very dangerous enemy."
+				"It had strong armour and high movement speed."
+				"It is &limmune&r to arrows."
+				"Its attacks have a chance to summon spirits to aid it in its fight"
+			]
+			icon: {
+				Count: 1
+				id: "born_in_chaos_v1:dark_metal_armor_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6352F3D78143E90E"
+			rewards: [{
+				id: "06EAD4B2E6E1F32F"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "5A67010D1B35AADA"
+				title: "The Fallen Chaos Knight"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2E5457D38E45EAAF"]
+			description: [
+				"The pumpkin spirit is a defensive golem that attacks mobs for you! Place two dark oak logs, a hay bale, and pumpkin in a totem and right click with an Etheral Spirit."
+				""
+				"However, do not set it on fire, upon conact with fire it turns into a seared spirit."
+				"The seared spirit is hostile and is damaged by water."
+			]
+			icon: "minecraft:carved_pumpkin"
+			id: "4EF7DA5B5DC97A5C"
+			rewards: [{
+				id: "79F29C480F2EAD7F"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [
+				{
+					id: "3119A2D0B7C539FE"
+					item: "minecraft:carved_pumpkin"
+					type: "item"
+				}
+				{
+					id: "4392A70995A32B42"
+					item: "minecraft:hay_block"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0A03A23A3CB8376C"
+					item: { Count: 2, id: "minecraft:dark_oak_log" }
+					type: "item"
+				}
+				{
+					id: "63E5C3BB007421AA"
+					item: "born_in_chaos_v1:ethereal_spirit"
+					type: "item"
+				}
+			]
+			title: "Pumpkin spirit"
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4EF7DA5B5DC97A5C"]
+			description: ["If you right-click a Seared Spirit with Transmuting Elixer, it will turn back into a defensive golem, now known as an Infernal Spirit. But this time MUCH more powerful! "]
+			id: "21964B78AD358FCF"
+			rewards: [{
+				id: "50DF1E0316841F13"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "7F21B1D2B6D3D48B"
+				item: "born_in_chaos_v1:transmuting_elixir"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2E5457D38E45EAAF"]
+			description: [
+				"Oh boy."
+				""
+				"The Nightmare Stalker."
+				""
+				"It can appear from the third night onwards..."
+				""
+				"It is extremely powerful, and when it appears, a message will appear in your chat."
+				"It is invisible while it stalks you... only its glowing eyes are visible."
+				""
+				"When it attacks you, you be blinded and withered, and will have the gaze of terror effect. This will stop you using some magic items."
+				""
+				"The Stalker will become stronger the longer you survive."
+				""
+				"Nightmare claws are very valuable! They can make some OP weapons or OP potions"
+			]
+			id: "0905EF1F8DB39745"
+			rewards: [{
+				id: "5E26ADB8C27D9293"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.0d
+			subtitle: "help"
+			tasks: [{
+				id: "7DB75EAE0339D4CC"
+				item: "born_in_chaos_v1:nightmare_claw"
+				type: "item"
+			}]
+			title: "The Nightmare Stalker"
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2E5457D38E45EAAF"]
+			description: [
+				"The missionary is a miniboss that can spawn after the 10th night of the game. "
+				""
+				"He can do ranged attacks and will be a tough fight. You can weaken him by using a magical depleation potion"
+			]
+			icon: {
+				Count: 1
+				id: "born_in_chaos_v1:missionary_hat_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5E4D7FE20C8BDA9C"
+			rewards: [{
+				id: "2134E0B310907C65"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			size: 1.0d
+			subtitle: "no doggy today"
+			tasks: [{
+				id: "3BDEE4AB7A178B5A"
+				title: "The Missionary"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["303815F5587E8089"]
+			description: ["You can smoke Rotten Flesh to make Smoked Flesh, making this inedible item somewhat more palatable"]
+			id: "408A5A9282F71ABE"
+			rewards: [{
+				id: "698AA19658379BC6"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Hold your nose"
+			tasks: [{
+				id: "3D14F39D9DFD9EBF"
+				item: "born_in_chaos_v1:smoked_flesh"
+				type: "item"
+			}]
+			title: "Not-So-Rotten Flesh"
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1E5750CC2EECCA87"]
+			description: [
+				"Quiver can store a volume of arrows for easy access. To add arrows, left-click on the arrows in your inventory and right-click on the quiver to add them. "
+				""
+				"It can be added to your &lbelt&r corio slot, so won't take up any inventory space when in use."
+				""
+				"The Quiver cannot be made, but instead is rarely dropped by skeletons, or found in loot chests."
+			]
+			id: "536192D7947AFCD8"
+			rewards: [{
+				id: "495C9FD3FC7EF9A2"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Scared?"
+			tasks: [{
+				id: "2F8A8C502C0FCE5E"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							Items: [ ]
+							SelectedSlot: 0
+							Size: 6
+						}
+					}
+					id: "supplementaries:quiver"
+				}
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6EEDF3CB0DA7B0AD"]
+			description: [
+				"Shoot a rope arrow on a ceiling and rope will be deployed beneath it."
+				""
+				"You will need to supply it with rope, though."
+			]
+			id: "52EBA27F69EE4A7D"
+			rewards: [{
+				id: "0FBC95888388ECA9"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "69441C4E6F883493"
+				item: {
+					Count: 1
+					id: "supplementaries:rope_arrow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -9.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1E5750CC2EECCA87"]
+			description: [
+				"Waystones are magical monoliths scattered around the overworld, left behind by an magically advanced, ancient civilization."
+				""
+				"These powerful artifacts will let you transport yourself between them, once acitvated, at the cost of some experience. "
+				""
+				"These items are precious, as in this modpack, they cannot be crafted. "
+				""
+				"You can mine ones you find on your travels and use them for your own purpose."
+			]
+			icon: "waystones:waystone"
+			id: "2C1DCEC457B1C82D"
+			rewards: [{
+				id: "701EA1BE008E0ECF"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "197A42532E072661"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "waystones:waystones"
+					}
+				}
+				type: "item"
+			}]
+			title: "Waystones"
+			x: -5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["72DE6009BA4C2AB0"]
+			description: ["Campfires now provide the comfort effect, and will allow for easier health regen when nearby."]
+			id: "6BE8168C0EC54D97"
+			rewards: [{
+				id: "57D5CCD784BE52C6"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "S'more better"
+			tasks: [{
+				id: "413CAED778E7C2F0"
+				item: "minecraft:campfire"
+				type: "item"
+			}]
+			title: "Comforting"
+			x: -8.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["04E43C0F6EC1B3D1"]
+			description: ["Hydra Chops apparently have the highest food diversity score in the entire game. Go Figure."]
+			id: "1D0B0FDA5EC8B4C7"
+			rewards: [{
+				id: "60FF3BDE379E1436"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "54252F6F48BDEFC7"
+				item: "twilightforest:hydra_chop"
+				type: "item"
+			}]
+			title: "Hydra Chop"
+			x: -16.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["5D590F33953FAE19"]
+			description: ["The basket has the same inventory size as a chest, but has one open face that will import items automatically from that side; allowing items to be thrown in. This face can be on the top or side."]
+			id: "203C8B18079CB83D"
+			rewards: [{
+				id: "4733C1F614A0702D"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Ancient Memes"
+			tasks: [{
+				id: "7ADEF86E6F29E8A5"
+				item: "farmersdelight:basket"
+				type: "item"
+			}]
+			title: "Going Straight in MY Basket"
+			x: 3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6EEDF3CB0DA7B0AD"]
+			description: ["The Safety Net will stop fall damage if you land on it."]
+			id: "51921DF06CE11556"
+			rewards: [{
+				id: "57B9BB89D87D3F2A"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "For Amature Acrobatics"
+			tasks: [{
+				id: "7838D0C99F081B97"
+				item: "farmersdelight:safety_net"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5101BA1AD1D184B6"]
+			description: [
+				"This new material will unlock your tech journey."
+				""
+				"It is made from Andesite and either Iron or Zinc"
+			]
+			id: "28472495EF60D96F"
+			rewards: [{
+				id: "7B7E1E6AF5C3D63E"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				id: "1BCDD5DE8BD0EFBA"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			title: "Tech!"
+			x: -2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["43CA6536831DC783"]
+			description: [
+				"The Ars Ecclesia focuses less on spells and spellbooks and looks more into communing with gods and devils, and creating magical items for your use in good or ill...."
+				""
+				"Cleric Villagers have useful knowledge to impart if you give them this book. But so do Witches..."
+			]
+			id: "26CEFCBE3685F9C5"
+			rewards: [{
+				id: "42CC85A8DF991991"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "The word of god"
+			tasks: [{
+				id: "01231B169F923993"
+				item: "eidolon:codex"
+				type: "item"
+			}]
+			title: "Theological Insights"
+			x: -12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["26CEFCBE3685F9C5"]
+			description: [
+				"Pewter allow can be made using a blend. "
+				""
+				"It can also be made in the Tinker's Smeltery."
+			]
+			id: "19C0D628673748A4"
+			rewards: [{
+				id: "6A7E325B1736A34F"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			subtitle: "Pew Pew"
+			tasks: [{
+				id: "24020DA9DE2F4B0D"
+				item: "eidolon:pewter_ingot"
+				type: "item"
+			}]
+			title: "Pewter"
+			x: -13.0d
+			y: 4.0d
+		}
+	]
+	title: "Humble Beginnings"
+}

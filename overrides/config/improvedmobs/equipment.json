@@ -1,0 +1,1216 @@
+{
+  "__comment": [
+    "Mobs will be able to equip items declared here",
+    "The first number is the weight while the second number is the quality",
+    "Weight is the weight of an item. Higher weight means that the item is more likely to get choosen",
+    "Quality is a modifier applied to the weight. The final weight used is weight + quality * current difficulty"
+  ],
+  "MAINHAND": {
+    "aether:candy_cane_sword": [
+      11497,
+      0.0081
+    ],
+    "aether:flaming_sword": [
+      10635,
+      1.0088911
+    ],
+    "aether:gravitite_axe": [
+      8773,
+      5.022479
+    ],
+    "aether:gravitite_sword": [
+      8835,
+      4.889481
+    ],
+    "aether:hammer_of_kingbdogz": [
+      11088,
+      0.049
+    ],
+    "aether:holy_sword": [
+      10635,
+      1.0088911
+    ],
+    "aether:holystone_axe": [
+      11204,
+      0.0374
+    ],
+    "aether:holystone_sword": [
+      11312,
+      0.026599998
+    ],
+    "aether:lightning_sword": [
+      10635,
+      1.0088911
+    ],
+    "aether:phoenix_bow": [
+      9010,
+      4.508568
+    ],
+    "aether:pig_slayer": [
+      11173,
+      0.040499996
+    ],
+    "aether:skyroot_axe": [
+      11388,
+      0.019
+    ],
+    "aether:skyroot_sword": [
+      11451,
+      0.0127
+    ],
+    "aether:valkyrie_axe": [
+      8773,
+      5.022479
+    ],
+    "aether:valkyrie_lance": [
+      8835,
+      4.889481
+    ],
+    "aether:vampire_blade": [
+      8036,
+      6.5723376
+    ],
+    "aether:zanite_axe": [
+      11001,
+      0.51635593
+    ],
+    "aether:zanite_sword": [
+      11088,
+      0.049
+    ],
+    "aetherdelight:gravitite_knife": [
+      8890,
+      4.770769
+    ],
+    "aetherdelight:holystone_knife": [
+      11346,
+      0.0232
+    ],
+    "aetherdelight:skyjade_knife": [
+      11303,
+      0.0275
+    ],
+    "aetherdelight:stratus_knife": [
+      8073,
+      6.4951706
+    ],
+    "aetherdelight:veridium_knife": [
+      10289,
+      1.4534681
+    ],
+    "aetherdelight:zanite_knife": [
+      11133,
+      0.044499997
+    ],
+    "alexsmobs:skelewag_sword": [
+      10812,
+      0.7804518
+    ],
+    "alexsmobs:tendon_whip": [
+      11109,
+      0.0469
+    ],
+    "cataclysm:athame": [
+      11109,
+      0.0469
+    ],
+    "cataclysm:black_steel_axe": [
+      10151,
+      1.6320775
+    ],
+    "cataclysm:black_steel_sword": [
+      10238,
+      1.5193686
+    ],
+    "cataclysm:final_fractal": [
+      16,
+      23.563541
+    ],
+    "cataclysm:khopesh": [
+      10259,
+      1.4922183
+    ],
+    "cataclysm:zweiender": [
+      16,
+      23.563541
+    ],
+    "create:cardboard_sword": [
+      11513,
+      0.0064999997
+    ],
+    "create_sa:blazing_axe": [
+      10678,
+      0.95369714
+    ],
+    "create_sa:blazing_cleaver": [
+      10736,
+      0.8790464
+    ],
+    "create_sa:brass_axe": [
+      10661,
+      0.9755281
+    ],
+    "create_sa:brass_sword": [
+      10769,
+      0.8363856
+    ],
+    "create_sa:copper_axe": [
+      11266,
+      0.031199997
+    ],
+    "create_sa:copper_sword": [
+      11329,
+      0.024899999
+    ],
+    "create_sa:experience_axe": [
+      11029,
+      0.46648473
+    ],
+    "create_sa:experience_sword": [
+      11065,
+      0.36782715
+    ],
+    "create_sa:rose_quartz_axe": [
+      8632,
+      5.322494
+    ],
+    "create_sa:rose_quartz_sword": [
+      8665,
+      5.2525306
+    ],
+    "create_sa:zinc_axe": [
+      11001,
+      0.51635593
+    ],
+    "create_sa:zinc_sword": [
+      11126,
+      0.045199998
+    ],
+    "mekanism:electric_bow": [
+      9778,
+      2.1195521
+    ],
+    "minecraft:bow": [
+      9010,
+      4.508568
+    ],
+    "minecraft:crossbow": [
+      9304,
+      3.826627
+    ],
+    "minecraft:diamond_axe": [
+      8773,
+      5.022479
+    ],
+    "minecraft:diamond_sword": [
+      8835,
+      4.889481
+    ],
+    "minecraft:enchanted_book": [
+      9978,
+      1.8573177
+    ],
+    "minecraft:golden_axe": [
+      11434,
+      0.014399999
+    ],
+    "minecraft:golden_sword": [
+      11497,
+      0.0081
+    ],
+    "minecraft:iron_axe": [
+      11001,
+      0.51635593
+    ],
+    "minecraft:iron_sword": [
+      11088,
+      0.049
+    ],
+    "minecraft:lingering_potion{Potion:\"minecraft:harming\"}": [
+      10078,
+      1.7269388
+    ],
+    "minecraft:netherite_axe": [
+      7937,
+      6.778693
+    ],
+    "minecraft:netherite_sword": [
+      8007,
+      6.632802
+    ],
+    "minecraft:snowball": [
+      11028,
+      0.46844563
+    ],
+    "minecraft:splash_potion{Potion:\"minecraft:harming\"}": [
+      10078,
+      1.7269388
+    ],
+    "minecraft:stone_axe": [
+      11204,
+      0.0374
+    ],
+    "minecraft:stone_sword": [
+      11312,
+      0.026599998
+    ],
+    "minecraft:tnt": [
+      9878,
+      1.9881918
+    ],
+    "minecraft:trident": [
+      9078,
+      4.357304
+    ],
+    "minecraft:wooden_axe": [
+      11388,
+      0.019
+    ],
+    "minecraft:wooden_sword": [
+      11451,
+      0.0127
+    ],
+    "nethersdelight:diamond_machete": [
+      8860,
+      4.8356147
+    ],
+    "nethersdelight:golden_machete": [
+      11510,
+      0.0068
+    ],
+    "nethersdelight:iron_machete": [
+      11109,
+      0.0469
+    ],
+    "nethersdelight:netherite_machete": [
+      8036,
+      6.5723376
+    ],
+    "tfmg:aluminum_axe": [
+      11052,
+      0.4136078
+    ],
+    "tfmg:aluminum_sword": [
+      11139,
+      0.043899998
+    ],
+    "tfmg:lead_axe": [
+      11420,
+      0.0158
+    ],
+    "tfmg:lead_sword": [
+      11489,
+      0.0089
+    ],
+    "tfmg:lit_lithium_blade": [
+      9759,
+      2.1445646
+    ],
+    "tfmg:lithium_blade": [
+      9788,
+      2.1063945
+    ],
+    "tfmg:steel_axe": [
+      9689,
+      2.236861
+    ],
+    "tfmg:steel_sword": [
+      9788,
+      2.1063945
+    ],
+    "twilightdelight:teardrop_sword": [
+      8815,
+      4.9324703
+    ],
+    "twilightforest:diamond_minotaur_axe": [
+      8736,
+      5.1015
+    ],
+    "twilightforest:ender_bow": [
+      9010,
+      4.508568
+    ],
+    "twilightforest:fiery_sword": [
+      9719,
+      2.1972775
+    ],
+    "twilightforest:giant_sword": [
+      9602,
+      2.3518867
+    ],
+    "twilightforest:glass_sword": [
+      10539,
+      1.1319785
+    ],
+    "twilightforest:gold_minotaur_axe": [
+      11434,
+      0.014399999
+    ],
+    "twilightforest:ice_bow": [
+      9010,
+      4.508568
+    ],
+    "twilightforest:ice_sword": [
+      11420,
+      0.0158
+    ],
+    "twilightforest:ironwood_axe": [
+      10556,
+      1.1101819
+    ],
+    "twilightforest:ironwood_sword": [
+      10643,
+      0.9986282
+    ],
+    "twilightforest:knightmetal_axe": [
+      10519,
+      1.1576267
+    ],
+    "twilightforest:knightmetal_sword": [
+      10618,
+      1.030694
+    ],
+    "twilightforest:seeker_bow": [
+      9010,
+      4.508568
+    ],
+    "twilightforest:steeleaf_axe": [
+      11167,
+      0.0411
+    ],
+    "twilightforest:steeleaf_sword": [
+      11266,
+      0.031199997
+    ],
+    "twilightforest:triple_bow": [
+      9010,
+      4.508568
+    ],
+    "undergarden:cloggrum_axe": [
+      10940,
+      0.6081686
+    ],
+    "undergarden:cloggrum_battleaxe": [
+      9890,
+      1.9724612
+    ],
+    "undergarden:cloggrum_sword": [
+      11002,
+      0.51470804
+    ],
+    "undergarden:forgotten_axe": [
+      8237,
+      6.152712
+    ],
+    "undergarden:forgotten_battleaxe": [
+      1781,
+      19.766527
+    ],
+    "undergarden:forgotten_sword": [
+      8299,
+      6.0230126
+    ],
+    "undergarden:froststeel_axe": [
+      10449,
+      1.2474661
+    ],
+    "undergarden:froststeel_sword": [
+      10536,
+      1.1358255
+    ],
+    "undergarden:utherium_axe": [
+      9234,
+      3.9977505
+    ],
+    "undergarden:utherium_sword": [
+      9300,
+      3.8366594
+    ]
+  },
+  "OFFHAND": {
+    "cataclysm:azure_sea_shield": [
+      1295,
+      2.0906117
+    ],
+    "cataclysm:black_steel_targe": [
+      643,
+      4.1986494
+    ],
+    "minecraft:ender_pearl": [
+      1973,
+      1.2102311
+    ],
+    "minecraft:flint_and_steel": [
+      1945,
+      1.2461817
+    ],
+    "minecraft:lava_bucket": [
+      1573,
+      1.7269388
+    ],
+    "minecraft:shield": [
+      1651,
+      1.6255897
+    ],
+    "twilightforest:knightmetal_shield": [
+      275,
+      5.0075016
+    ],
+    "undergarden:cloggrum_shield": [
+      979,
+      3.2997048
+    ]
+  },
+  "FEET": {
+    "aether:gravitite_boots": [
+      3006,
+      2.231581
+    ],
+    "aether:neptune_boots": [
+      3836,
+      1.1524966
+    ],
+    "aether:obsidian_boots": [
+      2944,
+      2.3135066
+    ],
+    "aether:phoenix_boots": [
+      3006,
+      2.231581
+    ],
+    "aether:sentry_boots": [
+      3841,
+      1.1460843
+    ],
+    "aether:valkyrie_boots": [
+      3006,
+      2.231581
+    ],
+    "aether:zanite_boots": [
+      3841,
+      1.1460843
+    ],
+    "alexsmobs:flying_fish_boots": [
+      4750,
+      0.014099999
+    ],
+    "alexsmobs:roadrunner_boots": [
+      4188,
+      0.6972618
+    ],
+    "cataclysm:cursium_boots": [
+      1245,
+      6.789111
+    ],
+    "cataclysm:ignitium_boots": [
+      35,
+      9.309818
+    ],
+    "create:cardboard_boots": [
+      4674,
+      0.021699999
+    ],
+    "create:copper_diving_boots": [
+      4317,
+      0.5113901
+    ],
+    "create:netherite_diving_boots": [
+      3256,
+      1.9030677
+    ],
+    "create_sa:brass_boots": [
+      3585,
+      1.4754212
+    ],
+    "create_sa:copper_boots": [
+      3957,
+      0.9973453
+    ],
+    "create_sa:slime_boots": [
+      3911,
+      1.0563377
+    ],
+    "create_sa:zinc_boots": [
+      3806,
+      1.1909808
+    ],
+    "mekanism:free_runners": [
+      4261,
+      0.59678036
+    ],
+    "mekanism:free_runners_armored": [
+      4225,
+      0.64716274
+    ],
+    "mekanism:hazmat_boots": [
+      4261,
+      0.59678036
+    ],
+    "mekanism:mekasuit_boots": [
+      2706,
+      3.5910394
+    ],
+    "minecraft:chainmail_boots": [
+      4299,
+      0.540316
+    ],
+    "minecraft:diamond_boots": [
+      3383,
+      1.7373508
+    ],
+    "minecraft:golden_boots": [
+      4365,
+      0.4136078
+    ],
+    "minecraft:iron_boots": [
+      4051,
+      0.8764657
+    ],
+    "minecraft:leather_boots": [
+      4647,
+      0.0244
+    ],
+    "minecraft:netherite_boots": [
+      3256,
+      1.9030677
+    ],
+    "tconstruct:plate_boots": [
+      4261,
+      0.59678036
+    ],
+    "tconstruct:slime_boots": [
+      4261,
+      0.59678036
+    ],
+    "tconstruct:travelers_boots": [
+      4261,
+      0.59678036
+    ],
+    "tfmg:steel_boots": [
+      2892,
+      2.3823528
+    ],
+    "twilightforest:arctic_boots": [
+      3753,
+      1.2590272
+    ],
+    "twilightforest:fiery_boots": [
+      2361,
+      4.4243336
+    ],
+    "twilightforest:ironwood_boots": [
+      3652,
+      1.3889769
+    ],
+    "twilightforest:knightmetal_boots": [
+      3111,
+      2.0932417
+    ],
+    "twilightforest:steeleaf_boots": [
+      3176,
+      2.0078652
+    ],
+    "twilightforest:yeti_boots": [
+      3063,
+      2.1564183
+    ],
+    "undergarden:cloggrum_boots": [
+      3917,
+      1.0486451
+    ],
+    "undergarden:froststeel_boots": [
+      3274,
+      1.8795317
+    ],
+    "undergarden:utherium_boots": [
+      3003,
+      2.235541
+    ]
+  },
+  "LEGS": {
+    "aether:gravitite_leggings": [
+      3025,
+      2.231581
+    ],
+    "aether:neptune_leggings": [
+      3855,
+      1.1524966
+    ],
+    "aether:obsidian_leggings": [
+      2963,
+      2.3135066
+    ],
+    "aether:phoenix_leggings": [
+      3025,
+      2.231581
+    ],
+    "aether:valkyrie_leggings": [
+      3025,
+      2.231581
+    ],
+    "aether:zanite_leggings": [
+      3860,
+      1.1460843
+    ],
+    "alexsmobs:centipede_leggings": [
+      2604,
+      3.9059477
+    ],
+    "alexsmobs:emu_leggings": [
+      3839,
+      1.173019
+    ],
+    "cataclysm:cursium_leggings": [
+      1264,
+      6.789111
+    ],
+    "cataclysm:ignitium_leggings": [
+      54,
+      9.309818
+    ],
+    "create:cardboard_leggings": [
+      4693,
+      0.021699999
+    ],
+    "create_sa:brass_leggings": [
+      3604,
+      1.4754212
+    ],
+    "create_sa:copper_leggings": [
+      3976,
+      0.9973453
+    ],
+    "create_sa:zinc_leggings": [
+      3825,
+      1.1909808
+    ],
+    "mekanism:hazmat_pants": [
+      4280,
+      0.59678036
+    ],
+    "mekanism:mekasuit_pants": [
+      2725,
+      3.5910394
+    ],
+    "minecraft:chainmail_leggings": [
+      4318,
+      0.540316
+    ],
+    "minecraft:diamond_leggings": [
+      3402,
+      1.7373508
+    ],
+    "minecraft:golden_leggings": [
+      4384,
+      0.4136078
+    ],
+    "minecraft:iron_leggings": [
+      4070,
+      0.8764657
+    ],
+    "minecraft:leather_leggings": [
+      4666,
+      0.0244
+    ],
+    "minecraft:netherite_leggings": [
+      3275,
+      1.9030677
+    ],
+    "tconstruct:plate_leggings": [
+      4280,
+      0.59678036
+    ],
+    "tconstruct:slime_leggings": [
+      4280,
+      0.59678036
+    ],
+    "tconstruct:travelers_leggings": [
+      4280,
+      0.59678036
+    ],
+    "tfmg:steel_leggings": [
+      2911,
+      2.3823528
+    ],
+    "twilightforest:arctic_leggings": [
+      3772,
+      1.2590272
+    ],
+    "twilightforest:fiery_leggings": [
+      2380,
+      4.4243336
+    ],
+    "twilightforest:ironwood_leggings": [
+      3671,
+      1.3889769
+    ],
+    "twilightforest:knightmetal_leggings": [
+      3130,
+      2.0932417
+    ],
+    "twilightforest:naga_leggings": [
+      3392,
+      1.7503701
+    ],
+    "twilightforest:steeleaf_leggings": [
+      3195,
+      2.0078652
+    ],
+    "twilightforest:yeti_leggings": [
+      3082,
+      2.1564183
+    ],
+    "undergarden:ancient_leggings": [
+      3867,
+      1.1371077
+    ],
+    "undergarden:cloggrum_leggings": [
+      3936,
+      1.0486451
+    ],
+    "undergarden:froststeel_leggings": [
+      3293,
+      1.8795317
+    ],
+    "undergarden:utherium_leggings": [
+      3022,
+      2.235541
+    ]
+  },
+  "CHEST": {
+    "aether:gravitite_chestplate": [
+      3025,
+      2.231581
+    ],
+    "aether:neptune_chestplate": [
+      3855,
+      1.1524966
+    ],
+    "aether:obsidian_chestplate": [
+      2963,
+      2.3135066
+    ],
+    "aether:phoenix_chestplate": [
+      3025,
+      2.231581
+    ],
+    "aether:valkyrie_chestplate": [
+      3025,
+      2.231581
+    ],
+    "aether:zanite_chestplate": [
+      3860,
+      1.1460843
+    ],
+    "alexsmobs:crocodile_chestplate": [
+      3628,
+      1.4444326
+    ],
+    "alexsmobs:rocky_chestplate": [
+      3707,
+      1.3426114
+    ],
+    "alexsmobs:tarantula_hawk_elytra": [
+      4055,
+      0.89580816
+    ],
+    "alexsmobs:unsettling_kimono": [
+      4278,
+      0.59963983
+    ],
+    "cataclysm:bloom_stone_pauldrons": [
+      2875,
+      3.0056863
+    ],
+    "cataclysm:bone_reptile_chestplate": [
+      1095,
+      7.1410875
+    ],
+    "cataclysm:cursium_chestplate": [
+      1264,
+      6.789111
+    ],
+    "cataclysm:ignitium_chestplate": [
+      54,
+      9.309818
+    ],
+    "cataclysm:ignitium_elytra_chestplate": [
+      54,
+      9.309818
+    ],
+    "create:cardboard_chestplate": [
+      4693,
+      0.021699999
+    ],
+    "create:copper_backtank": [
+      4336,
+      0.5113901
+    ],
+    "create:netherite_backtank": [
+      3275,
+      1.9030677
+    ],
+    "create_sa:andesite_exoskeleton_chestplate": [
+      3141,
+      2.0787795
+    ],
+    "create_sa:andesite_jetpack_chestplate": [
+      3265,
+      1.9161502
+    ],
+    "create_sa:brass_chestplate": [
+      3604,
+      1.4754212
+    ],
+    "create_sa:brass_exoskeleton_chestplate": [
+      2914,
+      2.3783777
+    ],
+    "create_sa:brass_jetpack_chestplate": [
+      3356,
+      1.7972815
+    ],
+    "create_sa:copper_chestplate": [
+      3976,
+      0.9973453
+    ],
+    "create_sa:copper_exoskeleton_chestplate": [
+      3265,
+      1.9161502
+    ],
+    "create_sa:copper_jetpack_chestplate": [
+      3265,
+      1.9161502
+    ],
+    "create_sa:netherite_jetpack_chestplate": [
+      2901,
+      2.6944373
+    ],
+    "create_sa:zinc_chestplate": [
+      3825,
+      1.1909808
+    ],
+    "mekanism:hazmat_gown": [
+      4280,
+      0.59678036
+    ],
+    "mekanism:jetpack": [
+      4280,
+      0.59678036
+    ],
+    "mekanism:jetpack_armored": [
+      4046,
+      0.9074007
+    ],
+    "mekanism:mekasuit_bodyarmor": [
+      2725,
+      3.5910394
+    ],
+    "mekanism:scuba_tank": [
+      4280,
+      0.59678036
+    ],
+    "minecraft:chainmail_chestplate": [
+      4318,
+      0.540316
+    ],
+    "minecraft:diamond_chestplate": [
+      3402,
+      1.7373508
+    ],
+    "minecraft:golden_chestplate": [
+      4384,
+      0.4136078
+    ],
+    "minecraft:iron_chestplate": [
+      4070,
+      0.8764657
+    ],
+    "minecraft:leather_chestplate": [
+      4666,
+      0.0244
+    ],
+    "minecraft:netherite_chestplate": [
+      3275,
+      1.9030677
+    ],
+    "quark:backpack": [
+      4666,
+      0.0244
+    ],
+    "tconstruct:plate_chestplate": [
+      4280,
+      0.59678036
+    ],
+    "tconstruct:slime_chestplate": [
+      4280,
+      0.59678036
+    ],
+    "tconstruct:travelers_chestplate": [
+      4280,
+      0.59678036
+    ],
+    "tfmg:steel_chestplate": [
+      2911,
+      2.3823528
+    ],
+    "twilightforest:arctic_chestplate": [
+      3772,
+      1.2590272
+    ],
+    "twilightforest:fiery_chestplate": [
+      2380,
+      4.4243336
+    ],
+    "twilightforest:ironwood_chestplate": [
+      3671,
+      1.3889769
+    ],
+    "twilightforest:knightmetal_chestplate": [
+      3130,
+      2.0932417
+    ],
+    "twilightforest:naga_chestplate": [
+      3392,
+      1.7503701
+    ],
+    "twilightforest:phantom_chestplate": [
+      3053,
+      2.1946402
+    ],
+    "twilightforest:steeleaf_chestplate": [
+      3195,
+      2.0078652
+    ],
+    "twilightforest:yeti_chestplate": [
+      3082,
+      2.1564183
+    ],
+    "undergarden:ancient_chestplate": [
+      3867,
+      1.1371077
+    ],
+    "undergarden:cloggrum_chestplate": [
+      3936,
+      1.0486451
+    ],
+    "undergarden:froststeel_chestplate": [
+      3293,
+      1.8795317
+    ],
+    "undergarden:masticated_chestplate": [
+      2462,
+      4.239789
+    ],
+    "undergarden:utherium_chestplate": [
+      3022,
+      2.235541
+    ]
+  },
+  "HEAD": {
+    "aether:gravitite_helmet": [
+      2991,
+      2.231581
+    ],
+    "aether:neptune_helmet": [
+      3821,
+      1.1524966
+    ],
+    "aether:obsidian_helmet": [
+      2929,
+      2.3135066
+    ],
+    "aether:phoenix_helmet": [
+      2991,
+      2.231581
+    ],
+    "aether:valkyrie_helmet": [
+      2991,
+      2.231581
+    ],
+    "aether:zanite_helmet": [
+      3826,
+      1.1460843
+    ],
+    "alexsmobs:fedora": [
+      4437,
+      0.043899998
+    ],
+    "alexsmobs:frontier_cap": [
+      4131,
+      0.75292885
+    ],
+    "alexsmobs:froststalker_helmet": [
+      4224,
+      0.62781405
+    ],
+    "alexsmobs:moose_headgear": [
+      4122,
+      0.7647448
+    ],
+    "alexsmobs:novelty_hat": [
+      4437,
+      0.043899998
+    ],
+    "alexsmobs:sombrero": [
+      4408,
+      0.0468
+    ],
+    "alexsmobs:spiked_turtle_shell": [
+      3872,
+      1.0871058
+    ],
+    "cataclysm:bone_reptile_helmet": [
+      1061,
+      7.1410875
+    ],
+    "cataclysm:cursium_helmet": [
+      1230,
+      6.789111
+    ],
+    "cataclysm:ignitium_helmet": [
+      20,
+      9.309818
+    ],
+    "cataclysm:monstrous_helm": [
+      3241,
+      1.9030677
+    ],
+    "create:cardboard_helmet": [
+      4659,
+      0.021699999
+    ],
+    "create:copper_diving_helmet": [
+      4302,
+      0.5113901
+    ],
+    "create:netherite_diving_helmet": [
+      3241,
+      1.9030677
+    ],
+    "create_sa:brass_helmet": [
+      3570,
+      1.4754212
+    ],
+    "create_sa:copper_helmet": [
+      3942,
+      0.9973453
+    ],
+    "create_sa:slime_helmet": [
+      3896,
+      1.0563377
+    ],
+    "create_sa:zinc_helmet": [
+      3791,
+      1.1909808
+    ],
+    "mekanism:hazmat_mask": [
+      4246,
+      0.59678036
+    ],
+    "mekanism:mekasuit_helmet": [
+      2691,
+      3.5910394
+    ],
+    "mekanism:scuba_mask": [
+      4246,
+      0.59678036
+    ],
+    "minecraft:chainmail_helmet": [
+      4284,
+      0.540316
+    ],
+    "minecraft:diamond_helmet": [
+      3368,
+      1.7373508
+    ],
+    "minecraft:golden_helmet": [
+      4350,
+      0.4136078
+    ],
+    "minecraft:iron_helmet": [
+      4036,
+      0.8764657
+    ],
+    "minecraft:leather_helmet": [
+      4632,
+      0.0244
+    ],
+    "minecraft:netherite_helmet": [
+      3241,
+      1.9030677
+    ],
+    "minecraft:shulker_shell": [
+      4795,
+      0.0081
+    ],
+    "minecraft:turtle_helmet": [
+      3980,
+      0.948558
+    ],
+    "quark:forgotten_hat": [
+      4632,
+      0.0244
+    ],
+    "tconstruct:plate_helmet": [
+      4246,
+      0.59678036
+    ],
+    "tconstruct:slime_helmet": [
+      4246,
+      0.59678036
+    ],
+    "tconstruct:travelers_helmet": [
+      4246,
+      0.59678036
+    ],
+    "tfmg:steel_helmet": [
+      2877,
+      2.3823528
+    ],
+    "twilightforest:arctic_helmet": [
+      3738,
+      1.2590272
+    ],
+    "twilightforest:fiery_helmet": [
+      2346,
+      4.4243336
+    ],
+    "twilightforest:ironwood_helmet": [
+      3637,
+      1.3889769
+    ],
+    "twilightforest:knightmetal_helmet": [
+      3096,
+      2.0932417
+    ],
+    "twilightforest:phantom_helmet": [
+      3019,
+      2.1946402
+    ],
+    "twilightforest:steeleaf_helmet": [
+      3161,
+      2.0078652
+    ],
+    "twilightforest:yeti_helmet": [
+      3048,
+      2.1564183
+    ],
+    "undergarden:ancient_helmet": [
+      3833,
+      1.1371077
+    ],
+    "undergarden:cloggrum_helmet": [
+      3902,
+      1.0486451
+    ],
+    "undergarden:froststeel_helmet": [
+      3259,
+      1.8795317
+    ],
+    "undergarden:utherium_helmet": [
+      2988,
+      2.235541
+    ]
+  }
+}

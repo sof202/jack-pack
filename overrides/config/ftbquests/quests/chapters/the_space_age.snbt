@@ -1,0 +1,1214 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_space_age"
+	group: ""
+	icon: "ad_astra:mars_globe"
+	id: "0046B7A98823B6B2"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["11EA89B1C3FE8898"]
+			description: [
+				"Space. "
+				""
+				"The Final Frontier. "
+				""
+				"The are the voyages of Steve."
+				""
+				"His continuing mission..."
+			]
+			icon: "ad_astra:moon_globe"
+			id: "374A0D8632EAE53B"
+			rewards: [{
+				id: "377A51A5E9162BC5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				id: "0A117AEDFBAB7E0F"
+				title: "The Space Age"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["374A0D8632EAE53B"]
+			description: [
+				"The moon is a vast an desolate place."
+				""
+				"What did you expect?"
+				""
+				"Billions of years with no atmospheric or magnetospheric protection have left the surface scarred and cratered. But maybe all those asteroids have left traces behined? "
+				""
+				"In the dust?"
+			]
+			icon: "ad_astra:cheese"
+			id: "6FF5995A6556E886"
+			rewards: [{
+				id: "0BF320456E39958E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			subtitle: "thats one small block for steve. A giant leap for stevekind"
+			tasks: [
+				{
+					id: "70A7A9AD547DB400"
+					title: "Welcome to the moon"
+					type: "checkmark"
+				}
+				{
+					dimension: "ad_astra:moon"
+					id: "47193673D77E74BF"
+					type: "dimension"
+				}
+			]
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6FF5995A6556E886"]
+			description: [
+				"Feed your hunger for more resources by destroying the untouched beauty of your stellar neighbour."
+				""
+				"Using good old-fashioned crushing wheels you can harvest some trace materials out of the sand!"
+			]
+			id: "1385B10A7A941179"
+			rewards: [{
+				id: "2BD8AED12FEFACAD"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Minerals"
+			tasks: [{
+				id: "4ED938D6C7676986"
+				item: "ad_astra:moon_sand"
+				type: "item"
+			}]
+			title: "Ruin the Moon"
+			x: -1.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6FF5995A6556E886"]
+			description: ["good question"]
+			id: "73E407383CC71B0B"
+			rewards: [{
+				id: "4447577872821C24"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "54F2A2A050753D12"
+				title: "Why are there clouds on the moon?"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6FF5995A6556E886"]
+			description: ["Normal torches need air (duh), these torches will stay lit just fine"]
+			id: "3B641A8A8F79F133"
+			rewards: [{
+				id: "5187FDC13138958E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [
+				{
+					id: "500F14E3D988163E"
+					item: "minecraft:soul_torch"
+					type: "item"
+				}
+				{
+					id: "1B3EB17B29A5ADAC"
+					item: "minecraft:redstone_torch"
+					type: "item"
+				}
+				{
+					id: "574300D3E146B3E1"
+					item: "aether:ambrosium_torch"
+					type: "item"
+				}
+				{
+					id: "4889C0C306938A47"
+					item: "tfmg:lithium_torch"
+					type: "item"
+				}
+			]
+			title: "Moon-Friendly Torches"
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1385B10A7A941179"]
+			description: ["Some far off asteroid must have deposited this exotic material on the moon, billions of years ago"]
+			id: "2EEA08F051969ACA"
+			rewards: [{
+				id: "3697881FE7C6A96C"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "From a Galaxy far fa- wait wrong franchise"
+			tasks: [{
+				id: "2676D17EF301CF23"
+				item: "tardis_refined:zeiton_nugget"
+				type: "item"
+			}]
+			title: "What the fuck is Zeiton?"
+			x: -2.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6FF5995A6556E886"]
+			description: ["Desh is a hardy metal native to the moon. It can be mined from ore veins below the ground or harvested from trace amounts in the dust on the surface. "]
+			id: "23FEDA180CD79B1F"
+			rewards: [{
+				id: "4D89A15145964C81"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2479DA5B952090C0"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:ingots/desh"
+					}
+				}
+				type: "item"
+			}]
+			title: "Desh"
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["23FEDA180CD79B1F"]
+			description: [
+				"The Oxygen Distributor is a machine that supplies oxygen to a closed room."
+				""
+				"It also regulates the temperature. "
+				""
+				"A closed room requires walls, a ceiling with no gaps, and no conventional doors. It's best to have an airlock system with two sets of doors to prevent leaking oxygen when entering a base. "
+				""
+				"To distribute oxygen, the Distributor needs to be supplied with power and oxygen, to regulate temperature it only requires power."
+			]
+			id: "4257205A87108D04"
+			rewards: [{
+				id: "428F29114DA9BFF5"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "You beat the Nazis to it. Well, unless y- oh no"
+			tasks: [{
+				id: "34DDE783716A26AD"
+				item: "ad_astra:oxygen_distributor"
+				type: "item"
+			}]
+			title: "Air for your Moon Base"
+			x: -1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["4257205A87108D04"]
+			description: ["If you're boring and dont like jumping high then this is for you"]
+			id: "44DB0740CACB2A56"
+			rewards: [{
+				id: "21ACF18F552CBB6F"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "No more muscle atrophy"
+			tasks: [{
+				id: "7384D3C2A456958B"
+				item: "ad_astra:gravity_normalizer"
+				type: "item"
+			}]
+			title: "Anti Antigrav"
+			x: -2.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["4257205A87108D04"]
+			description: ["Make sure you get your timings right..."]
+			id: "1CD78E82196563B6"
+			rewards: [{
+				id: "5F07F079925D752D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				count: 2L
+				id: "7936C4D44A593A01"
+				item: { Count: 2, id: "ad_astra:iron_sliding_door" }
+				type: "item"
+			}]
+			title: "Airlock Doors"
+			x: -1.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"2EEA08F051969ACA"
+				"7D5D65A5AB33A636"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"The same asteriod impacts that scattered minerals in the moon dust must have also impacted earth. "
+				""
+				"This must be where the advanced alien ME System technology comes from! "
+				""
+				"But, what if, some of those meteors also brought... life? Or, at least, technology so advanced that it appears to us to be alive..."
+				""
+				"Back on Earth, buried deep underground, you may find the answer. Little pockets where alien life has quietly waited."
+				""
+				"These pockets can be found between y=-50 and y=20; and can only be found under mountains and ocean biomes. They are considered to be rare, and may require a large chunk of time to find."
+				""
+				"But it is worth it, I promise"
+			]
+			id: "0223CF116ACACD6F"
+			rewards: [{
+				id: "527FA837DCD7BEB1"
+				type: "xp_levels"
+				xp_levels: 50
+			}]
+			subtitle: "Back on Earth..."
+			tasks: [{
+				id: "4890BE0F348DD3B0"
+				item: "tardis_refined:root_plant"
+				type: "item"
+			}]
+			title: "Finding Root Plant"
+			x: -3.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["0223CF116ACACD6F"]
+			description: [
+				"You Made one! (or found one)"
+				""
+				"To grow it, you must place it on a magma block."
+				""
+				"It can take a long time to grow (like, up to 40 minutes), so get waiting."
+			]
+			id: "7B01C025360021BE"
+			rewards: [{
+				id: "30F44B5D33C08DDD"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "'They were grown, not built'"
+			tasks: [{
+				id: "5C9501BC79B87ABB"
+				item: "minecraft:magma_block"
+				type: "item"
+			}]
+			title: "Growing A Machine"
+			x: -4.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["7B01C025360021BE"]
+			description: ["When your ship is fully grown, cut away the roots covering the entrance with shears."]
+			id: "5B216338CB0D3E67"
+			rewards: [{
+				id: "7A7C91C4EF54E0EB"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "5AC8D8E8A820F44D"
+				item: {
+					Count: 1
+					id: "minecraft:shears"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Clearing the Way"
+			x: -5.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["7B01C025360021BE"]
+			description: [
+				"The Astral Manipulator allows you to build the multiblock structures required for your ship (which is a TARDIS...suprise)."
+				""
+				"Right click it with an empty hand to get the list of multiblocks."
+				""
+				"When you have built a valid multiblock, right click on the Astral Manipulator while holding your Amethyst screwdriver, then right cick on the two points that define yor multiblock shape (i.e. bottom left corner and top right corner) and it should construct it."
+			]
+			icon: "tardis_refined:amethyst_screwdriver"
+			id: "7EF43721AF9BF693"
+			rewards: [{
+				id: "59FCFBAD3B665E94"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "NOT Sonic (for copyright)"
+			tasks: [
+				{
+					id: "2F1E773BA25D2C29"
+					item: "tardis_refined:astral_manipulator"
+					type: "item"
+				}
+				{
+					id: "0DB3A598A8006ED8"
+					item: "tardis_refined:amethyst_screwdriver"
+					type: "item"
+				}
+			]
+			title: "Amethyst Resonance"
+			x: -3.5d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"5B216338CB0D3E67"
+				"7EF43721AF9BF693"
+			]
+			description: [
+				"Ah so this is where the Zeiton comes in. Upon entering your new TARDIS, you'll notice it's a mess. If kept in this state, it'll act s your own pocket dimension, still pretty cool, but not that useful."
+				""
+				"You will need to make a terraformer (see Astral Manipulator for recipe). "
+				""
+				"When you have it, place it on top of a block of redstone, which is surrounded by 8 blocks of copper. Then right click it with the Amethyst Screwdriver and leave the TARDIS."
+			]
+			id: "4073DFBC5D5BDFE3"
+			rewards: [{
+				id: "08BA62E1B8ADC2D8"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Playing with Powers you dont understand"
+			tasks: [{
+				id: "37EDE041B509D6B5"
+				item: "tardis_refined:terraformer"
+				type: "item"
+			}]
+			title: "Zeitron Terraforming"
+			x: -4.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["2EEA08F051969ACA"]
+			description: [
+				"If you can't find a Root Plant in your world, then you can replace the advanced alien tech with the right ingredients and some MAGIC to craft your very own root plant. Who knows what it will grow into..."
+				""
+				"You're going to make a special alien egg, that you will then shock into life!"
+				""
+				"Your first ingredient is going to be... any egg."
+				""
+				"You will then need to imbue this egg with teleportation properties. To do this, you will need a Level 3 Legendary Portal Spell. To make specific spells requires the use of a scroll forge."
+				""
+				"Next, to give your teleporting egg trans-dimensional travelling abilities, you will need to add the eye of a Void Worm. Consult the Animal Dictionary on how to defeat these interdimensional beings."
+				""
+				"The Singularity is added next, this allows the egg to eventually act as a portal to its own pocket dimension. "
+				""
+				"And finally, the exotic properties of zeiton allow all these elements to bind together. "
+				""
+				"This needs to be done in a bath of pure liquid Mana; allowing that Portal Spell to infuse into the other items."
+				""
+				"Also, shocking your ARS Egg to make a root plant will require 250 MEGA FE. 250,000,000 FE. So get generating, it could take a while."
+			]
+			id: "7D5D65A5AB33A636"
+			rewards: [{
+				id: "36A8549CABDEA319"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			subtitle: "TechnoHexing"
+			tasks: [{
+				id: "35D0957BD13F02CE"
+				item: "tardis_refined:ars_egg"
+				type: "item"
+			}]
+			title: "Making a Root Plant"
+			x: -4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4073DFBC5D5BDFE3"]
+			description: [
+				"Your TARDIS is taking shape nicely!"
+				""
+				"You will now need to craft a console, which is done by building the console multiblock (see Astral Manipulator) in the central block of your newly terraformed TARDIS. "
+				""
+				"(Note: The TARDIS will still work wherever the console is placed, it just looks better if its where it is meant to be)"
+			]
+			icon: {
+				Count: 1
+				id: "tardis_refined:tardis_key"
+				tag: { }
+			}
+			id: "6A436D1A3D289B3C"
+			rewards: [{
+				id: "31AF5F61CCA880AF"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "One Step Closer..."
+			tasks: [{
+				id: "3F072DACDED7E8F3"
+				title: "A Terraformed TARDIS"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["6A436D1A3D289B3C"]
+			description: [
+				"&lThe Desktop &r"
+				""
+				"The main control room, the default and interchangeable room that usually houses the TARDIS console unit."
+				""
+				"&lThe Corridor Hub&r"
+				""
+				"The corridor hub is the connection between the Desktop, the Eye of Harmony Chamber, the ARS Upgrades Room and the outer corridors."
+				""
+				"&lThe ARS Upgrades Room&r"
+				""
+				"An unbreakable room which houses the TARDIS's core life, the ARS tree. Here you can spend TARDIS XP to unlock TARDIS abilities."
+				""
+				"&lThe Eye of Harmony Chamber&r"
+				""
+				"This chamber holds the Eye of Harmony gateway and is the heart of the TARDIS's power."
+				""
+				"&lThe Outer Corridors&r"
+				""
+				"An infinite maze of rooms and corridors. They're generated randomly and are empty so that the player can fill them!"
+				""
+				"&lGravity Shaft Chambers&r"
+				""
+				"Gravity shaft chambers are generated every 390ish blocks, allowing the player to ascend (or descend) between the two floors of corridors. These rooms also feature teleporters, which will take you back to the corridor hub should you get lost."
+			]
+			icon: "tardis_refined:tardis_door"
+			id: "14F4B7C785531121"
+			rewards: [{
+				id: "3FDC5D5C5BDC3622"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Endless Corridors..."
+			tasks: [{
+				id: "450A4F5A2981C929"
+				title: "Endless corridors..."
+				type: "checkmark"
+			}]
+			title: "Inside the TARDIS"
+			x: -6.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["6A436D1A3D289B3C"]
+			description: [
+				"&lWhat is the Eye of Harmony?&r"
+				""
+				"The Eye of Harmony (EOH) is the source of the TARDIS's power and must be activiated in order to initialise the ship's systems."
+				""
+				"&lWhere do I find the Eye of Harmony?&r"
+				""
+				"The Eye of Harmony chamber can be found under the corridor hub, down the gravity shaft."
+				""
+				"&lHow do I open the Eye?&r"
+				""
+				"The Eye of Harmony's container has to be initialised by crafting four Arton Pillars via the Astral Manipulator. The multiblocks are built on top of the Artron Pillar slots which can be found around the Chamber (2 on the upper level, and 2 on the lower level)."
+				""
+				"Once the Eye's door has opened, the TARDIS will now be capable of in-taking power."
+				""
+				"DO NOT FALL INTO THE EYE, YOU WILL DIE AND LOOSE ALL YOUR ITEMS"
+			]
+			icon: "tardis_refined:zeiton_lantern"
+			id: "302611A71105A14E"
+			rewards: [{
+				id: "6C6F9B7039D9EC74"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Star Power"
+			tasks: [{
+				id: "45EAD3FC10F50240"
+				title: "Powering the TARDIS"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["302611A71105A14E"]
+			description: [
+				"Now that you have;"
+				""
+				"a) an open Eye of Harmony"
+				""
+				"b) a console"
+				""
+				"You can begin fueling by toggling the fuel button on the TARDIS console. This will allow the TARDIS to take in fuel from the surrounding environment over a period of time."
+				""
+				"use AR Glasses to see what each console button does, they have their own curio slot so shouldn't take up any inventory space."
+			]
+			icon: "tardis_refined:glasses"
+			id: "33D540DE50AEE772"
+			rewards: [{
+				id: "2D5FC3F1A1BE2CE7"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Faster in Cardiff"
+			tasks: [
+				{
+					id: "2648F7138E1E12D6"
+					title: "Fueling up your TARDIS"
+					type: "checkmark"
+				}
+				{
+					id: "1C27A517061DB8A1"
+					item: "tardis_refined:glasses"
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: -14.5d
+		}
+		{
+			dependencies: ["33D540DE50AEE772"]
+			description: [
+				"Look, if a picture is worth a thousand words, then a 10 minutes video is worth 36,000,000 (at 60fps). I would recommend watching a video about this. There are loads of great ones. "
+				""
+				"But, to sum it up, you can set the destination coordinates and dimension (with the appropriate upgrades) and then, when flight starts, the console will alert you to buttons that must be pressed to maintain flight. If you don't keep up with these 'quick time' events, then the flight can go wrong..."
+				""
+				""
+				"A full list of controls is available to the left."
+				""
+				"Flying the TARDIS will generate TARDIS XP. Once enough is accrued, it can be used to upgrade the TARDIS using the ARS Tree."
+				""
+				"The upgrades are worth looking in to, as it can allow your TARDIS to, say, travel interdimensionally; or materialise AROUND a player in an emergency; or set remembered waypoints to make travelling to a home location easier."
+			]
+			icon: "tardis_refined:tardis_console"
+			id: "1F4F5977E28FBA1B"
+			rewards: [{
+				id: "4D89886235AEBDD4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "11B130F36043629E"
+				title: "Flying the TARDIS"
+				type: "checkmark"
+			}]
+			title: "Piloting the TARDIS"
+			x: -4.5d
+			y: -16.0d
+		}
+		{
+			dependencies: ["1F4F5977E28FBA1B"]
+			description: [
+				"&lDimension Selection&r"
+				""
+				"Sets the TARGET dimension from all non-TARDIS dimensions. "
+				"&oRequires Upgrade&r"
+				""
+				"&lDirection&r"
+				"Sets the TARGET direction"
+				""
+				"&lDoor Toggle&r"
+				"Opens/Closes the door."
+				"Crouch Interacting toggles the lock."
+				""
+				"&lFast Return&r"
+				"Sets the TARGET destination to the last place the TARDIS was."
+				""
+				"&lFuel&r"
+				"Toggles refueling."
+				"Hovering over reveals the current fuel percentage."
+				""
+				"&lIncrement&r"
+				"Changes what factor the Increment controls add/subtract number of blocks to travel."
+				"Default Available: x1, x10, x100."
+				"&oWith Upgrades: x500, x1000, x2500&r"
+				""
+				"&lRandomizer&r"
+				"Randomizes the TARGET position from the current recorded TARGET position with a radius defined by the Increment control."
+				""
+				"&lSwitch&r"
+				"A generic control, used as placeholders and for added difficulty in flight."
+				""
+				"&lCo-ordinate Modifiers - X, Y, Z&r"
+				"Allows manipulation of the TARGET position."
+				""
+				"&lComputer Bank&r"
+				"Opens the Computer Bank GUI"
+				"Interacting with a key will bind the key to the TARDIS."
+				""
+				"&lGPS&r"
+				"Provides a readout of the CURRENT or TARGET positions. Used as an alternative from looking at the Computer Bank."
+				""
+				"&lHandbrake&r"
+				"Forces the TARDIS to stay where it is. This prevents summoning from Landing Pads."
+				"R: Toggles the Handbrake."
+				"L (When in Flight): Forces the handbrake down."
+				""
+				"&lThrottle&r"
+				"Controls the TARDIS speed, from 0-5."
+				"L: Decrease"
+				"R: Increase"
+				"Crouch L: HARD 0."
+				"Crouch R: HARD 5."
+			]
+			id: "4AD5365F0F1BF357"
+			rewards: [{
+				id: "1D61CCB741CF74D9"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "All found on the console. A bit like explaining a card game, seems overly complicated, but makes sense when you get the hang of it!"
+			tasks: [{
+				id: "2ED43E1E79225654"
+				title: "TARDIS Controls"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["23FEDA180CD79B1F"]
+			description: [
+				"Readings suggest the Red Plant is chock full of "
+				"Iron and Redstone, and perhaps a spinkling of other materials"
+			]
+			icon: "ad_astra:mars_globe"
+			id: "7A101AF06A9ECE29"
+			rewards: [{
+				id: "278B2DB63C753ABA"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "081288DAF5CA0C1A"
+				title: "Onwards to Mars?"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["7A101AF06A9ECE29"]
+			description: [
+				"Giving your Tier 1 Rocket some extra cladding, a little more oompf, and some creature comforts will make your martian dream a reality."
+				""
+				"Once Again, remember to bring return fuel!!!"
+			]
+			id: "739E46AEEEAC2BFC"
+			rewards: [{
+				id: "4236EE1DDBE344D2"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "28630FA51D0EEC08"
+				item: {
+					Count: 1
+					id: "ad_astra:tier_2_rocket"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["739E46AEEEAC2BFC"]
+			description: ["The nearest Stellar Neighbour is cold and barren. But there are signs of ancient life here, if you look."]
+			icon: "ad_astra:mars_globe"
+			id: "053E2FA559546B52"
+			rewards: [{
+				id: "5BF882479449CCA4"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [
+				{
+					dimension: "ad_astra:mars"
+					id: "107E56434F76CF58"
+					type: "dimension"
+				}
+				{
+					id: "4A233F83B89FB516"
+					title: "The Red Planet"
+					type: "checkmark"
+				}
+			]
+			title: "The Red Planet"
+			x: 3.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["053E2FA559546B52"]
+			description: [
+				"yet another great question."
+				""
+				"though, mars having clouds is EVER-SO-SLIGHTLY (with emphasis on the everso) more realistic than the Moon having clouds."
+				""
+				"That's not to say it is at all realistic. But Mars does, at least, have some sort of atmosphere..."
+				""
+				"Even if it is basically just a few molecules of CO2 clinging to a lifeless rock"
+			]
+			id: "4CFA20801424E99C"
+			tasks: [{
+				id: "67F3BC9A2586C422"
+				title: "why are there clouds on mars?"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["053E2FA559546B52"]
+			description: [
+				"Where does the Red Planet get its colour from? "
+				""
+				"REDSTONE!"
+				""
+				"Just like in real life."
+				""
+				"Crush the sand to get lots of redstone, Iron, Gold, and Glowstone. "
+				""
+				"With minimal processing required."
+				""
+				"Conglomerate can be smelted in a Tinker's Smeltery to get Molten Ostrum."
+			]
+			id: "1D1E4827B52D0742"
+			rewards: [{
+				id: "088AF994E7B062A9"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Elon's Wet-Fucking-Dream"
+			tasks: [
+				{
+					id: "2D7B43CDC4FC2EC0"
+					item: "ad_astra:mars_sand"
+					type: "item"
+				}
+				{
+					id: "7CF094B238319C50"
+					item: "ad_astra:conglomerate"
+					type: "item"
+				}
+			]
+			title: "Ruin Mars"
+			x: 1.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["053E2FA559546B52"]
+			description: [
+				"This material can be found in ore below the surface, or melted out of the Conglomerate that scatters the martian surface using your good, old fashioned Tinker's Smeltery. "
+				""
+				"Ostrum will be your ticket to completing your greatest challenge, going to the Hot Planets:"
+				""
+				"&l&6Venus&r&r"
+				""
+				"and"
+				""
+				"&4&lMercury&r&r"
+			]
+			id: "12F961857AB50D49"
+			rewards: [{
+				id: "19C362B851D4671E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "092A6486564E2784"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:ingots/ostrum"
+					}
+				}
+				type: "item"
+			}]
+			title: "Ostrum"
+			x: 3.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["5B7D5B4672813A99"]
+			icon: {
+				Count: 1
+				id: "ad_astra:netherite_space_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "35F1FB620F90DC00"
+			rewards: [{
+				id: "225E07F66F26161F"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [
+				{
+					id: "78DDB0E03F9841BE"
+					item: {
+						Count: 1
+						id: "ad_astra:netherite_space_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "548650A4D51CF683"
+					item: {
+						Count: 1
+						id: "ad_astra:netherite_space_suit"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "31C7F84E493FFA20"
+					item: {
+						Count: 1
+						id: "ad_astra:netherite_space_pants"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4BBEE52B940F3F8E"
+					item: {
+						Count: 1
+						id: "ad_astra:netherite_space_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Hot Suit"
+			x: 2.5d
+			y: -13.5d
+		}
+		{
+			dependencies: ["12F961857AB50D49"]
+			description: [
+				"The extreme environments of the Hot Planets is actually very similar to that found in the Nether, just even hotter. Because of this, you will need an advanced space suit to protect you from the extremely high temperatures."
+				""
+				"I'm pretty sure fire protection potions will work, but they will eventually run out..."
+				""
+				"Being so close to the sun, the conditions on Mercury are perfect for the formation of Netherite."
+				""
+				"The acidic, sufurous conditions on Venus mean vast amounts of Sulfur, and Sulfuric Acid, can be extracted from its Sands. "
+			]
+			id: "5B7D5B4672813A99"
+			rewards: [{
+				id: "781FEC4B494F0F9A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			subtitle: "Spicy"
+			tasks: [{
+				id: "39A7AB6C947BA30F"
+				title: "The Hot Planets"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["5B7D5B4672813A99"]
+			dependency_requirement: "one_completed"
+			description: [
+				"I hope you kept that spare Steel Rocket Engine from Earlier. "
+				""
+				"Did you lend it to a friend? "
+				""
+				"OOPS, gonna have to fight the Ignis Again I guess..."
+				""
+				"The Ostrum Engine channels Pure Nether Star Energy into the already overpowered Rocket Engine to really get some insane power."
+				""
+				"Enough to Traverse the Whole Solar System."
+				""
+				"It is expensive though. But then again, Worth it! Almost infinite netherite awaits on the otherside."
+			]
+			id: "10E49AC808C61B00"
+			rewards: [{
+				id: "53053D39F657B394"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "24E1DDAFF3B0EAA6"
+				item: "ad_astra:ostrum_engine"
+				type: "item"
+			}]
+			title: "More Oomph"
+			x: 4.5d
+			y: -13.5d
+		}
+		{
+			dependencies: ["10E49AC808C61B00"]
+			id: "7C3B9A5591A35538"
+			shape: "rsquare"
+			tasks: [{
+				id: "62F2B6CB80263240"
+				item: {
+					Count: 1
+					id: "ad_astra:tier_3_rocket"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 4.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["7C3B9A5591A35538"]
+			description: [
+				"Acid Rain pouring from the sky, sulfur infused in every rock and grain of sand. "
+				""
+				"Very much the planet of love"
+			]
+			icon: "ad_astra:venus_globe"
+			id: "749AA4F4F7569940"
+			rewards: [{
+				id: "65BBF43A6C1E1F8A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			subtitle: "Sulfrodite"
+			tasks: [{
+				id: "543827B2CB14BDED"
+				title: "Planet of Love?"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -16.5d
+		}
+		{
+			dependencies: ["7C3B9A5591A35538"]
+			icon: "ad_astra:mercury_globe"
+			id: "1BF3FAA22EACE0BD"
+			rewards: [{
+				id: "74FBE55D413DC8EA"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 2.0d
+			subtitle: "Quicksilver"
+			tasks: [{
+				id: "43192EB5E4313821"
+				title: "Liquid Metal"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -16.5d
+		}
+		{
+			dependencies: ["749AA4F4F7569940"]
+			description: [
+				"Running some Venus Sand through a Pressurized Reaction Chamber with some Oxygen will extract the sulfur locked within. Along with sulfuric acid. "
+				""
+				"This infinite supply of sulfuric acid will make your 5x ore duplication a whole lot easier! "
+				""
+				"Also, venus standstone can be crushed to venus sand. So there truly is an infinte supply."
+			]
+			id: "360A78A3458743E1"
+			rewards: [{
+				id: "1B36D5FF3B6EBA6F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Smells Amazing"
+			tasks: [{
+				id: "0823A25FEFDC36C2"
+				item: "ad_astra:venus_sand"
+				type: "item"
+			}]
+			title: "Sulfurous Sand"
+			x: 3.0d
+			y: -18.5d
+		}
+		{
+			dependencies: ["749AA4F4F7569940"]
+			description: [
+				"Infernal Spire biomes can be found dotted across the venusian surface. These spikes contain trace amounts of Calorite, and, with the right chemistry, can be extracted."
+				""
+				"Calorite ore can also be found (rarely) in the venusian caves."
+			]
+			id: "4CC47FA528DFA227"
+			rewards: [{
+				id: "4160B2F54021363A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4F76333B49231420"
+				item: "ad_astra:infernal_spire_block"
+				type: "item"
+			}]
+			title: "Infernal Spires"
+			x: 1.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["4CC47FA528DFA227"]
+			description: ["This even exotic-er metal is found only on venus!"]
+			id: "66C6680DA257291E"
+			rewards: [{
+				id: "36562E70CB5B57F1"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "7D5873F8387BE461"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:ingots/calorite"
+					}
+				}
+				type: "item"
+			}]
+			title: "Calorite"
+			x: 1.5d
+			y: -19.5d
+		}
+		{
+			dependencies: ["1BF3FAA22EACE0BD"]
+			description: [
+				"There is netherite infused in the mercurian rock. "
+				""
+				"It is everywhere, a limitless supply. "
+				""
+				"The holy grail of Minecraft."
+				""
+				"It just needs a bit of cleaning up."
+			]
+			id: "7836A165698E7783"
+			rewards: [{
+				id: "5A3DCCF435E06173"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				count: 10L
+				id: "68ED8579B7A00CA6"
+				item: { Count: 10, id: "ad_astra:mercury_cobblestone" }
+				type: "item"
+			}]
+			title: "Mercury Cobblestone"
+			x: 6.0d
+			y: -18.5d
+		}
+		{
+			dependencies: ["7836A165698E7783"]
+			id: "2CEE19FA95D21434"
+			rewards: [{
+				id: "5E7063572126BA35"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "14FD9A4383345922"
+				item: "mekanism:dirty_netherite_scrap"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["2CEE19FA95D21434"]
+			id: "55D06927ACE75FFF"
+			rewards: [{
+				id: "736CE815A1C2CED8"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "0332711EA2AD9352"
+				item: "minecraft:netherite_ingot"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -21.5d
+		}
+		{
+			dependencies: ["762D34FA4C43E1AD"]
+			id: "3E69819760045091"
+			rewards: [{
+				id: "68595A015C38E709"
+				item: "minecraft:rose_bush"
+				type: "item"
+			}]
+			size: 0.5d
+			tasks: [{
+				id: "4C871F4466F94FCD"
+				title: "The End"
+				type: "checkmark"
+			}]
+			title: "the end"
+			x: 1.5d
+			y: -23.5d
+		}
+		{
+			dependencies: ["66C6680DA257291E"]
+			description: [
+				"You can finally go and claim your reward."
+				""
+				"Give this bad boy a redstone signal and it will break bedrock beneath it"
+			]
+			id: "762D34FA4C43E1AD"
+			rewards: [{
+				id: "48D2AB8CD2903C1F"
+				type: "xp_levels"
+				xp_levels: 100
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			subtitle: "The peak of Technology"
+			tasks: [{
+				id: "70D9A2EFDD87BAE2"
+				item: "bedrock_breaker:bedrockbreaker"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -21.5d
+		}
+	]
+	title: "The Space Age"
+}

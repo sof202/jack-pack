@@ -1,0 +1,3399 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_tech_age"
+	group: ""
+	icon: "mekanism:metallurgic_infuser"
+	id: "2D8A7EDEA8DC77E2"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"33C6D912A057C323"
+				"3D12C9FA25AE5653"
+			]
+			dependency_requirement: "one_completed"
+			description: ["Things h"]
+			icon: "mekanism:advanced_control_circuit"
+			id: "08D1FEC8383C598A"
+			rewards: [{
+				id: "0BF2596E4196D03C"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			tasks: [{
+				id: "41765AA7A264661A"
+				title: "The Tech Age"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["08D1FEC8383C598A"]
+			description: [
+				"The Metallurgic Infuser is the heart of Mekanism."
+				""
+				"It infuses a material (middle-left slot), with an 'Infuser' (far-left slot)"
+				""
+				"Top-Right Corner: Upgrade Slots"
+				""
+				"Bottom-Right corner: How it responds to redstone"
+				""
+				"Top-Left: Set which side is inputting or outputting items/fluids/energy"
+				""
+				"Middle-Left: I don't know"
+				""
+				"Bottom-Left: It's power consumption (FE/tick)"
+			]
+			id: "4E6198F31E571A0C"
+			rewards: [{
+				id: "6D4CD19A9FEF5CDD"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			subtitle: "5 Years and 90k debt went into this"
+			tasks: [{
+				id: "6D12F9FC44648BCC"
+				item: "mekanism:metallurgic_infuser"
+				type: "item"
+			}]
+			title: "Process Engineering"
+			x: -3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["08D1FEC8383C598A"]
+			description: [
+				"Gone are the days of watching shafts (ha) spin."
+				""
+				"Time to cut out the middleman and unlock your full potential (also ha)."
+			]
+			icon: "mekanismgenerators:advanced_solar_generator"
+			id: "2551E312B5FEDC7B"
+			rewards: [{
+				id: "2C4FFC7F4D3FC2E4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 2.0d
+			subtitle: "Stop spinning me right round baby right round like a record baby round round round"
+			tasks: [{
+				id: "7B6526D8B8D8FF8B"
+				title: "Who needs rotation?"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4E6198F31E571A0C"]
+			description: ["Coal No More! The Energised Smelter lets you convert FE into Smelted Items. (though still technically less efficient then bulk smelting via create if you think about it)"]
+			id: "1C6786285250308E"
+			rewards: [{
+				id: "6820A9AFC06FA12D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "26EF29993906ACE4"
+				item: "mekanism:energized_smelter"
+				type: "item"
+			}]
+			title: "Lazy Smelting"
+			x: -5.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["4E6198F31E571A0C"]
+			description: [
+				"The Enrichment Chamber is your first step in your &oOre Multiplying Journey&r."
+				""
+				"It can take 3 raw ore and gives you 4 dust, which can be smelted to ingots. 1:1.25...Much more efficient!"
+				""
+				"It also has many other uses, feel free to have a look through the JEI menu..."
+			]
+			id: "3595DD6D0D532FE8"
+			rewards: [{
+				id: "619F27EDC80E7283"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "60B383ACE946B06C"
+				item: "mekanism:enrichment_chamber"
+				type: "item"
+			}]
+			title: "Make Me Rich"
+			x: -4.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["4E6198F31E571A0C"]
+			description: ["The Precision Saw Mill will slice things nice and cleanly. It's even capable of slicing silicon."]
+			id: "6EC61CCF29F39E2B"
+			rewards: [{
+				id: "27998D7B3A106341"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "0577A79943249EC5"
+				item: "mekanism:precision_sawmill"
+				type: "item"
+			}]
+			title: "Precise Cuts"
+			x: -4.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2551E312B5FEDC7B"]
+			id: "697AE3ED752E353B"
+			rewards: [{
+				id: "5D7DA57D9F7C5109"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "5B8771845C06E318"
+				item: "mekanismgenerators:heat_generator"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["697AE3ED752E353B"]
+			id: "71F9A7BA442C8F04"
+			rewards: [{
+				id: "6215C1D494273C83"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "178C1589B96EC10E"
+				item: "mekanismgenerators:bio_generator"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["697AE3ED752E353B"]
+			id: "3F9FDA1DA5ED2ADD"
+			rewards: [{
+				id: "2699FBF41427CC3B"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Taste The Sun"
+			tasks: [{
+				id: "1BD1B3E478C81E2E"
+				item: "mekanismgenerators:solar_generator"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["3F9FDA1DA5ED2ADD"]
+			id: "58F290B1D4012245"
+			rewards: [{
+				id: "61FB6D0D7E9FCB29"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "57D1B47943FDDCD5"
+				item: "mekanismgenerators:advanced_solar_generator"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["697AE3ED752E353B"]
+			id: "19BB231976DC66EB"
+			rewards: [{
+				id: "3D900F642924D69D"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "7CF72C566E6CAEC9"
+				item: "mekanismgenerators:gas_burning_generator"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["4E6198F31E571A0C"]
+			id: "6F466ECD6681349B"
+			rewards: [{
+				id: "3C2153BA06E14A79"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "65F66B91AC8E2081"
+				title: "Metallagically New Items"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["6F466ECD6681349B"]
+			description: [
+				"Infusing Iron with Coal or Charcoal in a Metallurig Infuser with give you Enriched Iron."
+				""
+				"Enfuding Enriched Iron with more Coal (or Charcoal) with give you steel."
+				""
+				"Isn't that easier!"
+			]
+			id: "25517239BBBA596A"
+			rewards: [{
+				id: "63326626C12B28E4"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "One-Block Wonder"
+			tasks: [{
+				id: "3EFFBB9CB05BF7CF"
+				item: "mekanism:ingot_steel"
+				type: "item"
+			}]
+			title: "A Shortcut to Steel"
+			x: -1.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["3595DD6D0D532FE8"]
+			description: [
+				"Crushes items. I mean what else can I say?"
+				""
+				"Note: It wont crush raw ore. It can only crush ore CLUMPS. You will need a purification chamber to make those. And the dirty dust can be cleaned up in an enrichment chamber"
+			]
+			id: "673C53D63C0ED71D"
+			rewards: [{
+				id: "3BF824750A694DA0"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "rsquare"
+			subtitle: "Crushin' It"
+			tasks: [{
+				id: "657EAB1646EA9716"
+				item: "mekanism:crusher"
+				type: "item"
+			}]
+			title: "Smaller Crushing Wheels"
+			x: -5.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["673C53D63C0ED71D"]
+			description: ["Crushing Quartz using the crusher will give you quartz dust. This can then be infused in a Metallurgic Infuser with carbon to give you a silicon ingot!"]
+			icon: "tfmg:silicon_ingot"
+			id: "596075A7CF430603"
+			rewards: [{
+				id: "23C069625C521496"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "Food Grade"
+			tasks: [
+				{
+					id: "6D0359F465258D75"
+					item: "tfmg:silicon_ingot"
+					type: "item"
+				}
+				{
+					id: "1942EDE133591B66"
+					item: "mekanism:dust_quartz"
+					type: "item"
+				}
+			]
+			title: "A Shortcut to Silicon"
+			x: -6.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3595DD6D0D532FE8"]
+			description: [
+				"Combining Slime Balls with sulfur will vulcanise them, giving you a renewable source of Rubber! "
+				"If you then Enrich that Rubber, you can make Plastic."
+				""
+				"I suppose technically now you can make plastic from wheat.... "
+			]
+			icon: "tfmg:plastic_sheet"
+			id: "2875E5D098554794"
+			rewards: [{
+				id: "4B088739D5B92373"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "100% Organic"
+			tasks: [
+				{
+					id: "7C46AC2C19D7B4AB"
+					item: "tfmg:plastic_sheet"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "505E52BDDD37EE09"
+					item: { Count: 8, id: "minecraft:slime_ball" }
+					type: "item"
+				}
+				{
+					id: "60872A29256D4730"
+					item: "tfmg:rubber_sheet"
+					type: "item"
+				}
+			]
+			title: "A Shortcut to Plastic"
+			x: -3.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["6EC61CCF29F39E2B"]
+			id: "37D0430884C5C505"
+			rewards: [{
+				id: "38765879DC978EDB"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "16C20DC4D89E93C5"
+				item: "ae2:silicon"
+				type: "item"
+			}]
+			title: "Thinner silicon"
+			x: -6.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["6F466ECD6681349B"]
+			id: "124D1E3BF9D358B3"
+			rewards: [{
+				id: "1BBBB67C0123CAF4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "6FBD597270945A6B"
+				item: "mekanism:alloy_infused"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["6F466ECD6681349B"]
+			id: "17467B3879A13252"
+			rewards: [{
+				id: "30DD5400C4D1D0C1"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "62262ACCD1F217C9"
+				item: "mekanism:basic_control_circuit"
+				type: "item"
+			}]
+			title: "Basic Control"
+			x: 0.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["17467B3879A13252"]
+			id: "6C48E6F56AC4734A"
+			rewards: [{
+				id: "2E979C75EEEDE13B"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "0D6EBE890E08A7E2"
+				item: "mekanism:advanced_control_circuit"
+				type: "item"
+			}]
+			title: "Advanced Control"
+			x: 1.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["6C48E6F56AC4734A"]
+			description: ["&o&eNote: This shortcut requires Alien Technology...&r&r"]
+			icon: "tfmg:circuit_board"
+			id: "2A2C31AB4780F178"
+			rewards: [{
+				id: "06A3E8F0FE03849B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Much Easier"
+			tasks: [
+				{
+					id: "018E89C582E5A01B"
+					item: "tfmg:circuit_board"
+					type: "item"
+				}
+				{
+					id: "44DC20BC95F28811"
+					item: "mekanism:advanced_control_circuit"
+					type: "item"
+				}
+				{
+					id: "5D08E1A1791C2AF2"
+					item: "ae2:logic_processor"
+					type: "item"
+				}
+			]
+			title: "A Shortcut to Circuit Boards"
+			x: 2.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["1C6786285250308E"]
+			description: ["Oh yeah boys, big boy smelts incoming"]
+			id: "713990396D8381EB"
+			rewards: [{
+				id: "382EC1F8B112F868"
+				type: "xp_levels"
+				xp_levels: 50
+			}]
+			tasks: [{
+				id: "7E4575DD7E20CAC1"
+				item: "mekanism:ultimate_smelting_factory"
+				type: "item"
+			}]
+			title: "Holy Shit, That's A Lot of Smelting"
+			x: -6.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["6EC61CCF29F39E2B"]
+			id: "00C4942007798962"
+			rewards: [{
+				id: "07603483513231DD"
+				type: "xp_levels"
+				xp_levels: 50
+			}]
+			tasks: [{
+				id: "258FEB45DFE50E74"
+				item: "mekanism:ultimate_sawing_factory"
+				type: "item"
+			}]
+			title: "Holy Shit, That's A Lot of Sawing"
+			x: -5.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3595DD6D0D532FE8"]
+			description: ["&l&oall jokes were correct at time of writing&r&r"]
+			id: "3FAC3AC6C2227B44"
+			rewards: [{
+				id: "510525EB8C86CCE4"
+				type: "xp_levels"
+				xp_levels: 50
+			}]
+			subtitle: "The Elon Musk of this pack"
+			tasks: [{
+				id: "3BF5F4D381190F8D"
+				item: "mekanism:ultimate_enriching_factory"
+				type: "item"
+			}]
+			title: "Holy Shit, That's A Lot of Enriching"
+			x: -3.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["673C53D63C0ED71D"]
+			id: "327034423A74999F"
+			rewards: [{
+				id: "76502DE74FEA1A9F"
+				type: "xp_levels"
+				xp_levels: 50
+			}]
+			subtitle: "Absolutely Crushin' It"
+			tasks: [{
+				id: "6D03CA50E857A9E1"
+				item: "mekanism:ultimate_crushing_factory"
+				type: "item"
+			}]
+			title: "Holy Shit, That's A Lot of Crushing"
+			x: -7.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["6C48E6F56AC4734A"]
+			id: "5B97985CBABCBDD7"
+			rewards: [{
+				id: "32A78209EBD93CF2"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "3E22B460445A5457"
+				item: "mekanism:elite_control_circuit"
+				type: "item"
+			}]
+			title: "Elite Control"
+			x: 3.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["5B97985CBABCBDD7"]
+			id: "53B17B66F792EC19"
+			rewards: [{
+				id: "7CF46A1362B9E351"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "146C6CDF72B56610"
+				item: "mekanism:ultimate_control_circuit"
+				type: "item"
+			}]
+			title: "Ultimate Control"
+			x: 4.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["124D1E3BF9D358B3"]
+			id: "400366107541350C"
+			rewards: [{
+				id: "77C2ACF0B231C66C"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "64712B98A167A211"
+				item: "mekanism:alloy_reinforced"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["400366107541350C"]
+			id: "2611850AF219C133"
+			rewards: [{
+				id: "6595983B12AFD720"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "1D1F013F176A5C8A"
+				item: "mekanism:alloy_atomic"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["3595DD6D0D532FE8"]
+			description: [
+				"The Enrichment Chamber can also be used to enrich items, turning them into Enriched varients."
+				""
+				"'Enriched' items give 8x the amount of mb in the Metallurigc Infuser."
+			]
+			id: "7FE3FD111167F122"
+			rewards: [{
+				id: "309675276207972B"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "This Carbon Votes Tory"
+			tasks: [{
+				id: "36E344C86CDB1BA1"
+				item: "mekanism:enriched_carbon"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["3595DD6D0D532FE8"]
+			description: [
+				"The Electrolytic Separator can split fluids into different products:"
+				""
+				"Water into Hydrogen and Oxygen"
+				""
+				"Brine into Chlorine and Sodium"
+				""
+				"You will need these substances a lot. So get to making a lot!"
+			]
+			id: "26E8389143BF87AC"
+			rewards: [{
+				id: "3D80D450347FCD4D"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "rsquare"
+			subtitle: "Spicy Water"
+			tasks: [{
+				id: "59B70C436D2AC432"
+				item: "mekanism:electrolytic_separator"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -10.0d
+		}
+		{
+			dependencies: [
+				"26E8389143BF87AC"
+				"673C53D63C0ED71D"
+			]
+			description: [
+				"The Machine Purifes ores. It turns 1 Raw Ore into 2 Clumps."
+				""
+				"Clumps can be sent through a crusher to make dirty dust, which then goes through an enrichment chamber to get clean dust, then smelted to make your ingot. This will &odouble&r your ores."
+				""
+				"This machine requires &2Oxygen&r to run (I told you you'd need it). Get this from putting water into an &6Electrolytic Separator&r."
+			]
+			id: "71B49EEAAF6545AC"
+			rewards: [{
+				id: "4024336A25071C27"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "rsquare"
+			subtitle: "Outputs only Virgins"
+			tasks: [{
+				id: "181F25A36C40D81B"
+				item: "mekanism:purification_chamber"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["71B49EEAAF6545AC"]
+			description: [
+				"So Far, to double the ingot output, your setup should look like this:"
+				""
+				"Raw Ore goes into the &6Purification Chamber&r, which is being fed &2Oxygen&r from the &6Electrolytic Separator&r."
+				""
+				"It then outputs the product into the &6Crusher&r, which outputs its products to an &6Enrichment Chamber&r."
+				""
+				"The &6Enrichment Chamber&r then feeds its output to (any) &6Smelter&r."
+			]
+			icon: "minecraft:raw_iron"
+			id: "638547452AFAEFB7"
+			rewards: [{
+				id: "10341F8B9036EDC3"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			subtitle: "Tier 2 Ore Factory"
+			tasks: [{
+				id: "62B7EA30BD66049A"
+				type: "checkmark"
+			}]
+			title: "The Setup So Far"
+			x: -4.5d
+			y: -13.5d
+		}
+		{
+			dependencies: ["71B49EEAAF6545AC"]
+			description: ["&l&othis is my favourite joke in the pack&r&r"]
+			id: "02569C061AC5E4AD"
+			rewards: [{
+				id: "3DA13183DAEE8848"
+				type: "xp_levels"
+				xp_levels: 50
+			}]
+			subtitle: "The Qur'an teaches us that you get one of these if you go to heaven"
+			tasks: [{
+				id: "77E9B965A33AA918"
+				item: "mekanism:ultimate_purifying_factory"
+				type: "item"
+			}]
+			title: "Holy Shit, That's A Lot of Purifying!"
+			x: -3.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["08D1FEC8383C598A"]
+			description: ["Gone are the days of belts, pumps, valves, chutes, pipes. That's so OLD HAT"]
+			icon: "tfmg:plastic_pipe"
+			id: "3C18FE444A4971F9"
+			rewards: [{
+				id: "28DCAE45A8E2E087"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "364511129F882EA9"
+				title: "Next Gen Pipes"
+				type: "checkmark"
+			}]
+			title: "Next Gen Locomotion"
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2551E312B5FEDC7B"]
+			description: ["Transfers much more FE per tick than any measly electrum wire could! (also much more upgradable)"]
+			id: "19DAD5BC4400A75F"
+			rewards: [{
+				id: "78C4A10BE3309D5C"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "No More Wires"
+			tasks: [{
+				id: "1CA628DCA8BB60BA"
+				item: "mekanism:basic_universal_cable"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3C18FE444A4971F9"]
+			description: [
+				"Works in a similar way to Create's pipes, but can transfer more mb/s."
+				"Doesn't require any pumps, just set each end of the pipe to either push or pull using the Configurator"
+			]
+			id: "48C17C093CE85CEF"
+			rewards: [{
+				id: "09C6B3D57AE96D1F"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "No More Copper"
+			tasks: [{
+				id: "1E7FE7ADDA474D33"
+				item: "mekanism:basic_mechanical_pipe"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3C18FE444A4971F9"]
+			description: [
+				"Used to transfer some new types of items you'll make in Mekanism."
+				""
+				"Such as Gasses and Slurries."
+			]
+			id: "79C7EAEC1E68C3FB"
+			rewards: [{
+				id: "7F96BA94FB7DCDDB"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "21F6CF3864581A91"
+				item: "mekanism:basic_pressurized_tube"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3C18FE444A4971F9"]
+			description: ["Works like a classic buildcraft pipe. So much easier."]
+			id: "75D3F7F2825A4B31"
+			rewards: [{
+				id: "5AD07877BFB260F5"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "No More belts"
+			tasks: [{
+				id: "1FBB58725D29F99F"
+				item: "mekanism:basic_logistical_transporter"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3C18FE444A4971F9"]
+			description: ["Used to transfer (well, technically Conduct) heat. This will be used in mekanism when making things such as Brine"]
+			id: "20784CCD69FBAC74"
+			rewards: [{
+				id: "0CD373D339758C52"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "345FB795D851B8C9"
+				item: "mekanism:basic_thermodynamic_conductor"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["19DAD5BC4400A75F"]
+			id: "0E23FC539CD857D8"
+			rewards: [{
+				id: "1DAD671FCEDD1287"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "06B75A58C67E198B"
+				item: "mekanism:advanced_universal_cable"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["75D3F7F2825A4B31"]
+			id: "0B77CD50CB9D2115"
+			rewards: [{
+				id: "3D327469298B908A"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "79AD6E754A5AEF9A"
+				item: "mekanism:advanced_logistical_transporter"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["48C17C093CE85CEF"]
+			id: "2EBF0563326DB303"
+			rewards: [{
+				id: "6C4812B62B5D73BD"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "4ED7EA53B37F5A8F"
+				item: "mekanism:advanced_mechanical_pipe"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["79C7EAEC1E68C3FB"]
+			id: "339ADBBA1CEB8D4A"
+			rewards: [{
+				id: "2B80AAE508EA766F"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "461494BC0A91DBE1"
+				item: "mekanism:advanced_pressurized_tube"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["20784CCD69FBAC74"]
+			id: "2BE2D4EFAE668B7F"
+			rewards: [{
+				id: "1A6E48F0DD9BD483"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "49F965FC6E2080C7"
+				item: "mekanism:advanced_thermodynamic_conductor"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2BE2D4EFAE668B7F"]
+			id: "4B3FDD997D3A900C"
+			rewards: [{
+				id: "222B05C6CEC5F83A"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "285F0A4FFE00DA7F"
+				item: "mekanism:elite_thermodynamic_conductor"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["339ADBBA1CEB8D4A"]
+			id: "75582C434EA15FFC"
+			rewards: [{
+				id: "5449EDFE8E7DB5F7"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "5397A925F96FCD72"
+				item: "mekanism:elite_pressurized_tube"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2EBF0563326DB303"]
+			id: "106EE3C54C319D12"
+			rewards: [{
+				id: "0D89393BDF2CCE46"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "66E07EF6EDB942F5"
+				item: "mekanism:elite_mechanical_pipe"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0B77CD50CB9D2115"]
+			id: "588E5F68383A24C9"
+			rewards: [{
+				id: "001665520B5BAE84"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "2BE310741A77B872"
+				item: "mekanism:elite_logistical_transporter"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0E23FC539CD857D8"]
+			id: "52669CBCDBCCE377"
+			rewards: [{
+				id: "35EBBA0CB7BFBFD7"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "5E33D1E358371362"
+				item: "mekanism:elite_universal_cable"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["52669CBCDBCCE377"]
+			id: "7BEA04068D7BE5A1"
+			rewards: [{
+				id: "073FDA563F580626"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "75FB4892C1C8D7E8"
+				item: "mekanism:ultimate_universal_cable"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["588E5F68383A24C9"]
+			id: "3CD909961895B425"
+			rewards: [{
+				id: "288DC7BFFE92F686"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "6A25FB0CEF0E39E1"
+				item: "mekanism:ultimate_logistical_transporter"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["106EE3C54C319D12"]
+			id: "4F46F71D361438D6"
+			rewards: [{
+				id: "69C2602DD456C4D7"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "11F41F23F742F685"
+				item: "mekanism:ultimate_mechanical_pipe"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["75582C434EA15FFC"]
+			id: "585835706235BBC7"
+			rewards: [{
+				id: "2CA031590391188B"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "2BD2E9321F3BD802"
+				item: "mekanism:ultimate_pressurized_tube"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4B3FDD997D3A900C"]
+			id: "7C3DC2A1D2DD478A"
+			rewards: [{
+				id: "655906348BAAD3C9"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "071159D51B7E22E7"
+				item: "mekanism:ultimate_thermodynamic_conductor"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2551E312B5FEDC7B"]
+			description: [
+				"Interestingly, the Basic Energy Cube doesn't actually have more capacity than the accumulator you (probably) already have."
+				""
+				"It can be upgraded a lot more though..."
+			]
+			id: "6C1309FB91516F02"
+			rewards: [{
+				id: "4E051F8B09DA45CB"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Buffer"
+			tasks: [{
+				id: "639BD89F42B2F3E1"
+				item: "mekanism:basic_energy_cube"
+				type: "item"
+			}]
+			title: "Energy Storage"
+			x: -1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["6C1309FB91516F02"]
+			id: "5EE763BF939F216E"
+			rewards: [{
+				id: "571FDD3CF0DDD4A0"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "Bigger Buffer"
+			tasks: [{
+				id: "04AA313047CC9444"
+				item: "mekanism:advanced_energy_cube"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["5EE763BF939F216E"]
+			id: "6AA1896D8B6D4A03"
+			rewards: [{
+				id: "59903D6754A3D06C"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			subtitle: "Even Bigger Buffer"
+			tasks: [{
+				id: "02F597CA0483B978"
+				item: "mekanism:elite_energy_cube"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["6AA1896D8B6D4A03"]
+			id: "1798CBE8C40EF270"
+			rewards: [{
+				id: "535509A10F52E17A"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			subtitle: "Biggest Buffer"
+			tasks: [{
+				id: "7FD1720999A34783"
+				item: "mekanism:ultimate_energy_cube"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["48C17C093CE85CEF"]
+			id: "5D45B089128993B7"
+			rewards: [{
+				id: "69128E019D03ECEA"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "= 4 Create Tanks"
+			tasks: [{
+				id: "0B2047C5AE8A6757"
+				item: "mekanism:basic_fluid_tank"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2EBF0563326DB303"]
+			id: "6A46278B200AB94F"
+			rewards: [{
+				id: "263B8D08684D6890"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "= 8 Create Tanks"
+			tasks: [{
+				id: "72146F4C5C4D61A2"
+				item: "mekanism:advanced_fluid_tank"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["106EE3C54C319D12"]
+			id: "26D2DB8E334F51CA"
+			rewards: [{
+				id: "456BB00070975BB8"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "= 16 Create Tanks"
+			tasks: [{
+				id: "40E1AE02604D3F33"
+				item: "mekanism:elite_fluid_tank"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4F46F71D361438D6"]
+			id: "0AB10D3F871DC7FD"
+			rewards: [{
+				id: "5A6BAED6A2756667"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "= 32 Create Tanks"
+			tasks: [{
+				id: "1E926616C0B562D2"
+				item: "mekanism:ultimate_fluid_tank"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["79C7EAEC1E68C3FB"]
+			description: ["Stores Gasses"]
+			id: "490F3041FEE219D6"
+			rewards: [{
+				id: "273692B1831D59DE"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "0C5442726E00E0E1"
+				item: "mekanism:basic_chemical_tank"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["339ADBBA1CEB8D4A"]
+			id: "761BF7D4FBDC101B"
+			rewards: [{
+				id: "71E7D36C0A5214D9"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "3899D6C63BD7D27D"
+				item: "mekanism:advanced_chemical_tank"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["75582C434EA15FFC"]
+			id: "073CBD0F6C4BD46D"
+			rewards: [{
+				id: "29A04C470BBBCE06"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "4982B8F262B328CA"
+				item: "mekanism:elite_chemical_tank"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["585835706235BBC7"]
+			id: "08B9A1C85BC74529"
+			rewards: [{
+				id: "41E611402716FBA2"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "4D2176B103CEE11E"
+				item: "mekanism:ultimate_chemical_tank"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4E6198F31E571A0C"]
+			description: ["These upgrades give your machines different attributes"]
+			icon: "mekanism:upgrade_energy"
+			id: "10157154FC667EF8"
+			rewards: [{
+				id: "055C66BEBA2283ED"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Modding your Modded-Minecraft Machines"
+			tasks: [{
+				id: "0508F612AAE85F3E"
+				title: "Mod Your Machines"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["10157154FC667EF8"]
+			id: "722A6BC05516BD34"
+			rewards: [{
+				id: "362BC7493D8E8C2F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "6CD7DCE22799ED2D"
+				item: "mekanism:upgrade_speed"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["10157154FC667EF8"]
+			id: "55FAE4D70667E27F"
+			rewards: [{
+				id: "0B1E23459F233901"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "3D312E54E991BD74"
+				item: "mekanism:upgrade_energy"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["10157154FC667EF8"]
+			id: "5F60BBBCEC96A548"
+			rewards: [{
+				id: "0315C7FF0E23140E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "54AA0E4F95EF29B1"
+				item: "mekanism:upgrade_muffling"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["10157154FC667EF8"]
+			id: "2223DA5B9627180D"
+			rewards: [{
+				id: "7947258A7516D8A4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "46A0C35F767C0CCE"
+				item: "mekanism:upgrade_stone_generator"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["10157154FC667EF8"]
+			id: "4DD4E27CACC6B043"
+			rewards: [{
+				id: "06B57FEA8E5DBCD3"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "7316E963B639A745"
+				item: "mekanism:upgrade_gas"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["697AE3ED752E353B"]
+			id: "15D55E7204898774"
+			rewards: [{
+				id: "34C3D9255DAACFFB"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "0AA6F2931E420707"
+				item: "mekanismgenerators:wind_generator"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["08D1FEC8383C598A"]
+			icon: "mekanism:modification_station"
+			id: "26DAF54521F4961D"
+			rewards: [{
+				id: "495DECD0A2443271"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "7E6E109E4C9A485C"
+				title: "Gizmos"
+				type: "checkmark"
+			}]
+			x: -9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["08D1FEC8383C598A"]
+			description: [
+				"This item is used to configure many of the items in Mekanism, from changing pipes to 'Pull' or 'Push', or rotating machines."
+				""
+				"Must Be charged"
+				""
+				"VITAL FOR MEKANISM"
+			]
+			id: "427A9E3D6C9233E6"
+			rewards: [{
+				id: "600B294B7143BAEB"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Mekanism's Wrench"
+			tasks: [{
+				id: "0748AAEF36B2F91F"
+				item: "mekanism:configurator"
+				type: "item"
+			}]
+			title: "Too Many Wrenches"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["26DAF54521F4961D"]
+			id: "04B00F6791BCFD4B"
+			rewards: [{
+				id: "160924C6D82413F6"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "270AD725263315EB"
+				item: "mekanism:energy_tablet"
+				type: "item"
+			}]
+			title: "Portable Energy"
+			x: -9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["26DAF54521F4961D"]
+			id: "23211142372D2792"
+			rewards: [{
+				id: "0C5BE060A3DE3D0B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "7A30CD769400CA44"
+				item: "mekanism:chargepad"
+				type: "item"
+			}]
+			x: -10.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"04B00F6791BCFD4B"
+				"23211142372D2792"
+			]
+			dependency_requirement: "one_completed"
+			description: ["A Mini-Robot to accompany you on your travels :)"]
+			id: "46481B4643D1BCF8"
+			rewards: [{
+				id: "5664170B74EDC171"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "25E4523E01758907"
+				item: "mekanism:robit"
+				type: "item"
+			}]
+			x: -10.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["46481B4643D1BCF8"]
+			description: [
+				"A QUARRY, A QUARRY... MY KINGDOM FOR A QUARRY."
+				""
+				"Yes, indeed it has arrived. The Quarry. "
+				""
+				"Or a weird version of one at least"
+			]
+			id: "33B2CE3A3CC4512D"
+			rewards: [{
+				id: "799692BA72B676D6"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				id: "374B038351F16FF9"
+				item: "mekanism:digital_miner"
+				type: "item"
+			}]
+			title: "A Quarry?"
+			x: -11.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["26DAF54521F4961D"]
+			description: ["The all-in-one tool"]
+			id: "529831BD033F1ED9"
+			rewards: [{
+				id: "65B3CC5C93A48B2B"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "7373B9DB2A209A5F"
+				item: "mekanism:atomic_disassembler"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["26DAF54521F4961D"]
+			id: "3E469B1AABC3DB35"
+			rewards: [{
+				id: "2C126CCB6620E378"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "42781CAA10DA6E13"
+				item: "mekanism:jetpack_armored"
+				type: "item"
+			}]
+			x: -10.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6B8ECA3CED076EC5"]
+			description: ["Certus Quartz crystals are found in geodes, like amethysts. They're also found in meteroites."]
+			icon: "ae2:certus_quartz_crystal"
+			id: "1E952E02A29B6F0B"
+			rewards: [{
+				id: "78D54DDD03AD79B1"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Shiny"
+			tasks: [
+				{
+					id: "42E38AC88DD71E7F"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+				{
+					id: "44F4C5C5196ABB9C"
+					item: "ae2:certus_quartz_dust"
+					type: "item"
+				}
+			]
+			title: "Weird Crystals"
+			x: -9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"77C61AAA40A38727"
+				"1F1D247DFB4D40AF"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				""
+				"The AE2 guide assumes you're playing vanilla AE2, however, a few of the recipes have been altered (either by me or other mods). So, its useful as a rough guide but double check the recipes with JEI."
+				""
+				"You hopefully shouldn't need to consult the guide too much, but is good to reference for a more in-depth (and better) explanation. "
+			]
+			id: "241EFFD489CBA019"
+			rewards: [{
+				id: "292952383A21A00F"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "26733C18B589E3A2"
+				item: "ae2:guide"
+				type: "item"
+			}]
+			title: "Knowledge from Another World"
+			x: -13.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["08D1FEC8383C598A"]
+			description: [
+				"Charging a Compass using a Tesla Coil will make you a Meteorite Compass. This will point to the nearest Meteor. "
+				""
+				"In the middle of the meteor, you will find a Mysterious Cube, containing Advanced Technology from another world..."
+			]
+			id: "6B8ECA3CED076EC5"
+			rewards: [{
+				id: "06C836D74DE6B7CA"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 2.0d
+			subtitle: "The Road to an ME Computer"
+			tasks: [{
+				id: "71F5DC64DE6BA5BD"
+				item: "ae2:meteorite_compass"
+				type: "item"
+			}]
+			title: "The Search For Alien Technology"
+			x: -7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6B8ECA3CED076EC5"]
+			description: ["The Presses found in the cube are invaluble! I would highly recommend making copies of them..."]
+			id: "29BFB42749982A2F"
+			rewards: [{
+				id: "4140CE131FBB6C01"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					id: "54ACF0CA51404E18"
+					item: "ae2:calculation_processor_press"
+					type: "item"
+				}
+				{
+					id: "266EA817CB20B5EE"
+					item: "ae2:engineering_processor_press"
+					type: "item"
+				}
+				{
+					id: "658E998B6A38312E"
+					item: "ae2:logic_processor_press"
+					type: "item"
+				}
+				{
+					id: "616C1BD6337E1CC1"
+					item: "ae2:silicon_press"
+					type: "item"
+				}
+			]
+			title: "Alien Technology"
+			x: -8.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["29BFB42749982A2F"]
+			description: [
+				"Now that you have obtained a full set of inscriber presses, you can make the basic processors."
+				" "
+				"These crafting ingredients are used to make a large number of ME-related devices."
+				""
+				"&o&eNote: The Logic Processor can also be used as a shortcut to Circuit Boards, making Mekanism's Steel Casings MUCH easier to craft&r&r"
+			]
+			id: "1F1D247DFB4D40AF"
+			rewards: [{
+				id: "6CA1B98A52ECF84E"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					id: "00B3B221DA206C3E"
+					item: "ae2:logic_processor"
+					type: "item"
+				}
+				{
+					id: "77B1D4F723939D5B"
+					item: "ae2:calculation_processor"
+					type: "item"
+				}
+				{
+					id: "617DD29477657106"
+					item: "ae2:engineering_processor"
+					type: "item"
+				}
+			]
+			title: "Advanced Processing"
+			x: -9.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1E952E02A29B6F0B"]
+			description: ["You can charge Certus Quartz in a Tesla Coil to make Charged Certus Quartz!"]
+			id: "1B9A9D33FA8F538A"
+			rewards: [{
+				id: "5AC43E16777E06CA"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "542785290F4F825F"
+				item: "ae2:charged_certus_quartz_crystal"
+				type: "item"
+			}]
+			title: "Zappy Weird Crystals"
+			x: -10.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1B9A9D33FA8F538A"]
+			description: [
+				"You can make fluix crystals by throwing Nether Quartz, Redstone, and a Charged Fluix Crystal into water and waiting for them to combine. "
+				""
+				"This Takes A While."
+				""
+				"Or, you can agitate the mixture in a Create Basin and get it done much quicker."
+			]
+			icon: "ae2:fluix_crystal"
+			id: "77C61AAA40A38727"
+			rewards: [{
+				id: "3646739D0D22BDF6"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [
+				{
+					id: "73884A60ABE8C45B"
+					item: "ae2:fluix_crystal"
+					type: "item"
+				}
+				{
+					id: "607E25A56E711425"
+					item: "ae2:fluix_dust"
+					type: "item"
+				}
+			]
+			x: -11.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["241EFFD489CBA019"]
+			description: ["The one thing the ME Guide doesn't tell you (silly guide), is that the secret sauce behind the ME system is the Teleportation Core. This bad boy is what lets you convert matter to energy (and vice versa). 'How?' you say? Good Question."]
+			id: "0E65DC6D881CC462"
+			rewards: [{
+				id: "58AB48FACBBD2922"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "Lost in Translation"
+			tasks: [{
+				id: "1030284D2A957884"
+				item: "mekanism:teleportation_core"
+				type: "item"
+			}]
+			title: "Missing Pages"
+			x: -14.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5A3C8C512320022A"]
+			dependency_requirement: "one_completed"
+			description: [
+				"Perhaps the most important component of the ME system."
+				"In this storage drive you, you will put in Storage Cells. The Drive can hold up to 10 storage cells in a single block (and a single channel). "
+			]
+			hide_dependency_lines: false
+			id: "73F6FC0E18923FBC"
+			rewards: [{
+				id: "03B59C45DE704570"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "5BC6003771ECCDFE"
+				item: "ae2:drive"
+				type: "item"
+			}]
+			title: "The Storage"
+			x: -17.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["0E65DC6D881CC462"]
+			description: [
+				"ME Cables are what connect different components of your ME network together. Glass cables (and their covered counterparts) can carry up to 8 channels along a single section of cabling. "
+				""
+				"Covered cables can be upgraded to Dense Cables, capable of carrying up to 32 channels."
+			]
+			id: "6A50325BF073C25F"
+			rewards: [{
+				id: "700729BCAEBEAB96"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				count: 8L
+				id: "16E2B1C48A2BAA11"
+				item: { Count: 8, id: "ae2:fluix_glass_cable" }
+				type: "item"
+			}]
+			title: "ME Cabling"
+			x: -15.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6A50325BF073C25F"]
+			id: "36652E86B3D192A6"
+			rewards: [{
+				id: "713D3F7513799CBE"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [
+				{
+					id: "343C20636D71AFA1"
+					item: "ae2:fluix_covered_cable"
+					type: "item"
+				}
+				{
+					id: "3E461035AA8C6B99"
+					item: "ae2:fluix_covered_dense_cable"
+					type: "item"
+				}
+			]
+			x: -16.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["36652E86B3D192A6"]
+			description: ["Smart Cables (and Dense Smart Cables) are identical to normal calbes except they show the number of active channels running through them"]
+			id: "2B4DE039BDF596DF"
+			rewards: [{
+				id: "5756CF6507A30946"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "0383A0956A544294"
+				item: "ae2:fluix_smart_cable"
+				type: "item"
+			}]
+			x: -17.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6A50325BF073C25F"]
+			description: [
+				"In AE2, every ME network has a certain number of channels available. This simply means how many network-controlled devices can fit on the whole network."
+				""
+				"As a rule of thumb, any device that handles ME data directly (items stored in the network), or is an I/O, will take up a channel. "
+				""
+				"ME systems that do not have an ME Controller can support a maximum of 8 channels."
+			]
+			id: "4267733212EB1B22"
+			rewards: [{
+				id: "1748ADDCAD34F256"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "im a fucking mindreader"
+			tasks: [{
+				id: "6B58103C00EDD878"
+				title: "What Are Channels?"
+				type: "checkmark"
+			}]
+			x: -17.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0E65DC6D881CC462"]
+			description: [
+				"The controller supplies and ME Network with a far larger number of channels. It gives 32 channels out of each face (for a total of 216 channels)."
+				""
+				"That's only for a single-block controller!"
+				""
+				"It can also be a multiblock. It can take up to 7x7x7 space in any direction, but is freeform within those constraints. Each individual block can provide its own set of channels, so long as no single controller is surrounded by 4 other blocks on the same plane. (look up pictures for best arrangement)."
+				""
+				"A single ME network can only contain 1 multiblock."
+			]
+			id: "5A3C8C512320022A"
+			rewards: [{
+				id: "5BB07D16230AE47C"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			subtitle: "Fat Controller"
+			tasks: [{
+				id: "2C7410C599916CB1"
+				item: "ae2:controller"
+				type: "item"
+			}]
+			title: "You'll be wanting one of these"
+			x: -15.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["0E65DC6D881CC462"]
+			description: [
+				"Terminals provide access to the ME network. "
+				""
+				"The Standard Terminal lists everything in the network out in one inventory."
+				"The Crafting Terminal adds a convenient crafting grid in there as well!"
+			]
+			id: "3160010BC23FA4AE"
+			rewards: [{
+				id: "7970B55CACB7AC4E"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "[Linux Joke Here]"
+			tasks: [
+				{
+					id: "3E988DEB2B4BC9A7"
+					item: "ae2:terminal"
+					type: "item"
+				}
+				{
+					id: "26CC4F9A01ADF17C"
+					item: "ae2:crafting_terminal"
+					type: "item"
+				}
+			]
+			x: -16.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["26DAF54521F4961D"]
+			description: ["The Pocket GPS will allow you to have a configurable minimap HUD on your screen. Press M for a world map, B to set waypoints."]
+			id: "64D3D4D83CE7997E"
+			rewards: [{
+				id: "79C66F646E7C2FB5"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "I can see clearly now the Tech has come"
+			tasks: [{
+				id: "76FA84EB110BD8D3"
+				item: {
+					Count: 1
+					id: "pocketgps:gps"
+					tag: {
+						energy: 40000
+						toggle_gps: 1b
+					}
+				}
+				type: "item"
+			}]
+			x: -9.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"4267733212EB1B22"
+				"73F6FC0E18923FBC"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"Each individual cell has a certain capacity dictated by the component that the cell has been crafted with."
+				""
+				"The first of the components is the 1k ME Sotrage Component. It provides 1024 'bytes' of storage for a given cell"
+			]
+			id: "20FEF28276D53D35"
+			rewards: [{
+				id: "6B0937A8BDA80E55"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "The first kilobyte"
+			tasks: [{
+				id: "0293FE35C4A748DC"
+				item: "ae2:cell_component_1k"
+				type: "item"
+			}]
+			title: "Making your first storage cell"
+			x: -18.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["20FEF28276D53D35"]
+			description: [
+				"With your storage component, you can craft a 1k ME Item Storage Cell to start your digital item storage system. You will most likely want the majority of your storage to be for items, so you'll want to make a few ME Item Storage Cells. "
+				""
+				"ME Item Storage Cells can each hold up to 63 different TYPES of item. Each new type of item added to the a cell will take up a certain fraction of the storage cell's total capacity in bytes. For each type already present, 1 'byte' counts for 8 items of that same type."
+				""
+				"As an example, a 1k Item Storage Cell containing only cobblestone can hold up to 8128 cobblestone (8*1024 bytes - 8 bytes/type * 1 type)"
+				""
+				"If a cell is empty, it can be repurposed by disassembling it into its respective component and housing (right clicking in the air while sneaking)"
+			]
+			id: "7FA779269AA35B7B"
+			rewards: [{
+				id: "5B5FCD132DDDA909"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Who Needs Chests?"
+			tasks: [{
+				id: "42F5393F063D98C9"
+				item: {
+					Count: 1
+					id: "ae2:item_storage_cell_1k"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "Digital Items"
+			x: -19.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7FA779269AA35B7B"]
+			description: [
+				"You can store fluids digitally too! Replacing Tanks with Data. "
+				""
+				"1 byte = 8 buckets (8000 mb), which is 1 Create tank"
+				""
+				"So, for this one drive, you can store, like, 8000 Create Tanks worth of fluid!"
+			]
+			id: "26021981942E9F0D"
+			rewards: [{
+				id: "4CF186F2E34C00A9"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "Who Needs Tanks?"
+			tasks: [{
+				id: "066E8544FA2E9B32"
+				item: {
+					Count: 1
+					id: "ae2:fluid_storage_cell_1k"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "Digital Fluids"
+			x: -21.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7FA779269AA35B7B"]
+			description: ["Works very similar to fluid storage. But for chemicals. "]
+			id: "7E7092A9C2587B5A"
+			rewards: [{
+				id: "23AA3C7288772FD4"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "Who Needs Chemical Tanks?"
+			tasks: [{
+				id: "64486F32C5A01C70"
+				item: {
+					Count: 1
+					id: "appmek:chemical_storage_cell_1k"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "Digital Chemicals"
+			x: -20.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7FA779269AA35B7B"]
+			description: [
+				"These storage cells have an interface o them so you can access the on the go (if they're charged). Scalable, so you could eventaully have HUGE backpacks."
+				""
+				"They also come in Fluid and Chemical variants."
+			]
+			id: "354F430DF24F9C48"
+			rewards: [{
+				id: "12C64AC0AEB626ED"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "Easier on the knees"
+			tasks: [{
+				id: "135F21575B308517"
+				item: {
+					Count: 1
+					id: "ae2:portable_item_cell_1k"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "Digital Backpacks"
+			x: -20.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["20FEF28276D53D35"]
+			id: "78869256EEAF93D2"
+			rewards: [{
+				id: "4E03BEE4CFAE50B4"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "x4"
+			tasks: [{
+				id: "533AFFFB65954869"
+				item: "ae2:cell_component_4k"
+				type: "item"
+			}]
+			x: -19.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["78869256EEAF93D2"]
+			id: "7BC5517DDBB16EB5"
+			rewards: [{
+				id: "3A64E1E0D68A30B1"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "x4^2"
+			tasks: [{
+				id: "0BF3F6929AB71680"
+				item: "ae2:cell_component_16k"
+				type: "item"
+			}]
+			x: -20.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7BC5517DDBB16EB5"]
+			id: "19ABE5043BBC720B"
+			rewards: [{
+				id: "713BBE2F7106FADF"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			subtitle: "x4^3"
+			tasks: [{
+				id: "1CF65EA078B47499"
+				item: "ae2:cell_component_64k"
+				type: "item"
+			}]
+			x: -21.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["19ABE5043BBC720B"]
+			id: "16DA116401056286"
+			rewards: [{
+				id: "1A181B5DA2664F63"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			subtitle: "x4^4"
+			tasks: [{
+				id: "562070B729C3114D"
+				item: "ae2:cell_component_256k"
+				type: "item"
+			}]
+			x: -22.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["5A3C8C512320022A"]
+			description: ["You'll want to return to these quests when you have a working ME system, beyond here lies higher-tier AE2"]
+			id: "2E0FF12F6B8D97BE"
+			rewards: [{
+				id: "0F898EC58CA3943D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "720FB21C1F786A56"
+				title: "More AE2 Stuff"
+				type: "checkmark"
+			}]
+			x: -16.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2E0FF12F6B8D97BE"]
+			description: [
+				"You can access your ME system wirelessly by connecting a Wireless Access Point to the ME network. The range depends on how many Wireless Boosters are inserted into the access point."
+				""
+				"You will need a Wireless Terminal in your inventory to access the ME inventory. It must first be linked to the network by placing it into the top-right slot of the Wireless Access Point, If it is not linked to the network, or is out of range or power, it will not work."
+				""
+				"Wireless Terminals can also be upgraded with energy cards to give a longer battery life."
+			]
+			icon: "ae2:wireless_terminal"
+			id: "176059F5DA5E775E"
+			rewards: [{
+				id: "0847B3C1A2AB0FDC"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			subtitle: "We will fight them on the beaches..."
+			tasks: [
+				{
+					id: "1FE47378424ADFB1"
+					item: "ae2:wireless_access_point"
+					type: "item"
+				}
+				{
+					id: "4E8E50ACE23F5A7B"
+					item: "ae2:wireless_booster"
+					type: "item"
+				}
+				{
+					id: "69C48F7EE6F0EC70"
+					item: "ae2:wireless_terminal"
+					type: "item"
+				}
+				{
+					id: "2B38035941529C1A"
+					item: "ae2:wireless_crafting_terminal"
+					type: "item"
+				}
+			]
+			title: "The Wireless"
+			x: -16.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2E0FF12F6B8D97BE"]
+			description: [
+				"How about expanding the ME Network itself wirelessly? Accessing it across dimensions??"
+				""
+				"Well, this will require a Quantum Entagled Singularity! Shouldnt be too hard... (this may also have...other uses)"
+				""
+				"The first step is the Matter Condenser, this is essentially a trash can. When fitted with a storage component, however"
+			]
+			id: "15FDC496F178DD24"
+			rewards: [{
+				id: "7033EE74799004CF"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "6F94E8E3E006BF85"
+				item: "ae2:condenser"
+				type: "item"
+			}]
+			title: "Dimensional Hoarding"
+			x: -17.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["15FDC496F178DD24"]
+			description: ["Matterballs are made by shoving loads of items in the matter condensor"]
+			id: "4C8B289B4C3307BF"
+			rewards: [{
+				id: "290BAACB2C490798"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "29FEF38D8BA36459"
+				item: "ae2:matter_ball"
+				type: "item"
+			}]
+			x: -17.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["15FDC496F178DD24"]
+			description: [
+				"When using a 64k storge component, the matter condesor compresses so much matter into a tiny space, that"
+				""
+				"A Singularity forms"
+			]
+			id: "5AD4CF8CD5B7A186"
+			rewards: [{
+				id: "2FB86935C99D90B4"
+				type: "xp_levels"
+				xp_levels: 70
+			}]
+			tasks: [{
+				id: "6FD27DB551B9E7F5"
+				item: "ae2:singularity"
+				type: "item"
+			}]
+			x: -18.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["115CB9416126DB7A"]
+			description: ["Into the realms of Sci-Fi"]
+			id: "7CFD8F567034F62F"
+			rewards: [{
+				id: "70F232E2B814AB82"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "6710EAC4F8A739EF"
+				item: "ae2:quantum_entangled_singularity"
+				type: "item"
+			}]
+			title: "Quantum entanglement"
+			x: -20.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["5AD4CF8CD5B7A186"]
+			description: ["See what happens when you throw it on the ground with a piece of ender dust. You'll have to deal some damage to the surroundings, but AE2 offeres its own Tiny TNT to minimise that."]
+			icon: "ae2:ender_dust"
+			id: "115CB9416126DB7A"
+			rewards: [{
+				id: "41D08F8C4C0EC178"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [
+				{
+					id: "6073DF938372EE69"
+					item: "ae2:tiny_tnt"
+					type: "item"
+				}
+				{
+					id: "2651DA01174784EC"
+					item: "ae2:ender_dust"
+					type: "item"
+				}
+			]
+			title: "Blowing up a heavy thing"
+			x: -19.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["7CFD8F567034F62F"]
+			description: [
+				"These quantum-entagled singularities are usedto link together a ring-shaped device known as a Quantum Network Bridge."
+				""
+				"When two of these individual rings have been linked, and jumpstarted with some AE power, an ME network can be expanded, wirelessly, from either side of the bridge. Across both long distances and across dimensionals"
+			]
+			id: "0FB91185FECAF3A9"
+			rewards: [{
+				id: "2F6C2852B218A7D8"
+				type: "xp_levels"
+				xp_levels: 30
+			}]
+			subtitle: "Sci-Fact"
+			tasks: [
+				{
+					count: 16L
+					id: "751956E054C7ABDB"
+					item: { Count: 16, id: "ae2:quantum_ring" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5D946132040005D5"
+					item: { Count: 2, id: "ae2:quantum_link" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "63B73D3184723D2B"
+					item: { Count: 2, id: "ae2:quantum_entangled_singularity" }
+					type: "item"
+				}
+			]
+			title: "Quantum Network Bridge"
+			x: -22.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["2E0FF12F6B8D97BE"]
+			description: [
+				"The ME Interface allows any item/fluid/etc to be piped externally into it, which is then automatically stored in the ME Network it's connected to. "
+				""
+				"As an output device, the interface can be told to keep its own buffer inventory full of a particular item/fluid type. Which, if its inventory is being emptied by an external device, will constantly draw it from the ME system."
+				""
+				"Genius!"
+				""
+				"This block will allow your ME system to integrate seamlessly into any farms you have."
+			]
+			id: "39A7BA6FB3EB6C86"
+			rewards: [{
+				id: "5A7EB1D9DC29096C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "this is fucking cool"
+			tasks: [{
+				id: "0DBB92F1F4084D54"
+				item: "ae2:interface"
+				type: "item"
+			}]
+			title: "Hive Mind Base Incoming"
+			x: -15.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["39A7BA6FB3EB6C86"]
+			description: ["Export buses spit items out"]
+			id: "5928D7855779CC5A"
+			rewards: [{
+				id: "208F8F4963D1C44A"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "6272BE415B9706F5"
+				item: "ae2:export_bus"
+				type: "item"
+			}]
+			x: -15.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["39A7BA6FB3EB6C86"]
+			description: [
+				"Import buses suck items in."
+				""
+				"can be filtered"
+			]
+			id: "7D85AF3627312388"
+			rewards: [{
+				id: "74C3F5C01CDE737C"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "4BE1D27ADA923AFD"
+				item: "ae2:import_bus"
+				type: "item"
+			}]
+			x: -14.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["39A7BA6FB3EB6C86"]
+			description: ["The storage bus, when facing an external storage container, will allow the container to be used as though it were part of the ME Network. "]
+			id: "1448CA9FB3E8D056"
+			rewards: [{
+				id: "65D0AAD540431195"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "32FC80D0F82AD218"
+				item: "ae2:storage_bus"
+				type: "item"
+			}]
+			x: -14.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["2E0FF12F6B8D97BE"]
+			description: [
+				"Ok you know what? Life's too short. "
+				""
+				"There is a really OP autocrafting system using the ME Network. But I've never taken the time to sit down and figure it out. If you want to, go knock yourself out."
+				""
+				"There are good guides on YT for it."
+			]
+			id: "6F7F23A29DA38BD6"
+			tasks: [{
+				id: "78C41328807A7417"
+				title: "ME Autocrafting"
+				type: "checkmark"
+			}]
+			x: -15.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["6F7F23A29DA38BD6"]
+			description: ["its something to do with pattern providers"]
+			id: "144C727EA43E5270"
+			rewards: [{
+				id: "29D994FB36CE88A7"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "520F35C8D99DB084"
+				item: "ae2:pattern_provider"
+				type: "item"
+			}]
+			x: -13.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["241EFFD489CBA019"]
+			id: "02523A5E6DC4B919"
+			rewards: [{
+				id: "55BA0A4035F7CEF7"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Alien Gear"
+			tasks: [{
+				id: "507872F9B5566A52"
+				item: "ae2:certus_quartz_wrench"
+				type: "item"
+			}]
+			x: -14.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["02523A5E6DC4B919"]
+			id: "642F7E6F471DC458"
+			rewards: [{
+				id: "61057217E590AB0B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "more alien gear"
+			tasks: [{
+				id: "5683C5921CB1E8C3"
+				item: "ae2:network_tool"
+				type: "item"
+			}]
+			x: -15.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["638547452AFAEFB7"]
+			description: [
+				"In mekansim, you can up to 5x (quintuple!) your ore. This full setup is beyond here, and I highly recommend you give it a go, but I haven't gated any further progression behind it."
+				""
+				"It's hard work, but you get a shit ton of ingots."
+			]
+			icon: "mekanism:crystal_iron"
+			id: "619B654E202314D8"
+			rewards: [{
+				id: "5188FFA78BAFE607"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "685956A13D490821"
+				title: "This Way for more Ore Multiplication ^ "
+				type: "checkmark"
+			}]
+			title: "Further Ore Multiplication"
+			x: -3.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["673C53D63C0ED71D"]
+			description: ["can be turned into FE using the bio generator"]
+			id: "2B49000BA000E4DD"
+			rewards: [{
+				id: "46ED61DA1BCF7853"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "5B7D9C7A1CB60DE8"
+				item: "mekanism:bio_fuel"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["31A801C3FED0E7D7"]
+			id: "4DB4F86B3CAC081C"
+			rewards: [{
+				id: "093D1496F60AE77E"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "3D5DDF8A1EBD37A1"
+				item: "mekanism:substrate"
+				type: "item"
+			}]
+			x: -7.5d
+			y: -13.0d
+		}
+		{
+			dependencies: ["2B49000BA000E4DD"]
+			description: [
+				"remember that hydrogen you made earlier?"
+				""
+				"you can combine it with water and biofuel to make substrate, it also makes ethylene as a co-product!"
+				""
+				"Many more useful things can be made in the reaction chamber"
+			]
+			id: "31A801C3FED0E7D7"
+			rewards: [{
+				id: "7DE266F5806558A4"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "480C02031BBB958E"
+				item: "mekanism:pressurized_reaction_chamber"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["31A801C3FED0E7D7"]
+			id: "1EC78CAEF0415EBE"
+			rewards: [{
+				id: "2DA4E52BD027CFF4"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "5E0A3C0BA2C40C62"
+				item: "mekanism:dust_sulfur"
+				type: "item"
+			}]
+			x: -8.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["4DB4F86B3CAC081C"]
+			description: ["Combining Oxygen, ethylene, and substrate in Pressurized Reaction Chamber will create a HDPE Pellet"]
+			id: "6A4BC8DC33C78F3F"
+			rewards: [{
+				id: "5B6DFDA02CC0CB31"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2078B6751D08B69B"
+				item: "mekanism:hdpe_pellet"
+				type: "item"
+			}]
+			title: "Better Plastic?"
+			x: -8.5d
+			y: -14.0d
+		}
+		{
+			dependencies: ["6A4BC8DC33C78F3F"]
+			id: "2820A1862BCB169A"
+			rewards: [{
+				id: "7E9142A3D4C40F07"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "4DE8B9110F169682"
+				item: "mekanism:hdpe_sheet"
+				type: "item"
+			}]
+			x: -9.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["697AE3ED752E353B"]
+			description: [
+				"There is also fission (and fusion) power in mekanism. It gives you insane power but also is insanely complicated. Feel free to explore it though."
+				""
+				"There aren't any quests on it though."
+			]
+			id: "4870E44644DC8312"
+			rewards: [{
+				id: "55809F30524AD12F"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "2A59299002745A9C"
+				title: "Nuclear Fission"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["2820A1862BCB169A"]
+			id: "42C8055BC25FC620"
+			rewards: [{
+				id: "0844C3AC5261505F"
+				type: "xp_levels"
+				xp_levels: 40
+			}]
+			subtitle: "Can't fly too close to the sun with these bad boys"
+			tasks: [{
+				id: "2CAC79A03CDCCAB7"
+				item: {
+					Count: 1
+					id: "mekanism:hdpe_elytra"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -11.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["638547452AFAEFB7"]
+			description: [
+				"Getting to the moon will unlock a vast, untapped source of ore and minerals for you. No more will you long for many metals."
+				""
+				""
+				"You'll notice that quite a few recipes in JEI are harde- Have &ochanged&r from the book. This is because I am striving for true realism."
+				""
+				"You're welcome."
+				""
+				"Hopefully you'll only need to reference it occasionally "
+			]
+			id: "13D1727A4F1564E2"
+			rewards: [{
+				id: "7ACEB8508EA5D313"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "rsquare"
+			subtitle: "That's one small block for Steve..."
+			tasks: [{
+				id: "7AFBF1B589CA7EA5"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "ad_astra:astrodux"
+					}
+				}
+				type: "item"
+			}]
+			title: "Space Time?"
+			x: -6.0d
+			y: -15.0d
+		}
+		{
+			dependencies: [
+				"2820A1862BCB169A"
+				"13D1727A4F1564E2"
+			]
+			description: [
+				"If you want to go to space you'll need fuel. And not just any fuel! You're going to need extra special rocket Fuel made using this bespoke refinery."
+				""
+				"Feed it any crude oil"
+			]
+			id: "41BE2467C10D64B2"
+			rewards: [{
+				id: "5FAD982E5C467FEB"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "03F55C7F5DC5EE97"
+				item: "ad_astra:fuel_refinery"
+				type: "item"
+			}]
+			title: "A rocket need fuel"
+			x: -7.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["41BE2467C10D64B2"]
+			id: "080C950668EC1869"
+			rewards: [{
+				id: "53662342C7A7BCC0"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "The Cocaine of the Fuel World"
+			tasks: [{
+				id: "03B2199FC92A537B"
+				item: "ad_astra:fuel_bucket"
+				type: "item"
+			}]
+			title: "Rocket Fuel"
+			x: -6.0d
+			y: -17.0d
+		}
+		{
+			dependencies: ["41BE2467C10D64B2"]
+			description: [
+				"needs to have a view of the sky when rocket launches"
+				""
+				"Make sure to bring a spare!"
+			]
+			id: "5868255A06D8A279"
+			rewards: [{
+				id: "1646F1D414969540"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "38846C4F1BA42677"
+				item: "ad_astra:launch_pad"
+				type: "item"
+			}]
+			title: "A rocket Needs a Launch Pad"
+			x: -8.0d
+			y: -17.0d
+		}
+		{
+			dependencies: ["5868255A06D8A279"]
+			icon: {
+				Count: 1
+				id: "ad_astra:space_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2C1769FC65D6CAB7"
+			rewards: [{
+				id: "1996722512AF9581"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "Just like Katy Perry"
+			tasks: [
+				{
+					id: "3EB6667087DEF0C1"
+					item: {
+						Count: 1
+						id: "ad_astra:space_suit"
+						tag: {
+							BotariumData: {
+								StoredFluids: [{
+									Amount: 1000L
+									Fluid: "ad_astra:oxygen"
+								}]
+							}
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6118BE8699978CB0"
+					item: {
+						Count: 1
+						id: "ad_astra:space_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "211B81064DD9CCE6"
+					item: {
+						Count: 1
+						id: "ad_astra:space_pants"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "22704537BC358661"
+					item: {
+						Count: 1
+						id: "ad_astra:space_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "You need an outfit"
+			x: -9.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["2C1769FC65D6CAB7"]
+			description: [
+				"This special Reactor provides the pressures needed for these tanks."
+				""
+				"Supply it with water to get oxygen out. And load it into tanks straight from the machine."
+				""
+				"When you go up make sure to take lots spare"
+			]
+			icon: {
+				Count: 1
+				id: "ad_astra:gas_tank"
+				tag: { }
+			}
+			id: "272B7E20615144DC"
+			rewards: [{
+				id: "0DDE9D5B09FC719E"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			subtitle: "*Darth Vader Noises*"
+			tasks: [
+				{
+					id: "4477A6AE3809B059"
+					item: "ad_astra:oxygen_loader"
+					type: "item"
+				}
+				{
+					id: "3471A5A46287D60A"
+					item: {
+						Count: 1
+						id: "ad_astra:large_gas_tank"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "29513AE1A0CD8202"
+					item: {
+						Count: 1
+						id: "ad_astra:gas_tank"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			title: "You need to breath"
+			x: -10.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["5868255A06D8A279"]
+			description: [
+				"How do you go about making a rocket engine? Where do you get that kind of &opower&r?"
+				""
+				"In a flash of divine inspiration. You realise that the secret lies in ancient magic."
+				""
+				"There are tales of a terrible foe deep in the nether."
+				""
+				"The &6Ignis&r."
+				""
+				"This demon holds the secret fire that will launch you to the stars."
+			]
+			id: "43D98EE2C3E7CAB0"
+			rewards: [{
+				id: "7032A019E9BD3397"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "355DF5B4DBDD7093"
+				type: "checkmark"
+			}]
+			title: "A Rocket needs an engine"
+			x: -7.0d
+			y: -18.0d
+		}
+		{
+			dependencies: [
+				"0A0D862EB66FD6C4"
+				"43D98EE2C3E7CAB0"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"The ignitium-powered engine will provide the monumental thrust you require to achieve orbit.. "
+				""
+				"Also make sure you keep that spare one as well, these bad boys are hard to come by"
+			]
+			id: "4CB10F7C5EE2867E"
+			rewards: [{
+				id: "609AB9BC20FD21C5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "rsquare"
+			subtitle: "Harnessing Magical Heat"
+			tasks: [{
+				id: "7587296547D42B96"
+				item: "ad_astra:steel_engine"
+				type: "item"
+			}]
+			title: "A Rocket Engine!"
+			x: -7.0d
+			y: -21.0d
+		}
+		{
+			dependencies: ["43D98EE2C3E7CAB0"]
+			description: ["The Eye of Flame will guide you the Burning Arena, where the Ignis and his Minions live, as an Ender Eye would to the End Portal."]
+			id: "2BD3480B8EC74514"
+			rewards: [{
+				id: "70BC5BD792A7019C"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Thought this was a Tech-Only tree did you? noob"
+			tasks: [{
+				id: "221B8056D8EFBB5A"
+				item: "cataclysm:flame_eye"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -19.0d
+		}
+		{
+			dependencies: ["2BD3480B8EC74514"]
+			description: [
+				"The Ignis is guarded by Ignited Revenants, who are minibosses in their own right."
+				""
+				"When killed, they will drop Burning Ashes."
+				""
+				"Once you have these, use them on the Alter of Fire to summon the Ignis."
+				""
+				"This will be a hard fight."
+				""
+				"He has 6750 Hearts. "
+				""
+				"But his movements may be predictable."
+				""
+				"&oWith all the advanced technology you have, and advanced magic you've researched, this should be a walk in the park!!&r"
+			]
+			id: "3DB1060356D75509"
+			rewards: [{
+				id: "133E6A88F6D7305C"
+				type: "xp_levels"
+				xp_levels: 30
+			}]
+			tasks: [{
+				id: "312EB957F009AC82"
+				item: "cataclysm:burning_ashes"
+				type: "item"
+			}]
+			title: "Good Luck"
+			x: -5.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["3DB1060356D75509"]
+			description: ["You have your prize"]
+			id: "0A0D862EB66FD6C4"
+			rewards: [{
+				id: "5CFCB192693E527B"
+				type: "xp_levels"
+				xp_levels: 70
+			}]
+			subtitle: "The Ignis defeated"
+			tasks: [{
+				id: "3F5C6B827EFB0C6E"
+				item: "cataclysm:ignitium_ingot"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -21.0d
+		}
+		{
+			dependencies: ["4CB10F7C5EE2867E"]
+			id: "7C8ED1EC79BEA91E"
+			rewards: [{
+				id: "08BE5D9B52D117E0"
+				type: "xp_levels"
+				xp_levels: 70
+			}]
+			shape: "rsquare"
+			subtitle: "To the MOON!"
+			tasks: [{
+				id: "2D042974814EE49A"
+				item: {
+					Count: 1
+					id: "ad_astra:tier_1_rocket"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "Saturn V"
+			x: -7.0d
+			y: -22.5d
+		}
+		{
+			dependencies: ["7C8ED1EC79BEA91E"]
+			icon: "ad_astra:moon_globe"
+			id: "11EA89B1C3FE8898"
+			rewards: [{
+				id: "085CAEF81B0AA1F7"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			shape: "rsquare"
+			size: 2.0d
+			subtitle: "Explore strange new worlds; seek out new life and new civilizations; boldy go where no one has gone before."
+			tasks: [{
+				id: "3762A27FA3157CE3"
+				title: "Onward to the Space Age!"
+				type: "checkmark"
+			}]
+			title: "Onwards to the Space Age!"
+			x: -7.0d
+			y: -24.5d
+		}
+		{
+			dependencies: ["080C950668EC1869"]
+			description: [
+				"Place a Fuel Loader next to your launchpad."
+				""
+				"When you pump fuel into it, it will automatically load the fuel into your rocket."
+				""
+				"Otherwise, you will have to add the fuel manually, bucket by bucket. Which you are more than welcome to do."
+			]
+			id: "25F40F733BD67B81"
+			rewards: [{
+				id: "7C5D5A9BD927BD8A"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "54F9292621AA420E"
+				item: "ad_astra_giselle_addon:fuel_loader"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -17.0d
+		}
+		{
+			dependencies: ["619B654E202314D8"]
+			description: [
+				"&lThere are two ways to make Brine in this Modpack.&r"
+				""
+				"1) "
+				"Smelting a &3Ghast Tear&r will yield you some Salt. Expensive salt, that. "
+				""
+				"This will be your 'seed' salt."
+				""
+				"Then, mix this salt with a bucket (1000mb) of water in a heated mixer to make 50mb of brine. "
+				"Split this brine and Superheat 25mb of it to yield you 1 salt back, and repeat the previous step."
+				" "
+				"This gives an overall conversion of 1000 mb Water : 25 mb of Brine."
+				""
+				"Does this break conservation of mass? Yes. "
+				"So do infinite water pools, get over it. "
+				""
+				"2)"
+				"Use Mekanism's &6Thermal Evaporation Plant&r multiblock to produce Brine directly from Water and Heat. This multiblock shouldn't be too difficult to setup. But may require a youtube tutorial. It is much more 'tech-ie' than the Create Method."
+				""
+				"Yields a conversion ratio of 1000 mb Water : 100 mb of Brine. "
+				""
+				"Use either method, your choice."
+			]
+			icon: "mekanism:brine_bucket"
+			id: "1A500DBF6675A236"
+			rewards: [{
+				id: "21751C37EA6728B7"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "Freezes at 0F"
+			tasks: [{
+				id: "3B18EAAC2004929D"
+				title: "Making Brine"
+				type: "checkmark"
+			}]
+			title: "Making Brine"
+			x: -2.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["1A500DBF6675A236"]
+			id: "488FD73EF5BEB710"
+			rewards: [{
+				id: "697518D574ABD7F7"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Salt from Tears"
+			tasks: [{
+				id: "7520DA2E6B5D0262"
+				item: "minecraft:ghast_tear"
+				type: "item"
+			}]
+			title: "Create Route"
+			x: -1.0d
+			y: -17.0d
+		}
+		{
+			dependencies: ["1A500DBF6675A236"]
+			description: [
+				"&oNOTE: You may notice in the JEI recipe for Brine via Evaporation that it can accept Biofuel as well as water. This is a bug, Mekanism thinks that Biofuel is tagged as water. &r"
+				""
+				"&oI can't fix it. I've tried.&r"
+				""
+				"&oIf you want to RUIN your immersion and make brine from oil go for it I don't give a fuck.&r"
+			]
+			icon: "mekanism:thermal_evaporation_controller"
+			id: "510A3062B3F62D11"
+			rewards: [{
+				id: "3CAF8E38362A49E6"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Salt from Tech"
+			tasks: [
+				{
+					count: 70L
+					id: "2BD4DE6A7B4DE379"
+					item: "mekanism:thermal_evaporation_block"
+					type: "item"
+				}
+				{
+					id: "3EEF7B8872F09CBE"
+					item: "mekanism:thermal_evaporation_controller"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7E310A79176EE0C2"
+					item: "mekanism:thermal_evaporation_valve"
+					type: "item"
+				}
+				{
+					id: "04AB131451578F23"
+					item: "mekanism:resistive_heater"
+					type: "item"
+				}
+			]
+			title: "Mekanism Route"
+			x: -1.0d
+			y: -15.0d
+		}
+		{
+			dependencies: [
+				"488FD73EF5BEB710"
+				"510A3062B3F62D11"
+			]
+			dependency_requirement: "one_completed"
+			id: "4AAB032E4C1F8FA1"
+			rewards: [{
+				id: "78147D7644F3BA6B"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			subtitle: "Dead Seawater"
+			tasks: [{
+				id: "6B057236C1590A86"
+				item: "mekanism:brine_bucket"
+				type: "item"
+			}]
+			title: "Brine"
+			x: 0.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["4AAB032E4C1F8FA1"]
+			description: [
+				"Run &6Brine&r through and &aElectrolytic Separator&r to make:"
+				""
+				"&2Chlorine&r"
+				""
+				"and "
+				""
+				"&3Sodium&r"
+				""
+				"The &3Sodium&r doesn't have much use, unless you want to look into Nuclear Fission."
+				"The &2Chlorine&r is what we're after!"
+				""
+				"&oNOTE: When you do this, your outputs will be classed as chemicals, and will require Pressurized Tubes to move them around, and Chemical Tanks to store them.&r"
+			]
+			id: "7ED171436D2D5E62"
+			rewards: [{
+				id: "6F3C1CCF0737D717"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "5F365A5237A54E4D"
+				title: "Chemical Engineering"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -16.0d
+		}
+		{
+			dependencies: ["7ED171436D2D5E62"]
+			description: [
+				"Using a &aChemical Infuser&r, "
+				""
+				"Combine &2Chlorine&r and &bHydrogen&r to make &7Hydrogen Chloride&r"
+			]
+			id: "7DCA786342B46152"
+			rewards: [{
+				id: "7BEFE613D245A405"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				id: "0BCBC3EA420A6E15"
+				item: "mekanism:chemical_infuser"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["7DCA786342B46152"]
+			description: [
+				"You will have made &6TFMG Sulfuric Acid&r earlier in this pack. Sadly, it's much too low-grade for what we're doing here. So to make &eMekanism Sulfuric Acid&r, we're gonna have to go down a different track."
+				""
+				"&lThere are two ways to make &eMekanism Sulfuric Acid&r in this pack.&r"
+				""
+				"1)"
+				"Take any Sulfur (TFMG or Mekanism) and run it through a &aChemical Oxidizer&r, making &8Sulfur Dioxide&r. "
+				""
+				"Then, combine that with &bOxygen&r in a &aChemical Infuser&r. Making &4Sulfur Trioxide&r."
+				""
+				"Finally, combine that with &bWater Vapor&r, once more in a &aChemical Infuser&r, to make High Grade &eSulfuric Acid&r"
+				""
+				"2)"
+				"If you have reached The SPACE AGE. &eSulfuric Acid&r can be extracted directly from &6Venus Sand&r."
+			]
+			id: "5FB4DF7ED407BE94"
+			rewards: [{
+				id: "54E635A5FDFA0D6E"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "6488FE4BE2DD83DD"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:dusts/sulfur"
+					}
+				}
+				type: "item"
+			}]
+			title: "Making Sulfuric Acid"
+			x: 4.5d
+			y: -16.0d
+		}
+		{
+			dependencies: ["5FB4DF7ED407BE94"]
+			description: [
+				"Ok, you have everything you need to make the ULTIMATE ORE SETUP."
+				""
+				"I will lay out everything for you here, it's a lot, but just refer back to this when you need."
+				""
+				"Ok, so first of all I will keep things in proportion. This will also start with Ore, not a Raw Drop. It will work with the Raw Drop but the yield is slightly less. So I recommend using silk touch."
+				""
+				"PTO for Process."
+				""
+				"{@pagebreak}"
+				""
+				"1) "
+				"Put 1 &bOre&r + 100mb &eSulfuric Acid&r in a &aChemical Dissolution Chamber&r. This will make 1000mb of &bDirty Slurry&r."
+				""
+				"2)"
+				"Run your &bDirty Slurry&r through a &aChemical Washer&r to make an equal amount of &bClean Slurry&r."
+				""
+				"3)"
+				"Run your 1000mb of &bClean Slurry&r through a &aChemical Crystalizer&r to make 5 &bMetal Crystals&r."
+				""
+				"{@pagebreak}"
+				"4)"
+				"Combine 5 &bMetal Crystals&r with 1000mb of &7Hydrogen Chloride&r in a &aChemical Injection Chamber&r to make 5 &bMetal Shards&r."
+				""
+				"&oThis is where this process converges with what you already know.&r"
+				""
+				"5)"
+				"Run the 5 &bMetal Shards&r through a &aPurification Chamber&r with 1000mb of &3Oxygen&r to make  &bMetal Clumps&r."
+				""
+				"6)"
+				"Crush the 5 &bMetal Clumps&r in a &aCrusher&r to make 5 &bDirty Metal Dust&r."
+				""
+				"{@pagebreak}"
+				"7)"
+				"Run the 5 &bDirty Metal Dust&r through an &aEnrichment Chamber&r to make 5 &bMetal Dust&r."
+				""
+				"8)"
+				"Smelt the&b Metal Dust&r in any Smelter, probably the &aEnergized Smelter&r, to make 5 M&betal Ingots&r."
+				""
+				"&o&lIt is Done&r&r"
+			]
+			icon: "minecraft:raw_gold"
+			id: "4910485C6EB4EA0A"
+			rewards: [{
+				id: "12A91B151E065843"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			size: 2.0d
+			subtitle: "Absurd Ore"
+			tasks: [{
+				id: "0656180CD006440A"
+				title: "Ultimate Ore Setup"
+				type: "checkmark"
+			}]
+			x: 6.5d
+			y: -16.0d
+		}
+	]
+	title: "The Tech Age"
+}
