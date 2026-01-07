@@ -34,7 +34,7 @@
 				""
 				"Anyway, for all that I love TFMG progression, it is a mod packed to the brim with useless crap. It tries to do everything and is a bit of a Jack of all trades master of none type deal. "
 				""
-				"In that way, I'm sure you've been taken down many JEI rabbit holes of TFMG crafting trees. You may have noticed, for example, TFMG has its own (much much much more convoluted) electricity generation system, which is actually slightly more efficient than the Create: Additions one I put in this quest tree in the previous age, but it's just &oso&r much more effort it ceases to be fun (in my opinion), however, if you're a masochist then please feel free to proverbially whip yourself with the TFMG voltage system (things will blow up if you feed them the wrong voltage). Although it is also a buggy mess so actually maybe don't."
+				"In that way, I'm sure you've been taken down many JEI rabbit holes of TFMG crafting trees. You may have noticed, for example, TFMG has its own (much much much more convoluted) electricity generation system, which is actually slightly more efficient than the Create: Additions one I put in this quest tree in the previous age, but it's just &oso&r much more effort and it ceases to be fun (in my opinion). However, if you're a masochist then please feel free to proverbially whip yourself with the TFMG voltage system (things will blow up if you feed them the wrong voltage). Although it is also a buggy mess so actually maybe don't."
 				""
 				"Anyway, all this is to say that this modpack utilises one of the progression pathways provided by TFMG (namely making Plastic, to progress to the Tech Age), but the machines you make along the way can also make a variety of other materials that won't be all that useful to progression. "
 				""
@@ -42,7 +42,7 @@
 				""
 				"I said to myself I wouldn't do this, but this is a great video covering TFMG, which may be good to reference: "
 				""
-				"&1&nhttps://youtu.be/9_Hy6MyE0gA?si=aQYv3PC-EyqnpLpk&r &r"
+				"&1&nhttps://youtu.be/9_Hy6MyE0gA?si=aQYv3PC-EyqnpLpk&r&r"
 			]
 			icon: "tfmg:electricians_wrench"
 			id: "33F6226EB789F576"
@@ -344,7 +344,7 @@
 				type: "xp_levels"
 				xp_levels: 10
 			}]
-			subtitle: "the joke would be too esy"
+			subtitle: "the joke would be too easy"
 			tasks: [{
 				id: "4BF2D9D0529F1BE6"
 				item: "tfmg:lubrication_oil_bucket"
@@ -361,7 +361,7 @@
 				type: "xp_levels"
 				xp_levels: 10
 			}]
-			subtitle: "Right click on a tank of lubrication oil to fill the can. Applying this to engines gives a roughly 30% fuel saving."
+			subtitle: "Right click on a tank of lubrication oil to fill the can. Applying this to engines gives roughly a 30% fuel saving."
 			tasks: [{
 				id: "6C5A14450C92DF97"
 				item: {
@@ -779,7 +779,7 @@
 					type: "item"
 				}
 			]
-			title: "Gasoline, Naptha, Kerosene Cylinder"
+			title: "Gasoline, Naphtha, Kerosene Cylinder"
 			x: -5.0d
 			y: -25.0d
 		}
@@ -1145,7 +1145,7 @@
 			}]
 			shape: "circle"
 			size: 1.0d
-			subtitle: "Will run on Furnace Gas, Kerosene, Naptha, and Diesel."
+			subtitle: "Will run on Furnace Gas, Kerosene, Naphtha, and Diesel."
 			tasks: [{
 				id: "7B1AE15FC424CD09"
 				item: "tfmg:simple_large_engine"
@@ -1242,7 +1242,7 @@
 				type: "xp_levels"
 				xp_levels: 15
 			}]
-			subtitle: "Rush B"
+			subtitle: "Gear up; We aren't going on a windy walk here"
 			tasks: [
 				{
 					id: "4C07E6A848034E07"
@@ -1429,7 +1429,7 @@
 		}
 		{
 			dependencies: ["2A2287478A55242B"]
-			description: ["You can now make the advanced machines (See Wright Brother Quest)"]
+			description: ["You can now make the advanced machines (See 'Wright Brother' Quest)"]
 			id: "13B57B485ED063FE"
 			rewards: [{
 				id: "2BC729AAAB402CAA"
@@ -1516,11 +1516,11 @@
 		{
 			dependencies: ["33F6226EB789F576"]
 			description: [
-				"I have added a way to make aluminium  via tinkers. Bauxite dust can be smelted down to make molten aluminium. This bypasses the need to use the chemical vat to make TFMG Aluminium.. which is a bit bugged."
+				"I have added a way to make aluminium via tinkers. Bauxite dust can be smelted down to make molten aluminium. This bypasses the need to use the chemical vat to make TFMG Aluminium.. which is a bit bugged."
 				""
 				"When you get to the TECH AGE, you will be able to make aluminium using Mekanism as well"
 				""
-				"When you get to the SPACE AGE, you will be able to get massive supply of aluminium from the moon (spoilers)"
+				"When you get to the SPACE AGE, you will be able to get a massive supply of aluminium from the moon (spoilers)"
 			]
 			id: "6031EF6FDD6548FA"
 			rewards: [{
@@ -1653,7 +1653,7 @@
 		{
 			dependencies: ["4025D44FBD8B405C"]
 			dependency_requirement: "one_completed"
-			description: ["A quiter I see. too hard for you? too many blocks for your brain to remember?"]
+			description: ["A quitter I see. Too hard for you? Too many blocks for your brain to remember?"]
 			id: "6A3B5D01F2E0814C"
 			tasks: [{
 				id: "6DDF48399D4B7473"
@@ -1679,7 +1679,7 @@
 		{
 			dependencies: ["6A3B5D01F2E0814C"]
 			description: [
-				"My being here is merely an exercise in morbid curiosity. Which, as a human, I naturally have. "
+				"Being here is merely an exercise in morbid curiosity. Which, as a human, I naturally have. "
 				"I would never want to turn my back on Jack's hard work"
 			]
 			id: "3685AC1B90BA8490"
@@ -1815,7 +1815,7 @@
 		}
 		{
 			dependencies: ["639AD67953231257"]
-			description: ["Go forward to acutally go the Tech Age"]
+			description: ["Go forward to actually go the Tech Age"]
 			id: "02968F1A1A982D96"
 			subtitle: "fine"
 			tasks: [{
@@ -1839,7 +1839,7 @@
 				""
 				"It doesn't matter. They were made, somehow."
 				""
-				"it should be fairly easy to make more, with advanced enough equiptment..."
+				"It should be fairly easy to make more, with advanced enough equipment..."
 				""
 				"If you run out you may acutally have to play the modpack "
 				"{image:ftbquests:block/barrier width:100 height:100 align:center}"
@@ -1876,7 +1876,7 @@
 		{
 			dependencies: ["4A2147932E84FA03"]
 			description: [
-				"An engine lightwieght enough to be used in the air."
+				"An engine lightweight enough to be used in the air."
 				""
 				""
 				"&l&o&n&bI wonder what this leads to?&r&r&r&r"
@@ -1986,7 +1986,7 @@
 		{
 			dependencies: ["20A5EC53A655A296"]
 			description: [
-				"Once you have built either a plane, blimp, or advacned machine; you will notice they have modification slots in their inventory. You can add the following items here to modify their performance."
+				"Once you have built either a plane, blimp, or advanced machine; you will notice they have modification slots in their inventory. You can add the following items here to modify their performance."
 				""
 				"Mouse over them to see their effects."
 			]
@@ -2108,7 +2108,7 @@
 				""
 				"They both contain mostly the same information, just a difference in aesthetics."
 				""
-				"The electronic Gyroscope gives a more minimalist HUD, which is easier to read."
+				"The Electronic Gyroscope gives a more minimalist HUD, which is easier to read."
 				""
 				"The Advanced Gyroscope gives a steampunk HUD, which looks cool, but (I found) it can make your frames drop. YMMV"
 			]
@@ -2227,7 +2227,7 @@
 			description: [
 				"The conduit can be crafted using a Heart of the Sea."
 				""
-				"This is a apparently a vanilla mechanic I'm too boomer to be aware of."
+				"This is apparently a vanilla mechanic I'm too boomer to be aware of."
 			]
 			id: "27D9E00579FEE8C0"
 			rewards: [{
@@ -2265,7 +2265,7 @@
 		{
 			dependencies: ["3B5F12243364E9B8"]
 			description: [
-				"You get pocket computers by crushing up a larger computer, where each chunk becomes its own computer. Becasue why not. "
+				"You get pocket computers by crushing up a larger computer, where each chunk becomes its own computer. Because why not. "
 				""
 				"My modpack, my rules."
 			]

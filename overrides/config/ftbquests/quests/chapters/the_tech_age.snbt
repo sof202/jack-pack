@@ -14,7 +14,7 @@
 				"3D12C9FA25AE5653"
 			]
 			dependency_requirement: "one_completed"
-			description: ["Things h"]
+			description: ["Things h??????"]
 			icon: "mekanism:advanced_control_circuit"
 			id: "08D1FEC8383C598A"
 			rewards: [{
@@ -45,7 +45,7 @@
 				""
 				"Top-Left: Set which side is inputting or outputting items/fluids/energy"
 				""
-				"Middle-Left: I don't know"
+				"Middle-Left: Transporter Configuration Tab (whatever the fuck that means)"
 				""
 				"Bottom-Left: It's power consumption (FE/tick)"
 			]
@@ -252,9 +252,9 @@
 		{
 			dependencies: ["6F466ECD6681349B"]
 			description: [
-				"Infusing Iron with Coal or Charcoal in a Metallurig Infuser with give you Enriched Iron."
+				"Infusing Iron with Coal or Charcoal in a Metallurgic Infuser with give you Enriched Iron."
 				""
-				"Enfuding Enriched Iron with more Coal (or Charcoal) with give you steel."
+				"Infusing Enriched Iron with more Coal (or Charcoal) with give you steel."
 				""
 				"Isn't that easier!"
 			]
@@ -603,9 +603,9 @@
 		{
 			dependencies: ["3595DD6D0D532FE8"]
 			description: [
-				"The Enrichment Chamber can also be used to enrich items, turning them into Enriched varients."
+				"The Enrichment Chamber can also be used to enrich items, turning them into Enriched variants."
 				""
-				"'Enriched' items give 8x the amount of mb in the Metallurigc Infuser."
+				"'Enriched' items give 8x the amount of mb in the Metallurgic Infuser."
 			]
 			id: "7FE3FD111167F122"
 			rewards: [{
@@ -680,7 +680,7 @@
 		{
 			dependencies: ["71B49EEAAF6545AC"]
 			description: [
-				"So Far, to double the ingot output, your setup should look like this:"
+				"So far, to double the ingot output, your setup should look like this:"
 				""
 				"Raw Ore goes into the &6Purification Chamber&r, which is being fed &2Oxygen&r from the &6Electrolytic Separator&r."
 				""
@@ -1558,7 +1558,7 @@
 		}
 		{
 			dependencies: ["6B8ECA3CED076EC5"]
-			description: ["Certus Quartz crystals are found in geodes, like amethysts. They're also found in meteroites."]
+			description: ["Certus Quartz crystals are found in geodes, like amethystsf They're also found in meteorites."]
 			icon: "ae2:certus_quartz_crystal"
 			id: "1E952E02A29B6F0B"
 			rewards: [{
@@ -1591,9 +1591,9 @@
 			dependency_requirement: "one_completed"
 			description: [
 				""
-				"The AE2 guide assumes you're playing vanilla AE2, however, a few of the recipes have been altered (either by me or other mods). So, its useful as a rough guide but double check the recipes with JEI."
+				"The AE2 guide assumes you're playing vanilla AE2, however, a few of the recipes have been altered (either by me or other mods). So, it's useful as a rough guide but double check the recipes with JEI."
 				""
-				"You hopefully shouldn't need to consult the guide too much, but is good to reference for a more in-depth (and better) explanation. "
+				"You hopefully shouldn't need to consult the guide too much, but it is good to reference for a more in-depth (and better) explanation. "
 			]
 			id: "241EFFD489CBA019"
 			rewards: [{
@@ -1778,7 +1778,7 @@
 			dependency_requirement: "one_completed"
 			description: [
 				"Perhaps the most important component of the ME system."
-				"In this storage drive you, you will put in Storage Cells. The Drive can hold up to 10 storage cells in a single block (and a single channel). "
+				"In this storage drive you will put in Storage Cells. The Drive can hold up to 10 storage cells in a single block (and a single channel). "
 			]
 			hide_dependency_lines: false
 			id: "73F6FC0E18923FBC"
@@ -1844,7 +1844,7 @@
 		}
 		{
 			dependencies: ["36652E86B3D192A6"]
-			description: ["Smart Cables (and Dense Smart Cables) are identical to normal calbes except they show the number of active channels running through them"]
+			description: ["Smart Cables (and Dense Smart Cables) are identical to normal cables except they show the number of active channels running through them"]
 			id: "2B4DE039BDF596DF"
 			rewards: [{
 				id: "5756CF6507A30946"
@@ -1886,7 +1886,7 @@
 		{
 			dependencies: ["0E65DC6D881CC462"]
 			description: [
-				"The controller supplies and ME Network with a far larger number of channels. It gives 32 channels out of each face (for a total of 216 channels)."
+				"The controller supplies an ME Network with a far larger number of channels. It gives 32 channels out of each face (for a total of 216 channels)."
 				""
 				"That's only for a single-block controller!"
 				""
@@ -2078,7 +2078,7 @@
 		{
 			dependencies: ["7FA779269AA35B7B"]
 			description: [
-				"These storage cells have an interface o them so you can access the on the go (if they're charged). Scalable, so you could eventaully have HUGE backpacks."
+				"These storage cells have an interface on them so you can access them on the go (if they're charged). Scalable, so you could eventually have HUGE backpacks."
 				""
 				"They also come in Fluid and Chemical variants."
 			]
@@ -2192,7 +2192,7 @@
 			description: [
 				"You can access your ME system wirelessly by connecting a Wireless Access Point to the ME network. The range depends on how many Wireless Boosters are inserted into the access point."
 				""
-				"You will need a Wireless Terminal in your inventory to access the ME inventory. It must first be linked to the network by placing it into the top-right slot of the Wireless Access Point, If it is not linked to the network, or is out of range or power, it will not work."
+				"You will need a Wireless Terminal in your inventory to access the ME inventory. It must first be linked to the network by placing it into the top-right slot of the Wireless Access Point. If it is not linked to the network, out of range, or out of power, it will not work."
 				""
 				"Wireless Terminals can also be upgraded with energy cards to give a longer battery life."
 			]
@@ -2274,7 +2274,7 @@
 		{
 			dependencies: ["15FDC496F178DD24"]
 			description: [
-				"When using a 64k storge component, the matter condesor compresses so much matter into a tiny space, that"
+				"When using a 64k storge component, the matter condensor compresses so much matter into a tiny space, that"
 				""
 				"A Singularity forms"
 			]
@@ -2339,9 +2339,9 @@
 		{
 			dependencies: ["7CFD8F567034F62F"]
 			description: [
-				"These quantum-entagled singularities are usedto link together a ring-shaped device known as a Quantum Network Bridge."
+				"These quantum-entagled singularities are used to link together a ring-shaped device known as a Quantum Network Bridge."
 				""
-				"When two of these individual rings have been linked, and jumpstarted with some AE power, an ME network can be expanded, wirelessly, from either side of the bridge. Across both long distances and across dimensionals"
+				"When two of these individual rings have been linked, and jumpstarted with some AE power, an ME network can be expanded, wirelessly, from either side of the bridge. Across both long distances and across dimensionals."
 			]
 			id: "0FB91185FECAF3A9"
 			rewards: [{
@@ -2423,7 +2423,7 @@
 			description: [
 				"Import buses suck items in."
 				""
-				"can be filtered"
+				"Can be filtered"
 			]
 			id: "7D85AF3627312388"
 			rewards: [{
@@ -2476,7 +2476,7 @@
 		}
 		{
 			dependencies: ["6F7F23A29DA38BD6"]
-			description: ["its something to do with pattern providers"]
+			description: ["It's something to do with pattern providers"]
 			id: "144C727EA43E5270"
 			rewards: [{
 				id: "29D994FB36CE88A7"
@@ -2550,7 +2550,7 @@
 		}
 		{
 			dependencies: ["673C53D63C0ED71D"]
-			description: ["can be turned into FE using the bio generator"]
+			description: ["Can be turned into FE using the bio generator"]
 			id: "2B49000BA000E4DD"
 			rewards: [{
 				id: "46ED61DA1BCF7853"
@@ -2586,11 +2586,11 @@
 		{
 			dependencies: ["2B49000BA000E4DD"]
 			description: [
-				"remember that hydrogen you made earlier?"
+				"Memember that hydrogen you made earlier?"
 				""
-				"you can combine it with water and biofuel to make substrate, it also makes ethylene as a co-product!"
+				"You can combine it with water and biofuel to make substrate, it also makes ethylene as a coproduct!"
 				""
-				"Many more useful things can be made in the reaction chamber"
+				"Many more useful things can be made in the reaction chamber."
 			]
 			id: "31A801C3FED0E7D7"
 			rewards: [{
@@ -2785,7 +2785,7 @@
 		{
 			dependencies: ["41BE2467C10D64B2"]
 			description: [
-				"needs to have a view of the sky when rocket launches"
+				"Needs to have a view of the sky when rocket launches."
 				""
 				"Make sure to bring a spare!"
 			]
@@ -2801,7 +2801,7 @@
 				item: "ad_astra:launch_pad"
 				type: "item"
 			}]
-			title: "A rocket Needs a Launch Pad"
+			title: "A Rocket Needs a Launch Pad"
 			x: -8.0d
 			y: -17.0d
 		}
@@ -2880,7 +2880,7 @@
 		{
 			dependencies: ["2C1769FC65D6CAB7"]
 			description: [
-				"This special Reactor provides the pressures needed for these tanks."
+				"This special reactor provides the pressures needed for these tanks."
 				""
 				"Supply it with water to get oxygen out. And load it into tanks straight from the machine."
 				""
@@ -2923,7 +2923,7 @@
 					type: "item"
 				}
 			]
-			title: "You need to breath"
+			title: "You need to breathe"
 			x: -10.5d
 			y: -18.0d
 		}
@@ -2985,7 +2985,7 @@
 		}
 		{
 			dependencies: ["43D98EE2C3E7CAB0"]
-			description: ["The Eye of Flame will guide you the Burning Arena, where the Ignis and his Minions live, as an Ender Eye would to the End Portal."]
+			description: ["The Eye of Flame will guide you to the Burning Arena, where the Ignis and his Minions live, as an Ender Eye would to the End Portal."]
 			id: "2BD3480B8EC74514"
 			rewards: [{
 				id: "70BC5BD792A7019C"
@@ -3085,7 +3085,7 @@
 			}]
 			shape: "rsquare"
 			size: 2.0d
-			subtitle: "Explore strange new worlds; seek out new life and new civilizations; boldy go where no one has gone before."
+			subtitle: "Explore strange new worlds; seek out new life and new civilizations; boldy go where no Steve has gone before."
 			tasks: [{
 				id: "3762A27FA3157CE3"
 				title: "Onward to the Space Age!"
@@ -3185,7 +3185,7 @@
 				""
 				"&oI can't fix it. I've tried.&r"
 				""
-				"&oIf you want to RUIN your immersion and make brine from oil go for it I don't give a fuck.&r"
+				"&oIf you want to RUIN your immersion and make brine from oil go for it. I don't give a fuck.&r"
 			]
 			icon: "mekanism:thermal_evaporation_controller"
 			id: "510A3062B3F62D11"

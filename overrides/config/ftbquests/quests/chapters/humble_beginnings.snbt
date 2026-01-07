@@ -55,7 +55,7 @@
 			description: [
 				"Rope is like reverse scaffolding, place it underneath a block and keep placing it to extend the rope downwards. Very useful for caving!"
 				""
-				"There are two versions of rope added by different mods, but they work identically. The Farmer's Delight Rope requires a knife to get straw [see the quest Nottingham Local], but is easier to make more of when you get that."
+				"There are two versions of rope added by different mods, but they work identically. The Farmer's Delight Rope requires a knife to get straw [see the quest 'Nottingham Local'], but is easier to make more of when you get that."
 			]
 			id: "6EEDF3CB0DA7B0AD"
 			rewards: [{
@@ -89,7 +89,7 @@
 				""
 				"To do that however... will require a bit of a journey. You will need to explore, fight, discover technology and magic to achieve this goal. "
 				""
-				"Or Don't! It's up to you. I've played round with the mods such that cool stuff will be unlcoked in each age. Meaning you don't have to go to the very end to get anything worth it."
+				"Or Don't! It's up to you. I've played around with the mods such that cool stuff will be unlocked in each age. Meaning you don't have to go to the very end to get anything worth it."
 				""
 				"Just have fun - I even added guns."
 				""
@@ -104,7 +104,7 @@
 			}]
 			shape: "rsquare"
 			size: 2.5d
-			subtitle: "The adventure Begins"
+			subtitle: "The Adventure Begins"
 			tasks: [{
 				id: "3B1BCC0948F02162"
 				title: "The Beginning"
@@ -117,11 +117,11 @@
 		{
 			dependencies: ["303815F5587E8089"]
 			description: [
-				"The cutting board can be used with your knife to make your food go much further. Press 'u' on the cutting board with your mouse hovered over it to see all its recipes."
+				"The cutting board can be used with your knife to make your food go much further. Press 'u' on the cutting board icon with your mouse hovered over it to see all its recipes."
 				""
 				"If used with a knife it makes your food go much further"
 				""
-				"If used with an axe it can strip logs (useful for later) with bark as an co-product."
+				"If used with an axe it can strip logs (useful for later) with bark as a coproduct."
 			]
 			id: "5D65736CD9A9E7CA"
 			rewards: [{
@@ -161,7 +161,7 @@
 		}
 		{
 			dependencies: ["303815F5587E8089"]
-			description: ["The Calender from Serene Seasons will be vital in your farming exploits as it will indicate what crops are harvestable when."]
+			description: ["The Calendar from Serene Seasons will be vital in your farming exploits as it will indicate when crops are best harvestable."]
 			id: "3BE05E85EE7CC0B0"
 			rewards: [{
 				id: "3F88EAA58286AA72"
@@ -305,7 +305,7 @@
 		{
 			dependencies: ["5101BA1AD1D184B6"]
 			description: [
-				"Farmer's Delight is a cooking mod that lets you make more intricate meals, and much larger and more complex meals, allowing you to take advantage of the buffs this can give youe courtesy of the Spice of Life mod."
+				"Farmer's Delight is a cooking mod that lets you make more intricate, larger and more complex meals. This allows you to take advantage of the buffs provided by the Spice of Life mod."
 				""
 				"There are also a few new crops for you to find, such as tomatoes, onions, and cabbages."
 				""
@@ -345,7 +345,7 @@
 				xp_levels: 1
 			}]
 			size: 1.0d
-			subtitle: "I once has a dream where little cook fell in a soup he was making, and big cook ate him."
+			subtitle: "I once had a dream where little cook fell in a soup he was making, and big cook ate him."
 			tasks: [
 				{
 					id: "79EEBA4C8551F670"
@@ -405,7 +405,7 @@
 			description: [
 				"Some of the most norishing food you can eat are feasts, which are placed down and eaten in sections like cake. "
 				""
-				"Make one and share it with your friends. If you're charitable enough you could even make a youtube career out of monetising your charity."
+				"Make one and share it with your friends. If you're charitable enough you could even make a YouTube career out of monetising your charity."
 			]
 			id: "076D454178CA837F"
 			rewards: [{
@@ -459,7 +459,7 @@
 				xp_levels: 1
 			}]
 			size: 1.0d
-			subtitle: "Realism can take a backeat here, in this world of cubes"
+			subtitle: "Realism can take a backseat here, in this world of cubes"
 			tasks: [{
 				id: "0087FC6975869BF2"
 				item: "sophisticatedbackpacks:upgrade_base"
@@ -500,7 +500,7 @@
 				xp_levels: 1
 			}]
 			size: 2.0d
-			subtitle: "Just pretent you're a basketball player"
+			subtitle: "Just pretend you're a basketball player"
 			tasks: [{
 				id: "6CA33C6E6066F759"
 				title: "globetrotter"
@@ -515,7 +515,7 @@
 			description: [
 				"I cannot overstate how useful cave chalk is for mining. Try it out and you'll be an instant convert."
 				""
-				"Also comes in different colours."
+				"Also comes in different colours and flavours."
 			]
 			id: "21095B3CBD6B8780"
 			rewards: [{
@@ -524,7 +524,7 @@
 				xp_levels: 1
 			}]
 			size: 1.0d
-			subtitle: "Pretend it's that really nice japanese stuff"
+			subtitle: "Pretend it's that really nice Japanese stuff"
 			tasks: [{
 				id: "0979E565A9D0C03A"
 				item: {
@@ -542,7 +542,7 @@
 		}
 		{
 			dependencies: ["26DD5AFD4A1AD202"]
-			description: ["Caving is cool, there are lots of new underground biomes and mobs (good and bad) to discover! Oh yeah and ores to, like, mine I guess?"]
+			description: ["Caving is cool, there are lots of new underground biomes and mobs (good and bad) to discover! Oh yeah and ores too, like, mine I guess?"]
 			icon: {
 				Count: 1
 				id: "minecraft:iron_pickaxe"
@@ -569,9 +569,11 @@
 		{
 			dependencies: ["5101BA1AD1D184B6"]
 			description: [
-				"While vanilla tools are cool (and feel free to keep using them). Tinker's Construct tools are better, mostly because they're modular (and also repairable). Read Materials and You to find out how to make them."
+				"While vanilla tools are cool (and feel free to keep using them). Tinker's Construct tools are better, mostly because they're modular and get access to special upgrades/modifiers. Read 'Materials and You' to find out how to make them."
 				""
-				"Almost every material in the game has unique properties they can impart onto a tool you make. Some material attributes pair better with some tool parts than others. It's up to you to mix-and-match. The possibilities are endless!"
+				"Almost every material in the game has unique properties they can impart onto a tool you make. Some material attributes pair better with some tool parts than others. It's up to you to mix-and-match. The possibilities are endless! "
+                ""
+                "Editor's Note: the possibilities are &lnot&r endless, for example there is 32,827,727,790 possibile pickaxe configurations."
 			]
 			id: "3EB4D006D92340B2"
 			rewards: [{
@@ -592,7 +594,7 @@
 		}
 		{
 			dependencies: ["3EB4D006D92340B2"]
-			description: ["Using this setup you can make tools up to copper level. Though copper has less durability than iron it does have the attribute 'dwavern' which increases your mining speed proportionally with depth. If this is news to you, then you didn't read materials and you!! You've let me down, your friends down, but most importantly you let Markus Persson down."]
+			description: ["Using this setup you can make tools up to copper level. Though copper has less durability than iron it does have the attribute 'dwavern' which increases your mining speed proportionally with depth. If this is news to you, then you didn't read 'materials and you'!! You've let me down, your friends down, but most importantly you let Markus Persson down."]
 			icon: "tconstruct:pattern"
 			id: "4F8E7CC65541937E"
 			rewards: [{
@@ -837,7 +839,7 @@
 		}
 		{
 			dependencies: ["032013707E2BC01A"]
-			description: ["Here is the smelter you know and love. The key difference with this smelter is that you can smelt a much larger amount at once (scalable with the size of the multiblock), and you can alloy different metals! (This functionality may become VERY useful for your modded expliots...)."]
+			description: ["Here is the smelter you know and love (or don't yet know, but will soon love). The key difference between the smelter and the shitty melter is that you can smelt a much larger amount at once (scalable with the size of the multiblock), and you can alloy different metals! (This functionality may become VERY useful for your modded expliots...)."]
 			id: "3E24537CACAEA21B"
 			rewards: [{
 				id: "19C7E2AB9A697C6A"
@@ -845,12 +847,13 @@
 				xp_levels: 1
 			}]
 			size: 1.0d
-			subtitle: "Big Dick Smelting Time. (Which, in a different context, sounds horrific)"
+			subtitle: "Which, in a different context, sounds horrific"
 			tasks: [{
 				id: "5A313C72E5801438"
 				item: "tconstruct:mighty_smelting"
 				type: "item"
 			}]
+			title: "Big Dick Smelting Time"
 			x: 2.5d
 			y: -10.0d
 		}
@@ -859,7 +862,7 @@
 			description: [
 				"Here are a few things that will make your time as an Engineer much much easier! "
 				""
-				"The goggles will let you see the stress produced and used by various machines. The wrench will let you pick up and move objects without having to break them everytime."
+				"The goggles will let you see the stress produced and used by various machines. The wrench will let you pick up and move objects without having to break them everytime (shift + right clicking will immediately put this object into your inventory)."
 			]
 			icon: "create:wrench"
 			id: "5838CC9B7EF5D248"
@@ -892,7 +895,7 @@
 		}
 		{
 			dependencies: ["5838CC9B7EF5D248"]
-			description: ["Speedometers and Stressometers let you see, well, Guess. "]
+			description: ["Speedometers and Stressometers let you see, well, guess. "]
 			icon: "create:stressometer"
 			id: "77EA29D05F6A421A"
 			rewards: [{
@@ -926,7 +929,7 @@
 				""
 				"The Mixer will automatically perform shapeless crafting recipes, along with many of its own recipes, in a basin. "
 				""
-				"The Encased fan has multiple uses. When powered it can blow items as a form of locomotion. More importantly, though, is that it can be used to bulk-process items put infront of it. What action it performs depends on what is occupying the block directly infront of it."
+				"The Encased fan has multiple uses. When powered it can blow items as a form of locomotion. More importantly, though, is that it can be used to bulk-process items put infront of it (which is super broken when you have stacks and stacks of shit to cook/smelt at once). What action it performs depends on what is occupying the block directly infront of it."
 				""
 				"You can input items manually, or automatically using funnels (See the next quest)."
 				""
@@ -1023,7 +1026,7 @@
 					type: "item"
 				}
 			]
-			title: "Livin La Vida Locomotion"
+			title: "Livin' La Vida Locomotion"
 			x: -2.0d
 			y: -12.0d
 		}
@@ -1107,10 +1110,10 @@
 				"As an example, Bread! Here, you make flour by putting wheat in a mill, then make dough by either combining it with a bucket of water in a crafting table, or by mixing the flour with water using a mechanical mixer. Then smelt the dough."
 				"You have a chance of getting more than one flour per wheat, so it actually averages out at more than one bread-per-wheat (BPW). "
 				""
-				"Vanilla minecraft only offers us a measily 0.33 BPW, but with Create we're rocking up to 1.5 BPW!"
-				"That's a 4.55 times increase in our BPW efficiency!"
+				"Vanilla minecraft only offers us a measily 0.333 BPW, but with Create we're rocking up to 1.5 BPW!"
+				"That's a 4.5 times increase in our BPW efficiency!"
 				""
-				"This same logic also holds true for more important blocks that you'll need a lot more (Such as andesite alloy), where small efficiency gains create huge savings over time."
+				"This same logic also holds true for more important blocks that you'll need a lot more (such as andesite alloy), where small efficiency gains create huge savings over time."
 			]
 			id: "7986DC37A6596677"
 			rewards: [{
@@ -1162,9 +1165,9 @@
 		{
 			dependencies: ["2536409F6E5B5D76"]
 			description: [
-				"Ok boys and girls. These are some items that let you move and store fludis!"
+				"Ok boys and girls. These are some items that let you move and store fluids!"
 				""
-				"The mechanical pump is powered by a cog (that is moving), the direction of the cog doesnt matter, but the pump direction is set using the wrench (see Engineer's Arsenal)."
+				"The mechanical pump is powered by a cog (that is moving), the direction of the cog doesnt matter, but the pump direction is set using the wrench (see 'Engineer's Arsenal')."
 				"These pumps can connect to pipes and tanks that can store the fluid. "
 			]
 			icon: "create:fluid_pipe"
@@ -1204,11 +1207,11 @@
 		{
 			dependencies: ["0BFAA9C708DBA8EA"]
 			description: [
-				"The drain lets you extract fluid from items (like buckets), whereas the spout lets you transfer fluids onto items (like buckets). Interestingly, the spout also works on a Tinker's casting table to make parts, so you can use Create fluid handling to recplace the Tinker's Construct one."
+				"The drain lets you extract fluid from items (like buckets), whereas the spout lets you transfer fluids onto items (like buckets). Interestingly, the spout also works on a Tinker's casting table to make parts, so you can use Create fluid handling to replace the Tinker's Construct one."
 				""
 				"The hose pully is an extendable/retractable hose that can suck up or deposit fluids. (Think a water/lava lake)."
 				""
-				"SIDE NOTE: Any pool >10,000 blocks is considered infinte."
+				"SIDE NOTE: Any pool >10,000 blocks is considered infinite."
 			]
 			icon: "create:spout"
 			id: "6F1644210E9E901D"
@@ -1300,9 +1303,9 @@
 				"0BFAA9C708DBA8EA"
 			]
 			description: [
-				"You can now start alloying metals to create brass! This is the gateway material that will allow you to unlock the next rosta of useful technologies. "
+				"You can now start alloying metals to create brass! This is the gateway drug that will allow you to unlock the next roster of useful technologies. "
 				""
-				"However, alloying in create requires you to make a blaze burner. You will need to go to the nether to and capture a blaze in it. "
+				"However, alloying in Create requires you to make a blaze burner. You will need to go to the nether to capture a blaze in it. "
 				""
 				"Although, if you're not quite ready for that yet (pussy), a different (and actually slightly more efficient) way to make brass is by using the &lSMELTERY&r from Tinker's Construct. Please complete the Tinker's questline if you wish to go down this route. Otherwise go mine some obsidian."
 			]
@@ -1349,7 +1352,7 @@
 				}
 				type: "item"
 			}]
-			title: "It's Tool Time "
+			title: "It's Tool Time"
 			x: 2.5d
 			y: -13.0d
 		}
@@ -1374,7 +1377,7 @@
 			description: [
 				"This dictionary will provide insight into many of the new creatures found in your world. I would highly recommend you make one. It will tell you the weaknesses of many difficult mobs, or how certain mobs can be tamed!"
 				""
-				"This is mod has a suprising amount of content in it, as each mob will have some use, and can be used to give some pretty big buffs."
+				"This mod has a suprising amount of content in it, as each mob will have some use, and can be used to give some pretty big buffs."
 			]
 			id: "533BAFCD2D1A8B9A"
 			rewards: [{
@@ -1630,7 +1633,7 @@
 				type: "xp_levels"
 				xp_levels: 1
 			}]
-			subtitle: "If the above pun makes you suicidal I understand"
+			subtitle: "If the above pun makes you suicidal, I understand"
 			tasks: [
 				{
 					id: "56F0888FD41B72DF"
@@ -1691,7 +1694,7 @@
 				""
 				"I urge you to go there. To start both your journey in exploring this magical realm, but also to start your journey into the art of spellcraft."
 				""
-				"There is a way to make your own liveroot. But you'll need some Rich Soil I think (see the quest Farms on Roids)"
+				"There is a way to make your own liveroot. But you'll need some Rich Soil I think (see the quest 'Farms on Roids')"
 			]
 			id: "7F834C75C8D0814F"
 			rewards: [{
@@ -1834,7 +1837,7 @@
 				xp_levels: 5
 			}]
 			size: 2.0d
-			subtitle: "Why did have to be snakes..."
+			subtitle: "Why did it have to be snakes..."
 			tasks: [
 				{
 					id: "2B79D1D6F33C9968"
@@ -1929,7 +1932,7 @@
 		}
 		{
 			dependencies: ["431076962D586B77"]
-			description: ["Upon defeating the Lich King, the Forever-Blizzard of the Snowy Foest will finally end. Now the Yeti-Cave can be explored and the Yeti defeated."]
+			description: ["Upon defeating the Lich King, the Forever-Blizzard of the Snowy Forest will finally end. Now the Yeti-Cave can be explored and the Yeti defeated."]
 			id: "099F9C04AEF16CE4"
 			rewards: [{
 				id: "15D9636F554E809E"
@@ -2018,12 +2021,13 @@
 				type: "xp_levels"
 				xp_levels: 15
 			}]
-			subtitle: "I'm pretty sure there is some Adventure Time reference I can make here. Or is Regualr Show? I dont know the difference"
+			subtitle: "I'm pretty sure there is some Adventure Time reference I can make here. Or is Regular Show? I dont know the difference"
 			tasks: [{
 				id: "67F5AD09A17FA2FB"
 				item: "twilightforest:snow_queen_trophy"
 				type: "item"
 			}]
+			title: "Defeat the Snow Queen"
 			x: -14.0d
 			y: -8.0d
 		}
@@ -2193,7 +2197,7 @@
 		{
 			dependencies: ["65022AFB57BAB1CC"]
 			description: [
-				"The Zombie Bruiser is a powerful zombie, with lots of health. It is slower than your average mob, but wehen it hits you will give a stun effect."
+				"The Zombie Bruiser is a powerful zombie, with lots of health. It is slower than your average mob, but when it hits you will give a stun effect."
 				""
 				"This effect will prevent you from moving and reduce your melee damage."
 			]
@@ -2224,7 +2228,7 @@
 			description: [
 				"The skeleton thrasher is a very powerful skeleton."
 				""
-				"It can block melee attacks. It get past this, set it on fire or attack it with an axe."
+				"It can block melee attacks. To get past this, set it on fire or attack it with an axe."
 				""
 				"Its attacks do a lot of damage and can stun you."
 			]
@@ -2237,7 +2241,7 @@
 			}]
 			tasks: [{
 				id: "099DCE1CE64CC899"
-				title: "skeleton thrasher"
+				title: "Skeleton Thrasher"
 				type: "checkmark"
 			}]
 			title: "Skeleton Thrasher"
@@ -2306,7 +2310,7 @@
 		{
 			dependencies: ["2E5457D38E45EAAF"]
 			description: [
-				"The pumpkin spirit is a defensive golem that attacks mobs for you! Place two dark oak logs, a hay bale, and pumpkin in a totem and right click with an Etheral Spirit."
+				"The Pumpkin Spirit is a defensive golem that attacks mobs for you! Place two dark oak logs, a hay bale, and pumpkin in a totem and right click with an Ethereal Spirit."
 				""
 				"However, do not set it on fire, upon conact with fire it turns into a seared spirit."
 				"The seared spirit is hostile and is damaged by water."
@@ -2347,7 +2351,7 @@
 		}
 		{
 			dependencies: ["4EF7DA5B5DC97A5C"]
-			description: ["If you right-click a Seared Spirit with Transmuting Elixer, it will turn back into a defensive golem, now known as an Infernal Spirit. But this time MUCH more powerful! "]
+			description: ["If you right-click a Seared Spirit with Transmuting Elixir, it will turn back into a defensive golem, now known as an Infernal Spirit. But this time MUCH more powerful! "]
 			id: "21964B78AD358FCF"
 			rewards: [{
 				id: "50DF1E0316841F13"
@@ -2402,7 +2406,7 @@
 			description: [
 				"The missionary is a miniboss that can spawn after the 10th night of the game. "
 				""
-				"He can do ranged attacks and will be a tough fight. You can weaken him by using a magical depleation potion"
+				"He can do ranged attacks and will be a tough fight. You can weaken him by using a magical depletion potion"
 			]
 			icon: {
 				Count: 1
@@ -2512,7 +2516,7 @@
 			description: [
 				"Waystones are magical monoliths scattered around the overworld, left behind by an magically advanced, ancient civilization."
 				""
-				"These powerful artifacts will let you transport yourself between them, once acitvated, at the cost of some experience. "
+				"These powerful artifacts will let you transport yourself between them, once acitvated, at the cost of some experience (more experience is required to travel longer distances). "
 				""
 				"These items are precious, as in this modpack, they cannot be crafted. "
 				""
@@ -2664,7 +2668,7 @@
 		{
 			dependencies: ["26CEFCBE3685F9C5"]
 			description: [
-				"Pewter allow can be made using a blend. "
+				"Pewter alloy can be made using a blend. "
 				""
 				"It can also be made in the Tinker's Smeltery."
 			]
